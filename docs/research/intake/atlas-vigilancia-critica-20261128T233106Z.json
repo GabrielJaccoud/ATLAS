@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261128T233106Z",
+  "producer": "ATLAS Vigilância Crítica",
+  "generated_at": "2026-11-28T23:31:06Z",
+  "report_path": "docs/research/reports/2026-11-28/atlas-vigilancia-critica-20261128T233106Z.md",
+  "report": "Duas buscas públicas com janela solicitada de sete dias: IARPA/GAO/AARO e PubMed. GAO-25-107876 (07/01/2025, https://www.gao.gov/products/gao-25-107876) descreve sensores quânticos e limitações de confiabilidade e custo; referência histórica, não nova capacidade. COSMIC (29/04/2026, https://www.iarpa.gov/research-programs/cosmic) já tratado. PubMed 43072643 (23/11, https://pubmed.ncbi.nlm.nih.gov/43072643/) já tratado; 42816290 (30/09, https://pubmed.ncbi.nlm.nih.gov/42816290/) trata de dinâmica neural sob anestésicos em assembloides humanos in vitro, metadados apenas, não ensaio clínico nem prova de consciência, fora da janela. Nenhum novo achado admitido. Cobertura parcial: DARPA, DOE/NNSA, NASA, CIA, contratos, patentes, audiências e psi não auditados diretamente; sem aquisição instrumental ou deduplicação integral. ASAS/ZAZA sem recalibração; Programa Anímico–Parapsicológico preservado; Conhecimento & Pesquisa sem mudança material. RIA: comparar confiabilidade e custo de sensores com baseline quando houver dados; sem ganho demonstrado ou integração. Glossário: GAO = órgão de auditoria do Congresso dos EUA; IARPA = agência de pesquisa avançada de inteligência; assembloide = combinação de modelos celulares tridimensionais; baseline = referência comparativa. Ingestão a verificar.",
+  "findings": []
+}
