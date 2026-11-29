@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261129T005227Z",
+  "producer": "ATLAS Vigilância Crítica",
+  "generated_at": "2026-11-29T00:52:27Z",
+  "report_path": "docs/research/reports/2026-11-29/atlas-vigilancia-critica-20261129T005227Z.md",
+  "report": "Duas buscas públicas com janela solicitada de sete dias. NIST (Instituto Nacional de Padrões e Tecnologia dos EUA), 18/11/2026, https://www.nist.gov/news-events/news/2026/11/quantum-physics-can-verify-persons-location-nist-researchers-show, relata demonstração laboratorial de verificação quântica de posição com fótons emaranhados e teste de Bell; artigo Nature https://doi.org/10.1038/s41586-026-11247-3. Fora da janela, sem deduplicação integral, artigo completo não auditado; aplicação real estimada pelo NIST em uma década ou mais. Não é rastreamento remoto de pessoas. PubMed https://pubmed.ncbi.nlm.nih.gov/43072643/ (23/11) e https://pubmed.ncbi.nlm.nih.gov/42994426/ (06/11) já tratados; este último relata enxertos de organoides humanos em camundongos, não ensaio humano. Nenhum novo achado admitido. Cobertura parcial; sem auditoria direta de CIA, GAO, DOE/NNSA, contratos, patentes, audiências, psi ou aquisição instrumental. ASAS/ZAZA sem recalibração; Programa Anímico–Parapsicológico preservado; Conhecimento & Pesquisa sem mudança material. RIA: avaliar autenticação de origem contra baseline clássico, medir falsa aceitação, falsa rejeição, latência e custo; sem integração ou ganho medido. Glossário: emaranhamento = correlações quânticas entre sistemas; teste de Bell = teste de limites de modelos locais; baseline = referência comparativa. Ingestão a verificar.",
+  "findings": []
+}
