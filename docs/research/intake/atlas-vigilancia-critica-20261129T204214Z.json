@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261129T204214Z",
+  "producer": "ATLAS Vigilância Crítica",
+  "generated_at": "2026-11-29T20:42:14Z",
+  "report_path": "docs/research/reports/2026-11-29/atlas-vigilancia-critica-20261129T204214Z.md",
+  "report": "Três buscas públicas com janela solicitada de sete dias. DARPA (Agência de Projetos de Pesquisa Avançada de Defesa), https://www.darpa.mil/research/programs/amcom-di, oportunidade DPA27BZ02-DV002 publicada em 03/11/2026, abertura prevista 02/12: especificação de pesquisa em raciocínio sobre evidências heterogêneas e auditoria de decisões, não capacidade demonstrada; fora da janela. NASA (Administração Nacional de Aeronáutica e Espaço), https://science.nasa.gov/science-research/science-enabling-technology/technology-highlights/quantum-sensing-via-matter-wave-interferometry-aboard-the-international-space-station/ (06/05/2025): experimentos físicos com átomos ultrafrios em órbita, referência histórica, não propulsão extraordinária. Busca PubMed não retornou referência útil nesta rodada. Nenhum achado novo admitido; cobertura parcial, sem auditoria direta de contratos, patentes, CIA, GAO, NNSA, AARO ou aquisição instrumental; deduplicação limitada às edições visíveis. ASAS/ZAZA sem recalibração; Programa Anímico–Parapsicológico preservado; Conhecimento & Pesquisa sem mudança material. RIA: avaliar rastreabilidade de conclusões em corpus documental civil com comparação contra baseline e revisão humana; sem integração ou ganho demonstrado. Glossário: baseline = referência comparativa; interferometria = medição por interferência de ondas. Ingestão a verificar.",
+  "findings": []
+}
