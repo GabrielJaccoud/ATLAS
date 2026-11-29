@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261129T022704Z",
+  "producer": "ATLAS Vigilância Crítica",
+  "generated_at": "2026-11-29T02:27:04Z",
+  "report_path": "docs/research/reports/2026-11-29/atlas-vigilancia-critica-20261129T022704Z.md",
+  "report": "Duas buscas públicas com janela solicitada de sete dias, em fontes de defesa, energia e PubMed. DOE (Departamento de Energia dos EUA), balanço Genesis Mission https://www.energy.gov/undersecretaryforscience/genesis-mission/genesis-mission-one-year, indexado como anterior à janela, relata expansão Tara em novembro de 2026 no laboratório Argonne, com memória GPU (unidade de processamento gráfico) cerca de 100 vezes maior. É capacidade de infraestrutura relatada institucionalmente, não ganho equivalente de desempenho científico; data individual e benchmark independente não verificados. DARPA (agência de pesquisa avançada de defesa) retornou páginas gerais de oportunidades, sem demonstração nova. Busca PubMed sem retorno útil. Nenhum achado novo admitido; cobertura parcial, sem auditoria direta de NASA, CIA, GAO, NNSA, contratos, patentes, audiências, UAP (fenômenos anômalos não identificados) ou psi; sem aquisição instrumental ou deduplicação integral. ASAS/ZAZA sem recalibração; Programa Anímico–Parapsicológico preservado; Conhecimento & Pesquisa sem mudança material validada. RIA: comparar memória, latência, custo e qualidade de resultados em cargas científicas equivalentes contra baseline (referência de desempenho); nenhuma integração ou ganho medido. Ingestão a verificar.",
+  "findings": []
+}
