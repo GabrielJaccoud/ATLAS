@@ -1,0 +1,37 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261129T062158Z",
+  "producer": "ATLAS Vigilância Crítica",
+  "generated_at": "2026-11-29T06:21:58Z",
+  "report_path": "docs/research/reports/2026-11-29/atlas-vigilancia-critica-20261129T062158Z.md",
+  "report": "Busca pública de sete dias em defesa, quantum e PubMed. Preprint arXiv:2611.30150, submetido em 23/11/2026 às 06:58:34 UTC, relata 546 eventos de emaranhamento átomo-átomo por segundo em 20 km de fibra, com duas matrizes de memória 15×15, sem estabilização ativa de fase. Fonte primária: https://arxiv.org/abs/2611.30150. Comparações de 23 e 75932 vezes são dos autores, não benchmark independente. Fonte secundária https://www.quentir.ai/defense/category/Defense deriva do mesmo estudo. Pesquisa de fronteira experimental física, sem revisão por pares ou replicação verificada; não demonstra rede operacional nem comunicação instantânea. PubMed https://pubmed.ncbi.nlm.nih.gov/43072643/ e https://pubmed.ncbi.nlm.nih.gov/42994426/ já tratados. Cobertura parcial; sem auditoria direta de arquivos classificados, contratos, patentes, psi ou aquisição instrumental. Sem deduplicação integral. ASAS/ZAZA sem recalibração; Programa Anímico–Parapsicológico preservado; Conhecimento & Pesquisa: candidato documental novo nesta sequência, não capacidade validada. RIA: comparar taxa útil, fidelidade, perdas, custo e estabilidade com alternativas; sem integração. Glossário: emaranhamento = correlações quânticas; multiplexação = uso de múltiplos canais; baseline = referência comparativa. Ingestão a verificar.",
+  "findings": [
+    {
+      "source_id": "arXiv:2611.30150",
+      "title": "500 Hz atom-atom entanglement distribution over metropolitan-scale fibers",
+      "summary": "Preprint relata 546 Hz em 20 km de fibra; resumo primário consultado, sem replicação independente.",
+      "source_url": "https://arxiv.org/abs/2611.30150",
+      "published_at": "2026-11-23T06:58:34Z",
+      "source_type": "scientific_paper",
+      "ministry_id": "research_evolution",
+      "hypothesis_ids": [],
+      "tags": [
+        "quantum",
+        "preprint",
+        "quantum_networks"
+      ],
+      "confidence": 0.65,
+      "priority": 0.7,
+      "evidence_class": "primary_source",
+      "what_happened": "Demonstração física laboratorial relatada pelos autores.",
+      "background": "Protocolos anteriores enfrentam compromisso entre eficiência e robustez.",
+      "why_it_matters": "Potencial avanço em enlaces de redes quânticas.",
+      "implications": "Candidato a avaliação documental, não integração.",
+      "glossary": {
+        "Hz": "eventos por segundo neste contexto",
+        "multiplexação": "uso de múltiplos canais"
+      },
+      "recommended_action": "Auditar método e comparar fidelidade, taxa útil, perdas e custo.",
+      "limits": "Preprint; resumo apenas; sem replicação, deduplicação integral ou rede operacional demonstrada."
+    }
+  ]
+}
