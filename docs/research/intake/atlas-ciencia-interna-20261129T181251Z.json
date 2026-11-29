@@ -1,0 +1,40 @@
+{
+  "batch_id": "atlas-ciencia-interna-20261129T181251Z",
+  "producer": "ATLAS Ciência Interna",
+  "generated_at": "2026-11-29T18:12:51Z",
+  "report_path": "docs/research/reports/2026-11-29/atlas-ciencia-interna-20261129T181251Z.md",
+  "report": "CI-001: simulação ABBA com 200000 réplicas por cenário controla aproximadamente falso positivo sob deriva log-linear; estudo celular de Mould et al. apurado; RIA caixa escura diferencial; integração parcial, sem experimento físico.",
+  "findings": [
+    {
+      "source_id": "10.1016/j.jphotobiol.2026.113585",
+      "title": "Direct ultra-weak photon emission detection from mammalian cells using a photomultiplier tube-based system",
+      "summary": "Culturas celulares em caixa escura: diferenças sobre meio de 466.85, 483.98 e 154.47 contagens; associação com estresse; resumo sem dados brutos para replicação.",
+      "source_url": "https://doi.org/10.1016/j.jphotobiol.2026.113585",
+      "published_at": "2026-10-23",
+      "source_type": "scientific_paper",
+      "ministry_id": "research_evolution",
+      "hypothesis_ids": [
+        "CI-001"
+      ],
+      "tags": [
+        "UPE",
+        "RIA",
+        "metrologia",
+        "ABBA"
+      ],
+      "confidence": 0.8,
+      "priority": 0.9,
+      "evidence_class": "primary_source",
+      "what_happened": "Detecção em culturas de mamíferos por fotomultiplicadores.",
+      "background": "Emissão ultrafraca associada a metabolismo oxidativo.",
+      "why_it_matters": "Oferece alvo de replicação para calibração cruzada.",
+      "implications": "Candidato a marcador celular, não prova de comunicação.",
+      "glossary": {
+        "UPE": "Emissão ultrafraca de fótons",
+        "ABBA": "Sequência cruzada de quatro blocos"
+      },
+      "recommended_action": "Obter dados brutos e testar arranjo cruzado com fonte calibrada.",
+      "limits": "Resumo apenas; sem validação clínica, causalidade comunicativa ou confirmação de novidade no acervo."
+    }
+  ]
+}
