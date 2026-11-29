@@ -1,0 +1,62 @@
+{
+  "batch_id": "atlas-fechamento-estrategico-20261129T220418Z",
+  "producer": "ATLAS Fechamento Estratégico",
+  "generated_at": "2026-11-29T22:04:18Z",
+  "report_path": "docs/research/reports/2026-11-29/atlas-fechamento-estrategico-20261129T220418Z.md",
+  "report": "Radar recuperado parcialmente: expectativa de manutenção das metas OPEP+ no primeiro trimestre de 2027; Kp previsto 4,67 em 29/11. Comunicado oficial de 29/11 endossa avaliação de capacidade, prevê consultas até março e decisão em 6/6/2027 ou antes, sem explicitar quotas do primeiro trimestre. Reuters e Barron's corroboram adiamento; fontes jornalísticas relatam divergências de Iraque e Cazaquistão. Manutenção de metas no trimestre permanece não formalizada no comunicado examinado. Incentivos: produtores buscam receitas e autonomia; importadores, estabilidade; adiamento pode preservar coesão ou prolongar conflito. Benefício não prova autoria. NOAA: Kp 29/11 às 00/03/06/09/12/15/18 UTC: 3/3,67/2,33/2/3/2,67/1,33; máximo parcial 3,67, diferença -1 ante previsão 4,67; janela incompleta, sem confirmação independente GFZ. Em 28/11 máximo 4,67. Sem imagens ópticas/SAR, AIS, geolocalização, on-chain ou nova liquidação auditados; sem nova validação científica primária. Sem atualização numérica calibrada nos horizontes 72h/7d/30d/90d/1 ano; observar comunicado de quotas, produção e exportações, série Kp completa. Ciência: resultados internos de simulação ABBA e decisão precoce são candidatos, não replicados aqui. Nenhuma intervenção ou acesso privado.",
+  "findings": [
+    {
+      "source_id": "https://www.opec.org/pr-detail/628-29-november-2026.html",
+      "title": "OPEP+ adia decisão de produção",
+      "summary": "Comunicado ministerial endossa avaliação de capacidade e prevê consultas até março e decisão em junho ou antes; não explicita quotas do primeiro trimestre.",
+      "source_url": "https://www.opec.org/pr-detail/628-29-november-2026.html",
+      "published_at": "2026-11-29",
+      "source_type": "official_report",
+      "ministry_id": "research_evolution",
+      "hypothesis_ids": [],
+      "tags": [
+        "energy",
+        "OPEC"
+      ],
+      "confidence": 0.95,
+      "priority": 0.9,
+      "evidence_class": "primary_source",
+      "what_happened": "Decisão posterior programada para 6/6/2027 ou antes.",
+      "background": "Radar esperava manutenção de metas no primeiro trimestre.",
+      "why_it_matters": "Distingue calendário institucional de quota efetiva.",
+      "implications": "Incerteza sobre oferta futura.",
+      "glossary": {
+        "OPEP+": "Organização dos Países Exportadores de Petróleo e parceiros"
+      },
+      "recommended_action": "Comparar quotas formais, produção e exportações agregadas.",
+      "limits": "Comunicado não mede oferta física; divergências reportadas pela Reuters e Barron's."
+    },
+    {
+      "source_id": "https://services.swpc.noaa.gov/products/noaa-planetary-k-index.json#2026-11-29T18:00:00",
+      "title": "Kp recua a 1,33",
+      "summary": "Série provisória de oito estações; máximo parcial 3,67, último valor 1,33 às 18 UTC.",
+      "source_url": "https://services.swpc.noaa.gov/products/noaa-planetary-k-index.json",
+      "published_at": "",
+      "source_type": "official_report",
+      "ministry_id": "research_evolution",
+      "hypothesis_ids": [],
+      "tags": [
+        "space_weather",
+        "forecast_audit"
+      ],
+      "confidence": 0.95,
+      "priority": 0.8,
+      "evidence_class": "primary_source",
+      "what_happened": "Atividade diminuiu durante o dia.",
+      "background": "Previsão matinal 4,67; máximo de ontem 4,67.",
+      "why_it_matters": "Auditoria de intensidade prevista.",
+      "implications": "Previsão enfraquecida, janela ainda incompleta.",
+      "glossary": {
+        "Kp": "Índice planetário de perturbação geomagnética",
+        "NOAA": "Administração Nacional Oceânica e Atmosférica dos EUA"
+      },
+      "recommended_action": "Recuperar série completa e comparar com GFZ.",
+      "limits": "Produto dinâmico provisório; sem segunda rede."
+    }
+  ]
+}
