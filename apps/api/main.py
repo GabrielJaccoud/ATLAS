@@ -1557,3 +1557,21 @@ def observe_possible_world(
 @app.get("/records/{kind}", dependencies=[Depends(require_token)])
 def list_records(kind: str) -> list[dict[str, object]]:
     return list_record_dicts(kind)
+
+
+class AdaptiveEvidence(BaseModel):
+    source_group: str = Field(min_length=1, max_length=200)
+    likelihood_ratio: float = Field(gt=0, le=1000000, allow_inf_nan=False)
+    reliability: float = Field(ge=0, le=1, allow_inf_nan=False)
+
+class AdaptiveDecisionRequest(BaseModel):
+    prior: float = Field(gt=0, lt=1, allow_inf_nan=False)
+    evidence: list[AdaptiveEvidence] = Field(max_length=100)
+    false_alarm_cost: float = Field(default=4, gt=0, le=1000000)
+    missed_event_cost: float = Field(default=1, gt=0, le=1000000)
+    delay_cost: float = Field(default=0, ge=0, le=1000000)
+
+@app.post("/research/adaptive-decision", dependencies=[Depends(require_token)])
+def adaptive_decision(request: AdaptiveDecisionRequest):
+    from atlas.research.adaptive_decision import assess
+    return assess(request.prior, [(e.source_group, e.likelihood_ratio, e.reliability) for e in request.evidence], request.false_alarm_cost, request.missed_event_cost, request.delay_cost)
