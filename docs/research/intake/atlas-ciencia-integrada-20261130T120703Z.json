@@ -1,0 +1,198 @@
+{
+  "batch_id": "atlas-ciencia-integrada-20261130T120703Z",
+  "producer": "ATLAS Ciência Interna Integrada",
+  "generated_at": "2026-11-30T12:07:03Z",
+  "report_path": "docs/research/reports/2026-11-30/atlas-ciencia-integrada-20261130T120703Z.md",
+  "report": "Consolidação de sete propostas internas de 24–30/11/2026. Não são descobertas físicas nem módulos validados. Reconstrução inversa: Comparar mundos causais alternativos; exigir identificabilidade e controles. Validação funcional: Comparar resultado com controle e critério pré-registrado. Inteligência multiescala: Separar escalas e testar estabilidade entre resoluções. Ganho informacional: Medir redução de entropia e ganho fora da amostra. Auditoria preditiva: Preservar previsões, resolução, MAE e Brier. Calibração adaptativa: Ajustar apenas em treino e validar prospectivamente. Integridade temporal: Exigir disponibilidade anterior à emissão; preservar versões. Integração proposta: Evidence Graph → ASAS/ZAZA → Possible Worlds → Auto Research Orchestrator → auditoria → calibração. Bloquear testes sem dados, registrar H0, controles, alternativas, resultados negativos e inconclusivos. Site e app devem consumir a mesma API autenticada. Nenhum deploy confirmado.",
+  "findings": [
+    {
+      "source_id": "atlas-internal-inverse-20261130",
+      "title": "Reconstrução inversa",
+      "summary": "Comparar mundos causais alternativos; exigir identificabilidade e controles.",
+      "source_url": "https://github.com/GabrielJaccoud/ATLAS/blob/atlas-research-data/docs/research/reports/2026-11-30/atlas-ciencia-integrada-20261130T120703Z.md",
+      "published_at": "2026-11-30",
+      "source_type": "internal_hypothesis",
+      "ministry_id": "research_evolution",
+      "hypothesis_ids": [],
+      "tags": [
+        "internal_science",
+        "proposed",
+        "inverse"
+      ],
+      "confidence": 0.5,
+      "priority": 0.9,
+      "evidence_class": "internal_hypothesis",
+      "what_happened": "Consolidação de proposta interna.",
+      "background": "Evolução científica de 24–30 de novembro.",
+      "why_it_matters": "Comparar mundos causais alternativos; exigir identificabilidade e controles.",
+      "implications": "Candidato a módulo computacional.",
+      "glossary": {
+        "H0": "Hipótese nula"
+      },
+      "recommended_action": "Implementar e testar com dados independentes.",
+      "limits": "Sem validação empírica ou implementação confirmada."
+    },
+    {
+      "source_id": "atlas-internal-functional-20261130",
+      "title": "Validação funcional",
+      "summary": "Comparar resultado com controle e critério pré-registrado.",
+      "source_url": "https://github.com/GabrielJaccoud/ATLAS/blob/atlas-research-data/docs/research/reports/2026-11-30/atlas-ciencia-integrada-20261130T120703Z.md",
+      "published_at": "2026-11-30",
+      "source_type": "internal_hypothesis",
+      "ministry_id": "research_evolution",
+      "hypothesis_ids": [],
+      "tags": [
+        "internal_science",
+        "proposed",
+        "functional"
+      ],
+      "confidence": 0.5,
+      "priority": 0.9,
+      "evidence_class": "internal_hypothesis",
+      "what_happened": "Consolidação de proposta interna.",
+      "background": "Evolução científica de 24–30 de novembro.",
+      "why_it_matters": "Comparar resultado com controle e critério pré-registrado.",
+      "implications": "Candidato a módulo computacional.",
+      "glossary": {
+        "H0": "Hipótese nula"
+      },
+      "recommended_action": "Implementar e testar com dados independentes.",
+      "limits": "Sem validação empírica ou implementação confirmada."
+    },
+    {
+      "source_id": "atlas-internal-multiscale-20261130",
+      "title": "Inteligência multiescala",
+      "summary": "Separar escalas e testar estabilidade entre resoluções.",
+      "source_url": "https://github.com/GabrielJaccoud/ATLAS/blob/atlas-research-data/docs/research/reports/2026-11-30/atlas-ciencia-integrada-20261130T120703Z.md",
+      "published_at": "2026-11-30",
+      "source_type": "internal_hypothesis",
+      "ministry_id": "research_evolution",
+      "hypothesis_ids": [],
+      "tags": [
+        "internal_science",
+        "proposed",
+        "multiscale"
+      ],
+      "confidence": 0.5,
+      "priority": 0.9,
+      "evidence_class": "internal_hypothesis",
+      "what_happened": "Consolidação de proposta interna.",
+      "background": "Evolução científica de 24–30 de novembro.",
+      "why_it_matters": "Separar escalas e testar estabilidade entre resoluções.",
+      "implications": "Candidato a módulo computacional.",
+      "glossary": {
+        "H0": "Hipótese nula"
+      },
+      "recommended_action": "Implementar e testar com dados independentes.",
+      "limits": "Sem validação empírica ou implementação confirmada."
+    },
+    {
+      "source_id": "atlas-internal-information-20261130",
+      "title": "Ganho informacional",
+      "summary": "Medir redução de entropia e ganho fora da amostra.",
+      "source_url": "https://github.com/GabrielJaccoud/ATLAS/blob/atlas-research-data/docs/research/reports/2026-11-30/atlas-ciencia-integrada-20261130T120703Z.md",
+      "published_at": "2026-11-30",
+      "source_type": "internal_hypothesis",
+      "ministry_id": "research_evolution",
+      "hypothesis_ids": [],
+      "tags": [
+        "internal_science",
+        "proposed",
+        "information"
+      ],
+      "confidence": 0.5,
+      "priority": 0.9,
+      "evidence_class": "internal_hypothesis",
+      "what_happened": "Consolidação de proposta interna.",
+      "background": "Evolução científica de 24–30 de novembro.",
+      "why_it_matters": "Medir redução de entropia e ganho fora da amostra.",
+      "implications": "Candidato a módulo computacional.",
+      "glossary": {
+        "H0": "Hipótese nula"
+      },
+      "recommended_action": "Implementar e testar com dados independentes.",
+      "limits": "Sem validação empírica ou implementação confirmada."
+    },
+    {
+      "source_id": "atlas-internal-audit-20261130",
+      "title": "Auditoria preditiva",
+      "summary": "Preservar previsões, resolução, MAE e Brier.",
+      "source_url": "https://github.com/GabrielJaccoud/ATLAS/blob/atlas-research-data/docs/research/reports/2026-11-30/atlas-ciencia-integrada-20261130T120703Z.md",
+      "published_at": "2026-11-30",
+      "source_type": "internal_hypothesis",
+      "ministry_id": "research_evolution",
+      "hypothesis_ids": [],
+      "tags": [
+        "internal_science",
+        "proposed",
+        "audit"
+      ],
+      "confidence": 0.5,
+      "priority": 0.9,
+      "evidence_class": "internal_hypothesis",
+      "what_happened": "Consolidação de proposta interna.",
+      "background": "Evolução científica de 24–30 de novembro.",
+      "why_it_matters": "Preservar previsões, resolução, MAE e Brier.",
+      "implications": "Candidato a módulo computacional.",
+      "glossary": {
+        "H0": "Hipótese nula"
+      },
+      "recommended_action": "Implementar e testar com dados independentes.",
+      "limits": "Sem validação empírica ou implementação confirmada."
+    },
+    {
+      "source_id": "atlas-internal-calibration-20261130",
+      "title": "Calibração adaptativa",
+      "summary": "Ajustar apenas em treino e validar prospectivamente.",
+      "source_url": "https://github.com/GabrielJaccoud/ATLAS/blob/atlas-research-data/docs/research/reports/2026-11-30/atlas-ciencia-integrada-20261130T120703Z.md",
+      "published_at": "2026-11-30",
+      "source_type": "internal_hypothesis",
+      "ministry_id": "research_evolution",
+      "hypothesis_ids": [],
+      "tags": [
+        "internal_science",
+        "proposed",
+        "calibration"
+      ],
+      "confidence": 0.5,
+      "priority": 0.9,
+      "evidence_class": "internal_hypothesis",
+      "what_happened": "Consolidação de proposta interna.",
+      "background": "Evolução científica de 24–30 de novembro.",
+      "why_it_matters": "Ajustar apenas em treino e validar prospectivamente.",
+      "implications": "Candidato a módulo computacional.",
+      "glossary": {
+        "H0": "Hipótese nula"
+      },
+      "recommended_action": "Implementar e testar com dados independentes.",
+      "limits": "Sem validação empírica ou implementação confirmada."
+    },
+    {
+      "source_id": "atlas-internal-temporal-20261130",
+      "title": "Integridade temporal",
+      "summary": "Exigir disponibilidade anterior à emissão; preservar versões.",
+      "source_url": "https://github.com/GabrielJaccoud/ATLAS/blob/atlas-research-data/docs/research/reports/2026-11-30/atlas-ciencia-integrada-20261130T120703Z.md",
+      "published_at": "2026-11-30",
+      "source_type": "internal_hypothesis",
+      "ministry_id": "research_evolution",
+      "hypothesis_ids": [],
+      "tags": [
+        "internal_science",
+        "proposed",
+        "temporal"
+      ],
+      "confidence": 0.5,
+      "priority": 0.9,
+      "evidence_class": "internal_hypothesis",
+      "what_happened": "Consolidação de proposta interna.",
+      "background": "Evolução científica de 24–30 de novembro.",
+      "why_it_matters": "Exigir disponibilidade anterior à emissão; preservar versões.",
+      "implications": "Candidato a módulo computacional.",
+      "glossary": {
+        "H0": "Hipótese nula"
+      },
+      "recommended_action": "Implementar e testar com dados independentes.",
+      "limits": "Sem validação empírica ou implementação confirmada."
+    }
+  ]
+}
