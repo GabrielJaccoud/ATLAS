@@ -1250,6 +1250,7 @@ function App() {
         return (
           <>
             <SectionHeader eyebrow="Research & Production" title="Central de Pesquisa" description="Achados, hipóteses, apuração e metas do dia em um único fluxo. O ATLAS mantém notícia, hipótese e conclusão em classes separadas." />
+            <p><a href="./research-lab.html" target="_blank" rel="noopener noreferrer">Abrir laboratório adaptativo experimental</a> — simulação local, sem alertas reais.</p>
             <div className="metric-grid">
               <Metric label="Achados recebidos" value={researchCentral?.findings.length ?? 0} hint="inclui rotina e entrada manual" />
               <Metric label="Pacotes confirmados na API" value={researchCentral?.package_count ?? 0} hint={`${researchCentral?.packages.filter((pkg) => pkg.ingestion_channel === "github_actions_oidc").length ?? 0} via GitHub OIDC`} />
