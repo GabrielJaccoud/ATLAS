@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-ciencia-interna-20261130T184337Z",
+  "producer": "ATLAS Ciência Interna",
+  "generated_at": "2026-11-30T18:43:37Z",
+  "report_path": "docs/research/reports/2026-11-30/atlas-ciencia-interna-20261130T184337Z.md",
+  "report": "CI-001: ABBA-8 cancela deriva logarítmica quadrática teórica; 80000 réplicas sintéticas, falso positivo com curvatura 9.16% (ABBA4) versus 1.00% (ABBA8), poder ABBA8 97.87%. Sem fonte externa nova, sem validação física ou atualização empírica; integração parcial, nenhum candidato RIA externo novo; código operacional pendente.",
+  "findings": []
+}
