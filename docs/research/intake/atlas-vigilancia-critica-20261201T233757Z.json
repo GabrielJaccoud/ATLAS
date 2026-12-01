@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261201T233757Z",
+  "producer": "ATLAS Vigilância Crítica",
+  "generated_at": "2026-12-01T23:37:57Z",
+  "report_path": "docs/research/reports/2026-12-01/atlas-vigilancia-critica-20261201T233757Z.md",
+  "report": "Buscas documentais em NASA, DOE, AARO e PubMed, janela solicitada de sete dias, com aprofundamento DOE. Em 30/11/2026 o DOE publicou https://www.energy.gov/science/ber/articles/repurposing-plastic-waste-engineered-bacteria-make-industrial-precursors relatando rendimento superior a 80% em processo combinado químico e microbiano de valorização de resíduos PET, em células bacterianas, não ensaio humano. DOI indicado 10.1126/sciadv.aee5415, artigo original não auditado; data do experimento e escala industrial não verificadas. Páginas DOE que repetem o comunicado não são fontes independentes. Referência para aprofundamento, não admitida por falta de verificação do artigo e deduplicação integral. H0: vantagem não se mantém em escala industrial; exigir balanço energético, custos e replicação. RIA: nenhuma melhoria computacional demonstrada; não propor integração biológica. NASA e DOE páginas gerais não demonstram novas capacidades classificadas; buscas AARO e PubMed não produziram resultados específicos úteis. Cobertura parcial, sem auditoria de DARPA/IARPA, CIA/FOIA, NNSA, GAO, contratos, patentes ou audiências nesta rodada. Programa Anímico–Parapsicológico preservado sem alteração de hipóteses; nenhum alerta ou recalibração ASAS/ZAZA, teste ou integração. Glossário: DOE Departamento de Energia dos EUA; PET politereftalato de etileno; AARO escritório de resolução de anomalias em todos os domínios; H0 hipótese nula; RIA investigação e assimilação. Ingestão a verificar.",
+  "findings": []
+}
