@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-ciencia-interna-20261201T182344Z",
+  "producer": "ATLAS Ciência Interna",
+  "generated_at": "2026-12-01T18:23:44Z",
+  "report_path": "docs/research/reports/2026-12-01/atlas-ciencia-interna-20261201T182344Z.md",
+  "report": "CI-001: 500000 réplicas sintéticas em 10 cenários; ABBA-8 controla aproximadamente deriva quadrática e deriva aditiva suave, mas artefato aditivo dependente da posição eleva falso positivo a 30,286%. Sem achado externo novo, sem validação física ou operacional; deduplicação global e integração das demais rotinas incompletas.",
+  "findings": []
+}
