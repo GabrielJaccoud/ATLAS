@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261201T194947Z",
+  "producer": "ATLAS Vigilância Crítica",
+  "generated_at": "2026-12-01T19:49:47Z",
+  "report_path": "docs/research/reports/2026-12-01/atlas-vigilancia-critica-20261201T194947Z.md",
+  "report": "Duas buscas públicas com janela solicitada de sete dias (DARPA/IARPA/AARO e PubMed). DARPA https://www.darpa.mil/news/2026/darpa-awards-teams-mxo-pitch-day (30/11) e Anzio repetidos. IARPA https://www.iarpa.gov/research-programs/cosmic descreve programa COSMIC de integração temporal de sensoriamento comercial, lançado em 29/04/2026, sem métricas de desempenho; histórico. DARPA https://www.darpa.mil/research/programs/human-universal-remote (03/11) oportunidade de interfaces por biossinais, abertura 02/12, não demonstração. PubMed 42994426, 43014282, 42815767 repetidos; 43034668 (06/11) framework de benchmark de computação com organoides, fora da janela, apenas metadados. Nenhum achado novo admitido. H0: fusão temporal não melhora necessariamente previsão; proposta de comparar erro Brier e latência em dados históricos com separação temporal, controle de fontes dependentes e dados ausentes; custo e compatibilidade não medidos, rollback por desativação. Sem teste, alerta, recalibração ou integração. Programa Anímico–Parapsicológico preservado. Cobertura documental parcial, sem auditoria de contratos, patentes, CIA, DOE/NNSA, NASA, GAO, audiências ou dados UAP/psi. Deduplicação limitada ao histórico visível. Glossário: IARPA agência de pesquisa avançada de inteligência; DARPA agência de pesquisa avançada de defesa; COSMIC monitoramento espaço-temporal comercial; H0 hipótese nula; UAP fenômenos anômalos não identificados; RIA investigação e assimilação. Ingestão a verificar.",
+  "findings": []
+}
