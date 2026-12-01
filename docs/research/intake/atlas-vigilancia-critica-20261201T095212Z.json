@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261201T095212Z",
+  "producer": "ATLAS Vigilância Crítica",
+  "generated_at": "2026-12-01T09:52:12Z",
+  "report_path": "docs/research/reports/2026-12-01/atlas-vigilancia-critica-20261201T095212Z.md",
+  "report": "Três buscas públicas com janela solicitada de sete dias: DARPA/IARPA/DOE quantum, PubMed neurociência e NASA/AARO UAP. Apresentação DARPA Quantum 2.0 de 04/11/2026 https://www.darpa.mil/sites/default/files/attachment/2026-11/spark-tank-2026-quantum-2.pdf propõe rejeição de interferências estruturadas além da redução de ruído; sem desempenho quantitativo novo auditado, mesmo evento Spark Tank anteriormente registrado. DOE https://www.energy.gov/technologycommercialization/articles/building-quantum-technology-energy-does-sbirsttr-programs-are de 23/11 repetido; NASA https://science.nasa.gov/uap/ relatório de 14/09/2023 repetido. Busca PubMed sem retorno pertinente. Nenhum achado novo admitido. H0: nova técnica não melhora rejeição de interferência frente ao baseline; exigir comparação controlada de falsos alarmes, sensibilidade, custo e latência. Proposta apenas, sem teste, compatibilidade ou custo medidos; rollback por desativação. Sem recalibração ASAS/ZAZA, alerta ou integração RIA. Programa Anímico–Parapsicológico preservado. Cobertura parcial, sem auditoria integral de contratos, patentes, CIA, GAO, NNSA, audiências ou dados instrumentais; deduplicação limitada ao histórico visível. Glossário: DARPA agência de pesquisa avançada de defesa; DOE Departamento de Energia; NASA agência espacial dos EUA; UAP fenômenos anômalos não identificados; H0 hipótese nula; RIA investigação e assimilação; baseline referência comparativa. Ingestão a verificar.",
+  "findings": []
+}
