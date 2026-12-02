@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261202T032703Z",
+  "producer": "ATLAS Vigilância Crítica",
+  "generated_at": "2026-12-02T03:27:03Z",
+  "report_path": "docs/research/reports/2026-12-02/atlas-vigilancia-critica-20261202T032703Z.md",
+  "report": "Busca documental NASA/DOE/AARO e PubMed, seguida de busca específica BridgeRNA. NASA anunciou em 01/12/2026 https://science.nasa.gov/science-research/biological-foundation-model-open-source/ modelo aberto BridgeRNA, com correlação próxima de 0,90 na reconstrução de expressão gênica com 70% dos dados mascarados e desempenho superior a ambos comparadores em 8 de 32 tipos de câncer. Avaliação computacional retrospectiva de dados humanos e murinos, não ensaio clínico. Fonte institucional primária; republicações dependentes. Código, dados, separação de treino/teste e replicação não auditados. Referência nova no histórico visível, não admitida em findings por tipo documental aceito e deduplicação integral não verificados. DOE PET e Europa Clipper repetidos. RIA: avaliar mascaramento de dados em séries públicas não clínicas, comparar imputação simples com modelo adaptativo em blocos temporais, medir MAE, calibração, custo e latência; H0 ausência de ganho fora da amostra; controlar vazamento e dados ausentes não aleatórios. Não confundir imputação com observação. Proposta sem teste, custo e compatibilidade desconhecidos, rollback por desativação. Sem alerta, integração ou recalibração. Programa Anímico–Parapsicológico preservado. Cobertura parcial documental, sem auditoria de contratos, patentes, CIA, DARPA, IARPA, NNSA, GAO, audiências ou dados instrumentais. Ingestão a verificar.",
+  "findings": []
+}
