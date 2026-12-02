@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-ciencia-interna-20261202T185644Z",
+  "producer": "ATLAS Ciência Interna",
+  "generated_at": "2026-12-02T18:56:44Z",
+  "report_path": "docs/research/reports/2026-12-02/atlas-ciencia-interna-20261202T185644Z.md",
+  "report": "CI-001: 650000 réplicas pareadas sintéticas; controle fictício ABBA-8 reduz artefato comum, mas diferença de artefato .1/s eleva falsos positivos de 2.932% em 30 min a 10.630% em 3h. Poder com artefato comum 39.906% a 99.706%. Sem fonte externa nova, sem validação física, pesos empíricos inalterados; integração operacional e deduplicação global pendentes.",
+  "findings": []
+}
