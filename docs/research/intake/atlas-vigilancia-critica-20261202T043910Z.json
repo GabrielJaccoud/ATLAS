@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261202T043910Z",
+  "producer": "ATLAS Vigilância Crítica",
+  "generated_at": "2026-12-02T04:39:10Z",
+  "report_path": "docs/research/reports/2026-12-02/atlas-vigilancia-critica-20261202T043910Z.md",
+  "report": "Três buscas documentais com janela solicitada de sete dias em DARPA/IARPA/AARO, DOE/NASA e Nature. DARPA Albatross e Altered B repetem histórico visível; QBI (https://www.darpa.mil/research/programs/quantum-benchmarking-initiative) confirma programa de avaliação, não vantagem operacional, sem atualização datada verificada. DOE (https://www.energy.gov/technologycommercialization/articles/building-quantum-technology-energy-does-sbirsttr-programs-are), 23/11/2026, fora da janela, distingue maturidade comercial de sensores e necessidade de comparação quântico-clássica; não fornece benchmark específico. Nature retornou referências antigas e páginas gerais. Nenhum achado novo admitido. H0: método quântico não supera melhor alternativa clássica em custo e precisão; exigir benchmark independente com mesma tarefa, orçamento e dados. RIA: sem ganho demonstrado, sem teste ou integração; custo e compatibilidade não medidos, rollback não aplicável. Sem alertas ou recalibração. Programa Anímico–Parapsicológico preservado sem alteração. Cobertura parcial, sem auditoria de CIA, NNSA, GAO, contratos, patentes, audiências ou dados instrumentais; deduplicação limitada ao histórico visível. Glossário: DOE Departamento de Energia dos EUA; DARPA agência de pesquisa avançada de defesa; QBI iniciativa de avaliação quântica; H0 hipótese nula; RIA investigação e assimilação. Ingestão a verificar.",
+  "findings": []
+}
