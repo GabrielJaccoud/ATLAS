@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261202T102739Z",
+  "producer": "ATLAS Vigilância Crítica",
+  "generated_at": "2026-12-02T10:27:39Z",
+  "report_path": "docs/research/reports/2026-12-02/atlas-vigilancia-critica-20261202T102739Z.md",
+  "report": "Três buscas públicas com janela solicitada de sete dias em DOE/NASA/DARPA, Nature/Science e AARO/IARPA/GAO. Resultados predominantemente gerais ou antigos. DOE, matriz de risco científico 2026, vigente desde abril (https://www.energy.gov/documents/science-technology-st-risk-matrix-2026), distingue proteção de pesquisa emergente de controles de classificação existentes; não demonstra capacidade secreta. Genesis Mission (https://www.energy.gov/genesis-mission-demonstration) descreve objetivos institucionais, não resultados validados. Financiamento quântico de 04/11/2025 repetido. Nature Neuroscience retornou índices, sem artigo relevante auditado. Nenhum achado novo admitido; deduplicação limitada ao histórico visível. RIA: proposta de separar restrição de acesso de evidência de capacidade no grafo; H0 ausência de redução de falsos positivos; testar corpus rotulado com fontes dependentes agrupadas, medir precisão, custo e latência; compatibilidade e custo desconhecidos, rollback por desativação. Sem testes, integração, alertas ou recalibração ASAS/ZAZA. Programa Anímico–Parapsicológico preservado. Cobertura parcial documental, sem auditoria de contratos, patentes, CIA, NNSA, audiências ou dados instrumentais. Glossário: DOE Departamento de Energia dos EUA; H0 hipótese nula; RIA investigação e assimilação; UAP fenômenos anômalos não identificados. Ingestão a verificar.",
+  "findings": []
+}
