@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261202T113731Z",
+  "producer": "ATLAS Vigilância Crítica",
+  "generated_at": "2026-12-02T11:37:31Z",
+  "report_path": "docs/research/reports/2026-12-02/atlas-vigilancia-critica-20261202T113731Z.md",
+  "report": "Três buscas públicas com janela solicitada de sete dias: NASA/DOE/DARPA, Nature/Science e AARO/IARPA/GAO. Resultados gerais ou antigos. DOE Genesis Mission https://www.energy.gov/genesis-mission-demonstration e matriz de risco https://www.energy.gov/documents/science-technology-st-risk-matrix-2026 repetem histórico visível. DOE roteiro quântico de 17/09/2026 https://www.energy.gov/science/articles/quantum-inflection-point-charting-science-first-roadmap-nation propõe computador com correção de erros e utilidade científica até 2028; meta, não demonstração. AlphaFold 3 https://www.nature.com/articles/s41586-024-07487-w de 08/05/2024 fora da janela. Nenhum achado novo admitido. H0: método quântico não supera alternativa clássica em tarefa equivalente; exigir comparação independente de precisão, custo e latência. RIA sem ganho demonstrado, teste ou integração; custo e compatibilidade desconhecidos, rollback não aplicável. Programa Anímico–Parapsicológico preservado sem nova evidência admitida. Sem alertas ou recalibração ASAS/ZAZA. Cobertura parcial, sem auditoria de contratos, patentes, CIA, NNSA, audiências ou dados instrumentais; deduplicação limitada ao histórico visível. Glossário: DOE Departamento de Energia dos EUA; H0 hipótese nula; RIA investigação e assimilação; correção de erros quânticos proteção da informação contra erros físicos. Ingestão a verificar.",
+  "findings": []
+}
