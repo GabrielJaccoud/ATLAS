@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261202T001049Z",
+  "producer": "ATLAS Vigilância Crítica",
+  "generated_at": "2026-12-02T00:10:49Z",
+  "report_path": "docs/research/reports/2026-12-02/atlas-vigilancia-critica-20261202T001049Z.md",
+  "report": "Duas buscas documentais com janela de sete dias em IARPA/GAO/AARO e Nature; resultados relevantes anteriores à janela. Nature Communications Biology, 11/11/2026, https://www.nature.com/articles/s42003-026-10477-5, DOI 10.1038/s42003-026-10477-5: um participante de ensaio clínico com esclerose lateral amiotrófica, interface cerebral implantada, 18 sessões, mediana de acerto 97,1% em comandos de fala silenciosamente articulada (acaso 7,14%); não demonstra leitura irrestrita de pensamentos nem generalização clínica. Apenas resumo examinado. GAO, 18/03/2026, https://files.gao.gov/reports/GAO-26-107759/index.html: auditoria aponta lacunas em métricas e coordenação da estratégia quântica dos EUA, não demonstra capacidade classificada. Nenhum achado novo admitido; deduplicação integral não realizada. H0: desempenho da interface não generaliza a novos participantes; exigir validação externa e controles de falsos acionamentos. RIA: nenhuma melhoria computacional demonstrada; sem testes, integração ou recalibração ASAS/ZAZA. Programa Anímico–Parapsicológico preservado; nenhum dado psi novo. Cobertura parcial, sem auditoria instrumental, contratos, patentes, CIA, DARPA, DOE/NNSA, NASA ou audiências. Glossário: GAO órgão de auditoria governamental dos EUA; IARPA agência de pesquisa avançada de inteligência; AARO escritório de resolução de anomalias; H0 hipótese nula; RIA investigação e assimilação. Ingestão a verificar.",
+  "findings": []
+}
