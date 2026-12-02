@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261202T210756Z",
+  "producer": "ATLAS Vigilância Crítica",
+  "generated_at": "2026-12-02T21:07:56Z",
+  "report_path": "docs/research/reports/2026-12-02/atlas-vigilancia-critica-20261202T210756Z.md",
+  "report": "Duas buscas públicas com janela de sete dias. DARPA Albatross https://www.darpa.mil/news/2026/autonomous-soaring-flight-theory-to-reality (01/12/2026) e Laguna https://www.darpa.mil/research/programs/laguna repetem histórico. Science Robotics https://doi.org/10.1126/scirobotics.aej7050 (02/12/2026, data indicada pelo índice) apresenta revisão de consenso dos autores sobre dez desafios da robótica, não demonstração experimental; sem auditoria integral ou deduplicação do acervo, não admitida. Nature recuperou sondas neurais e Neural-LWE já examinados. Nenhum achado novo admitido. RIA: avaliar decomposição de desafios em testes verificáveis; H0 ausência de ganho sobre processo vigente; comparar precisão, custo e latência em corpus independente; custo e compatibilidade desconhecidos, rollback por desativação. Sem testes, integração, alertas ou recalibração ASAS/ZAZA. Programa Anímico–Parapsicológico preservado. Cobertura parcial, sem auditoria de contratos, patentes, CIA, DOE/NNSA, NASA, GAO, audiências ou dados brutos. Glossário: DARPA agência de pesquisa avançada de defesa; H0 hipótese nula; RIA investigação e assimilação. Ingestão a verificar.",
+  "findings": []
+}
