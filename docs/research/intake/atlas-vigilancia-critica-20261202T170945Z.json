@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261202T170945Z",
+  "producer": "ATLAS Vigilância Crítica",
+  "generated_at": "2026-12-02T17:09:45Z",
+  "report_path": "docs/research/reports/2026-12-02/atlas-vigilancia-critica-20261202T170945Z.md",
+  "report": "Duas buscas públicas com janela de sete dias em DARPA/IARPA/AARO e Nature. QBI (https://www.darpa.mil/research/programs/quantum-benchmarking-initiative) mantém lista de 08/10/2026, já examinada; objetivo de utilidade econômica até 2033 não é demonstração. Lift Challenge 2 (https://www.darpa.mil/research/challenges/lift/dlc-2) apresenta desafio público e aviso de 23/11/2026, fora da janela; metas futuras não equivalem a capacidade demonstrada, e resultados anteriores são relato institucional sem auditoria independente nesta rodada. Nature retornou revisões antigas e páginas genéricas, sem novo estudo primário admitido. Nenhum achado novo admitido; deduplicação limitada ao histórico visível. Cobertura parcial, sem inspeção de dados multimodais brutos, contratos, patentes, NASA, CIA, DOE/NNSA, GAO ou audiências. Programa Anímico–Parapsicológico preservado sem mudança. H0: ausência de ganho sobre baseline; exigir controles equivalentes e replicação independente. RIA: nenhum candidato validado, teste, integração ou alteração de segurança; custo e compatibilidade não medidos, rollback não aplicável. Sem alertas ou recalibração ASAS/ZAZA. Glossário: DARPA agência de pesquisa avançada de defesa; QBI iniciativa de avaliação quântica; H0 hipótese nula; RIA investigação e assimilação. Ingestão a verificar.",
+  "findings": []
+}
