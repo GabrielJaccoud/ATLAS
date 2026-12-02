@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261202T011620Z",
+  "producer": "ATLAS Vigilância Crítica",
+  "generated_at": "2026-12-02T01:16:20Z",
+  "report_path": "docs/research/reports/2026-12-02/atlas-vigilancia-critica-20261202T011620Z.md",
+  "report": "Duas buscas documentais com janela solicitada de sete dias em DARPA/IARPA/AARO e Nature/Science. DARPA AMCOM-DI https://www.darpa.mil/research/programs/amcom-di publicado 03/11/2026, abertura prevista 02/12: solicitação de pesquisa, não demonstração; anterior à janela. Interesse metodológico civil: valor esperado da informação e custo de investigação. Nature https://www.nature.com/articles/s44335-026-00105-0 publicado 02/11/2026: modelo teórico de redes iontrônicas bioinspiradas, sem validação de hardware auditada. DARPA MXO https://www.darpa.mil/about/offices/mxo menciona avanço de equipes QBI à etapa final, sem data específica verificada ou desempenho demonstrado. Nenhum achado novo admitido; deduplicação limitada ao histórico visível. H0: seleção adaptativa de documentos não melhora custo e precisão; comparar corpus congelado com política fixa, controlar fontes derivadas, medir Brier, latência e custo; proposta sem teste, compatibilidade desconhecida, rollback por desativação. Programa Anímico–Parapsicológico preservado, sem evidência psi nova admitida. Sem alertas, recalibração ou integração. Cobertura parcial, sem auditoria de contratos, patentes, CIA, DOE/NNSA, NASA, GAO, audiências ou dados instrumentais. Glossário: DARPA agência de pesquisa avançada de defesa; IARPA agência de pesquisa avançada de inteligência; AARO escritório de resolução de anomalias; QBI iniciativa de benchmarking quântico; H0 hipótese nula; RIA investigação e assimilação. Ingestão a verificar.",
+  "findings": []
+}
