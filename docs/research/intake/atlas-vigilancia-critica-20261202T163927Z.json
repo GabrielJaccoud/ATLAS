@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261202T163927Z",
+  "producer": "ATLAS Vigilância Crítica",
+  "generated_at": "2026-12-02T16:39:27Z",
+  "report_path": "docs/research/reports/2026-12-02/atlas-vigilancia-critica-20261202T163927Z.md",
+  "report": "Duas buscas públicas com janela de sete dias: DOE/IARPA/AARO e Nature/neurotecnologia. DOE, 23/11/2026, https://www.energy.gov/technologycommercialization/articles/building-quantum-technology-energy-does-sbirsttr-programs-are : comunicado institucional sobre comercialização quântica, chamada de 30/10 e prazo de 16/12; mais de 200 casos potenciais identificados, não demonstrações. Fora da janela prioritária. DOE 04/11/2025 anunciou renovação de cinco centros, não novidade. Nature retornou revisão neuromórfica https://www.nature.com/articles/s44385-026-00074-w anterior à janela, sem auditoria experimental. Nenhum achado novo admitido; deduplicação limitada ao histórico visível. H0: tecnologia não supera alternativa clássica; exigir teste equivalente, custo, precisão e latência. RIA sem ganho demonstrado, sem integração ou testes; rollback não aplicável. Sem alertas ou recalibração ASAS/ZAZA. Programa Anímico–Parapsicológico preservado, sem nova evidência admitida. Cobertura parcial: sem auditoria de contratos, patentes, CIA, NASA, NNSA, GAO, audiências ou dados brutos. Glossário: DOE Departamento de Energia dos EUA; IARPA agência de pesquisa avançada de inteligência; AARO escritório de resolução de anomalias; SBIR/STTR programas de inovação e transferência tecnológica para pequenas empresas; H0 hipótese nula. Ingestão a verificar.",
+  "findings": []
+}
