@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261202T051743Z",
+  "producer": "ATLAS Vigilância Crítica",
+  "generated_at": "2026-12-02T05:17:43Z",
+  "report_path": "docs/research/reports/2026-12-02/atlas-vigilancia-critica-20261202T051743Z.md",
+  "report": "Duas consultas públicas com janela de sete dias em AARO/GAO/IARPA e Nature/Science. Nature Nanotechnology, 30/11/2026, DOI 10.1038/s41565-026-02333-8, https://www.nature.com/articles/s41565-026-02333-8: pesquisa de material neuromórfico dissipativo com plasticidade estrutural para processamento temporal. Apenas trecho do resumo e metadados recuperados; acesso integral falhou HTTP 500. Nature, 30/11, https://www.nature.com/articles/d41586-026-03882-7, reportagem sobre computação quântica em biologia, não demonstração primária. GAO https://www.gao.gov/science-technology lista relatório de IA e cibersegurança de 20/11 já discutido. Nenhum achado admitido por insuficiência de auditoria e deduplicação integral. RIA: proposta de comparar memória temporal adaptativa com modelo fixo em séries públicas, H0 ausência de ganho, controle temporal sem vazamento, métricas MAE, Brier, custo e latência; custo e compatibilidade desconhecidos, rollback por desativação. Sem testes ou integração. Programa Anímico–Parapsicológico preservado; sem alertas ou recalibração. Cobertura parcial, sem auditoria instrumental, contratos, patentes, CIA, DOE/NNSA, NASA, DARPA ou audiências. Glossário: neuromórfico inspirado no processamento neural; H0 hipótese nula; RIA investigação e assimilação; GAO órgão de auditoria dos EUA; MAE erro absoluto médio. Ingestão a verificar.",
+  "findings": []
+}
