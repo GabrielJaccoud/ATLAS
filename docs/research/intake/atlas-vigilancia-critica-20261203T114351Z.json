@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261203T114351Z",
+  "producer": "ATLAS Vigilância Crítica",
+  "generated_at": "2026-12-03T11:43:51Z",
+  "report_path": "docs/research/reports/2026-12-03/atlas-vigilancia-critica-20261203T114351Z.md",
+  "report": "Duas buscas públicas com janela de sete dias (AARO/IARPA/GAO e Nature). Nenhum achado admitido como novo: Nature 25/11 relata metrologia quântica em circuito supercondutor, ganho de 19,20 ± 0,20 dB sobre limite quântico padrão em deslocamento (https://doi.org/10.1038/s41586-026-11353-2); novidade frente ao acervo não verificada. Nature Communications 02/12 relata cristal optomecânico mais resistente a ruído térmico induzido por laser em criogenia (https://doi.org/10.1038/s41467-026-79092-6), publicação antecipada revisada por pares; dados quantitativos não examinados. Nature 02/12 sobre interocepção (https://doi.org/10.1038/s41586-026-11340-7), apenas trecho introdutório recuperado; modelo experimental não verificado. Sem replicação independente verificada. H0: nenhum ganho transferível ao ATLAS; comparar ruído e precisão em condições equivalentes, sem integração física. Nenhum candidato RIA validado, alerta ou promoção ASAS/ZAZA. Programa Anímico–Parapsicológico sem alteração. Cobertura parcial textual; contratos, patentes, FOIA, dados brutos e baseline operacional não auditados. Deduplicação limitada ao histórico visível. Glossário: dB=decibel; interocepção=percepção de sinais internos; UAP=fenômenos anômalos não identificados; RIA=investigação e assimilação; FOIA=lei de acesso à informação dos EUA. Ingestão a verificar.",
+  "findings": []
+}
