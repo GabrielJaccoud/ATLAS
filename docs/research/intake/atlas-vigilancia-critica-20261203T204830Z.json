@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261203T204830Z",
+  "producer": "ATLAS Vigilância Crítica",
+  "generated_at": "2026-12-03T20:48:30Z",
+  "report_path": "docs/research/reports/2026-12-03/atlas-vigilancia-critica-20261203T204830Z.md",
+  "report": "Triagem pública em 03/12/2026: NASA/NIH QuSAFE (29/10/2026), https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/center-of-excellence-for-collaborative-innovation-coeci/nih-nasa-qusafe-challenge/ — desafio de sensores quânticos para modelos in vitro, incluindo organoides, inscrições previstas 15/12/2026 a 27/07/2027, até US$ 7,1 milhões em prêmios. Programa confirmado, não resultado experimental nem validação clínica. DARPA oportunidades https://www.darpa.mil/research/programs/addressing-underrepresentation-data-augmentation recupera GEMSTONE, SCOPE e outros tópicos já citados; IARPA https://www.iarpa.gov/engage-with-us/open-r-d-opportunities sem chamadas abertas na página consultada. Busca AARO/DOE não retornou achado pertinente. Deduplicação integral não confirmada; QuSAFE é referência anterior à rodada, não admitida como novidade. Nenhuma promoção ASAS/ZAZA, alerta ou mudança no Programa Anímico–Parapsicológico. RIA: proposta civil de avaliar sensibilidade versus ruído em dados públicos; baseline detector convencional, H0 ausência de ganho, controle mesmos dados, métricas falsos positivos e sensibilidade, custo e compatibilidade desconhecidos, offline, rollback desativação; nenhum teste realizado. Cobertura textual parcial, sem auditoria de patentes, contratos, CIA/FOIA, GAO ou dados brutos. Nenhuma alteração operacional. Ingestão a verificar após commit.",
+  "findings": []
+}
