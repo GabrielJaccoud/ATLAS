@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-ciencia-interna-20261203T183304Z",
+  "producer": "ATLAS Ciência Interna",
+  "generated_at": "2026-12-03T18:33:04Z",
+  "report_path": "docs/research/reports/2026-12-03/atlas-ciencia-interna-20261203T183304Z.md",
+  "report": "CI-001: 1.2 milhão de amostras gaussianas sintéticas; limiar robusto controla erro sob limite de viés válido, mas efeito .2/s e viés .1/s impedem poder uniforme acima de 1%. Modelo simplificado, sem validação física, sem fonte externa nova; integração e deduplicação global pendentes.",
+  "findings": []
+}
