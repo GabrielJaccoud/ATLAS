@@ -1,0 +1,7 @@
+# ATLAS — Vigilância Crítica
+
+2026-12-04 11:26:01 UTC
+
+Triagem documental parcial de NASA, DOE/AARO (busca conjunta) e Nature. Quantum automated learning (https://doi.org/10.1038/s41467-026-79780-3, 03/12) é recorrente. Hydrocrine regulation of the brain milieu by the choroid plexus (https://doi.org/10.1038/s41593-026-02539-y, 03/12) é revisão conceitual, sem novo experimento identificado; não admitida por falta de ganho aplicável demonstrado e deduplicação integral. Reportagem Nature de 30/11 sobre computação quântica em biologia (https://doi.org/10.1038/d41586-026-03882-7) é fonte secundária, não demonstra vantagem generalizada. NASA FAQ UAP (https://science.nasa.gov/uap/faqs/) é referência histórica, não novidade. Nenhuma hipótese promovida, alerta ou candidato RIA novo; Programa Anímico–Parapsicológico preservado. H0: ausência de evidência adicional admissível; sem atualização probabilística. Sem testes, mudanças de código ou permissões. Cobertura textual parcial; DARPA, IARPA, CIA, GAO, contratos, patentes, audiências e demais áreas não auditados individualmente. Workflow da edição anterior, commit d7745d7ec9fa0e4d7efa2377382ee2e6cd4b22db, confirmado completed/success, run 47312200377. Ingestão desta edição a verificar após publicação.
+
+Glossário: UAP — fenômenos anômalos não identificados; H0 — hipótese nula; RIA — processo investigativo e de assimilação; API — interface de programação de aplicações.
