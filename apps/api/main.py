@@ -46,6 +46,7 @@ from atlas.worlds.programs import default_world_programs
 from atlas.worlds.synthesis import WorldTechnologySynthesizer
 from atlas.opportunities import Opportunity
 from atlas.research import ResearchStatus
+from atlas.research.evidence_consistency import AuditRequest, audit as audit_evidence
 
 from .auth import create_session_token, verify_session_token
 from .db import get_record, init_db, list_record_dicts, save_record
@@ -1575,3 +1576,18 @@ class AdaptiveDecisionRequest(BaseModel):
 def adaptive_decision(request: AdaptiveDecisionRequest):
     from atlas.research.adaptive_decision import assess
     return assess(request.prior, [(e.source_group, e.likelihood_ratio, e.reliability) for e in request.evidence], request.false_alarm_cost, request.missed_event_cost, request.delay_cost)
+
+
+@app.post("/research/evidence-consistency", dependencies=[Depends(require_token)])
+def evidence_consistency(request: AuditRequest) -> dict[str, object]:
+    result = audit_evidence(request)
+    if request.save:
+        audit_id = f"evidence-audit:{uuid4().hex}"
+        result["audit_id"] = audit_id
+        save_record("evidence_consistency", audit_id, title="Auditoria de coerência", data=result)
+    return result
+
+
+@app.get("/research/evidence-consistency/history", dependencies=[Depends(require_token)])
+def evidence_consistency_history() -> list[dict[str, object]]:
+    return [row["data"] for row in list_record_dicts("evidence_consistency")[:20]]
