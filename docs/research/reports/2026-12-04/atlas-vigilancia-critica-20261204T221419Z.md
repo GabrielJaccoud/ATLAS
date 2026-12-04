@@ -1,0 +1,7 @@
+# ATLAS — Vigilância Crítica
+
+04/12/2026 — 22:14 UTC
+
+Triagem textual parcial em DOE e Nature. DOE: https://www.energy.gov/technologycommercialization/articles/building-quantum-technology-energy-does-sbirsttr-programs-are descreve oportunidades de comercialização e edital de 30/10/2026, não demonstra vantagem operacional. Nature: https://doi.org/10.1038/s41534-026-01406-9, publicado 04/12/2026, artigo teórico aceito sobre recursos termodinâmicos não clássicos; resumo não permite auditar hipóteses matemáticas ou extrapolar para propulsão, energia livre ou ATLAS. Sem experimento biológico ou demonstração de hardware identificada. https://www.nature.com/subjects/neuroscience/neuro lista revisão de 03/12 sobre hubs corticais, sem auditoria integral. Nenhum achado admitido; deduplicação limitada ao histórico visível. H0: ausência de ganho operacional demonstrado; nenhum novo candidato RIA, teste, alerta ou atualização probabilística. Programa Anímico–Parapsicológico preservado sem alteração; cobertura insuficiente. Demais instituições, contratos, patentes e multimodal não auditados. Sem alterações de código ou segurança. Ingestão a verificar.
+
+Glossário: DOE — Departamento de Energia dos EUA; H0 — hipótese nula; RIA — processo investigativo de assimilação; API — interface de programação de aplicações. Próxima etapa: obter texto integral e verificar condições matemáticas e comparação clássica antes de admitir o artigo. Nenhuma promoção.
