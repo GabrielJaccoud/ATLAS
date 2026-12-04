@@ -1,0 +1,5 @@
+# ATLAS — Vigilância Crítica
+
+04/12/2026
+
+Triagem textual parcial em IARPA e Nature. https://www.iarpa.gov/newsroom apresenta anúncios de abril e julho de 2026, sem novidade de dezembro identificada. https://www.nature.com/subjects/neuroengineering lista estudo de 01/12/2026 sobre maturação de organoides medulares; https://www.nature.com/subjects/brain-machine-interface lista estudo de 26/11/2026 sobre estabilidade de interfaces intracorticais até 7,3 anos. Ambos permanecem em fila de leitura primária, sem admissão por falta de auditoria de métodos e deduplicação integral. Nenhuma evidência nova admitida. H0: ausência de ganho demonstrado para ATLAS. Sem promoção, alerta, teste ou alteração de código. Programa Anímico–Parapsicológico sem alteração; cobertura insuficiente. Demais instituições, contratos, patentes e multimodal não auditados. RIA: manter candidatos existentes; verificar controles, independência, custo e baseline antes de promover. Ingestão a verificar.
