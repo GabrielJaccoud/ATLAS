@@ -1,0 +1,42 @@
+{
+  "batch_id": "atlas-evidence-consistency-20261204T130603Z",
+  "producer": "atlas-evidence-consistency",
+  "generated_at": "2026-12-04T13:06:03Z",
+  "report_path": "docs/research/reports/2026-12-04/atlas-evidence-consistency-20261204T130603Z.md",
+  "report": "Aquisição tecnológica experimental: motor de coerência documental, integrado a API autenticada e interface compartilhada web/mobile. 28 testes específicos, 109 testes totais e build Vite passaram; Ruff passou. Contradições numéricas de mesmo escopo, versões, dependência declarada, cortes temporais e lacunas. Exemplo Kp sintético, sem confirmação física. H0: ausência de ganho na perda ponderada ante leitura manual; teste histórico não executado por falta de corpus rotulado independente, versões e timestamps. PR #16 em rascunho; sem implantação em produção, sem alerta automático, sem promoção operacional.",
+  "findings": [
+    {
+      "source_id": "atlas:evidence-consistency-engine:v0.1.0",
+      "title": "Motor de coerência interna das evidências — implementação experimental v0.1.0",
+      "summary": "Implementação interna testada localmente: comparação estrita de restrições numéricas, proveniência, versões e disponibilidade temporal; 28 testes específicos e 109 no total. Não constitui confirmação física ou validação histórica.",
+      "what_happened": "Foi implementado um motor determinístico de auditoria, API autenticada e laboratório web/mobile compartilhado.",
+      "background": "Evolução da ciência interna ATLAS: identidade, integridade temporal e assimilação científica, a partir de possível divergência entre tabela e texto em boletim. Exemplo de teste sintético.",
+      "why_it_matters": "Evita tratar alegações incompatíveis ou de escopos distintos como evidência convergente.",
+      "implications": "Pode reduzir erros de interpretação; ganho operacional é hipótese ainda não validada.",
+      "glossary": {
+        "H0": "Hipótese nula, ausência de ganho frente ao baseline.",
+        "API": "Interface de programação de aplicações.",
+        "Kp": "Índice planetário de atividade geomagnética.",
+        "baseline": "Método de referência para comparação."
+      },
+      "recommended_action": "Reunir corpus histórico rotulado por avaliadores independentes; congelar versões e timestamps; medir precisão, revocação, latência e perda ponderada; revisar antes de promover.",
+      "limits": "Sem extração automática de texto, conversão implícita de unidades, confirmação física, calibração empírica, implantação ou envio autônomo de alertas. Dependência declarada não comprova independência.",
+      "source_url": "https://github.com/GabrielJaccoud/ATLAS/blob/5184f00da8a0f8d14671662a58d4c8c3d16cba20/docs/research/evidence-consistency-v0.1.md",
+      "published_at": "2026-12-04T13:06:03Z",
+      "source_type": "technical_report",
+      "ministry_id": "research_evolution",
+      "hypothesis_ids": [],
+      "tags": [
+        "evidence-consistency",
+        "provenance",
+        "temporal-integrity",
+        "ria",
+        "aro",
+        "experimental"
+      ],
+      "confidence": 0.9,
+      "priority": 0.9,
+      "evidence_class": "internal_implementation_tested"
+    }
+  ]
+}
