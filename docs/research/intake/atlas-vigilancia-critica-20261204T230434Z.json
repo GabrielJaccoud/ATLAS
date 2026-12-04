@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261204T230434Z",
+  "producer": "ATLAS Vigilância Crítica",
+  "generated_at": "2026-12-04T23:04:34Z",
+  "report_path": "docs/research/reports/2026-12-04/atlas-vigilancia-critica-20261204T230434Z.md",
+  "report": "Triagem parcial IARPA (https://www.iarpa.gov/), Nature (https://www.nature.com/neuro/research-articles?year=2026) e npj Quantum Information. IARPA apresenta anúncios de abril e julho, recorrentes. Artigos de emaranhamento e termodinâmica de 04/12 já discutidos: https://doi.org/10.1038/s41563-026-02805-1 e https://doi.org/10.1038/s41534-026-01406-9. Catálogo Nature Neuroscience aponta estudo de 04/12 sobre TDP-43 e neurodegeneração, sem auditoria do artigo primário ou modelo experimental; não admitido. Busca AARO/NNSA sem resultado útil retornado. Nenhum achado novo admitido; deduplicação limitada ao histórico visível. H0: ausência de ganho demonstrado; sem teste, candidato novo, alerta ou atualização probabilística. Programa Anímico–Parapsicológico preservado sem alteração; cobertura insuficiente. Demais instituições, patentes, contratos e multimodal não auditados. Sem mudanças de código ou segurança. Auditoria: workflow ATLAS Research Intake da edição anterior, commit 8d3c0c6497759525132cc0c5618c5b2f475d6aac, run 47436329187, concluído com sucesso; ingestão anterior confirmada pelo critério solicitado, sem verificação direta da API. Ingestão desta edição a verificar. Glossário: IARPA agência de pesquisa avançada de inteligência; TDP-43 proteína ligante de RNA; H0 hipótese nula.",
+  "findings": []
+}
