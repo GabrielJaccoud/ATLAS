@@ -1,0 +1,5 @@
+# ATLAS Vigilância Crítica — 04/12/2026 10:02:24 UTC
+
+Triagem documental de DARPA e literatura Nature. GEMSTONE e SCOPE, publicados em 02/12/2026, já constam da edição anterior: https://www.darpa.mil/research/programs/gemstone e https://www.darpa.mil/research/programs/scope. São solicitações de pesquisa, não capacidades demonstradas. Nenhum achado novo admitido; nenhuma promoção ASAS/ZAZA, alerta ou candidato RIA novo. Programa Anímico–Parapsicológico sem alteração. Cobertura parcial: sem auditoria multimodal, contratos, patentes, demais instituições ou deduplicação integral. Nenhum teste ou alteração operacional. Ingestão a verificar após commit.
+
+DARPA: Agência de Projetos de Pesquisa Avançada de Defesa. H0: nenhuma capacidade adicional demonstrada pelos documentos. Critério de revisão: resultados técnicos independentes ou documentação de execução.
