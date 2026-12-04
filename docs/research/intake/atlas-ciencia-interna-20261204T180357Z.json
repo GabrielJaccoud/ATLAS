@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-ciencia-interna-20261204T180357Z",
+  "producer": "ATLAS Ciência Interna",
+  "generated_at": "2026-12-04T18:03:57Z",
+  "report_path": "docs/research/reports/2026-12-04/atlas-ciencia-interna-20261204T180357Z.md",
+  "report": "CI-001: 900 mil pares sintéticos; correção assinada controla erro sob viés estável; calibração plug-in falha. Sem fonte externa nova verificada; validação física e integração pendentes.",
+  "findings": []
+}
