@@ -1,0 +1,62 @@
+{
+  "batch_id": "atlas-fechamento-estrategico-20261204T215644Z",
+  "producer": "ATLAS Fechamento Estratégico",
+  "generated_at": "2026-12-04T21:56:44Z",
+  "report_path": "docs/research/reports/2026-12-04/atlas-fechamento-estrategico-20261204T215644Z.md",
+  "report": "Radar original recuperado. Brent 92,16→91,63; WTI 83,69→83,15 (Reuters). BLS -6 mil empregos, desemprego 4%; Congresso reproduz mesma origem. NOAA máximo previsto 5→4,67 (G1 por arredondamento), observado provisório máximo 3,33 até 18 UTC; previsão matinal da janela 03–06 enfraquecida. UKMTO #230 incêndio de causa desconhecida; #229 relato verificado de incidente anterior. Sem SAR, AIS bruto, geolocalização independente ou on-chain. Ciência parcial sem artigo novo validado. RIA normalização Kp: três casos manuais, benchmark e implantação pendentes. Sem probabilidades próprias, alertas ou intervenções. Deduplicação parcial. Ingestão a verificar.",
+  "findings": [
+    {
+      "source_id": "USDL-26-1747",
+      "title": "Emprego americano praticamente estagnado em novembro",
+      "summary": "BLS reporta -6000 postos não agrícolas e desemprego de 4%; duas pesquisas distintas, sujeitas a revisão.",
+      "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm?zd_campaign=3828&zd_source=hrt&zd_term=hanigoldstein",
+      "published_at": "2026-12-04T13:30:00Z",
+      "source_type": "official_report",
+      "ministry_id": "research_evolution",
+      "hypothesis_ids": [],
+      "tags": [
+        "economy",
+        "employment"
+      ],
+      "confidence": 0.95,
+      "priority": 0.8,
+      "evidence_class": "primary_source",
+      "what_happened": "Divulgação de novembro em 04/12.",
+      "background": "Radar anterior à publicação.",
+      "why_it_matters": "Sinal de demanda e política monetária.",
+      "implications": "Pode reduzir expectativas de crescimento; não prova recessão.",
+      "glossary": {
+        "BLS": "Agência de estatísticas do trabalho dos EUA"
+      },
+      "recommended_action": "Acompanhar revisões e indicadores independentes.",
+      "limits": "Arquivo permanente inacessível; Congresso reproduz mesma fonte; confiança documental não calibrada."
+    },
+    {
+      "source_id": "NOAA-DAYTDF-20261204T123000Z",
+      "title": "Revisão geomagnética de 4 de dezembro",
+      "summary": "Máximo previsto 4,67 classificado G1; máximo observado provisório 3,33 até 18 UTC em série separada.",
+      "source_url": "https://forecast.weather.gov/product.php?format=txt&glossary=0&issuedby=TDF&product=DAY&site=NWS&version=1",
+      "published_at": "2026-12-04T12:30:00Z",
+      "source_type": "official_report",
+      "ministry_id": "research_evolution",
+      "hypothesis_ids": [],
+      "tags": [
+        "space_weather",
+        "forecast_revision"
+      ],
+      "confidence": 0.95,
+      "priority": 0.7,
+      "evidence_class": "primary_source",
+      "what_happened": "Revisão do máximo de 5 para 4,67.",
+      "background": "Radar 00:30 UTC apresentava conflito narrativo.",
+      "why_it_matters": "Auditar previsão e categorias arredondadas.",
+      "implications": "G1 ainda provável segundo agência; não ocorrência confirmada.",
+      "glossary": {
+        "Kp": "Índice geomagnético",
+        "G1": "Tempestade geomagnética leve"
+      },
+      "recommended_action": "Comparar série final e rede independente.",
+      "limits": "URL dinâmica; mesma agência; deduplicação global incompleta."
+    }
+  ]
+}
