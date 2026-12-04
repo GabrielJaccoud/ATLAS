@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261204T134217Z",
+  "producer": "ATLAS Vigilância Crítica",
+  "generated_at": "2026-12-04T13:42:17Z",
+  "report_path": "docs/research/reports/2026-12-04/atlas-vigilancia-critica-20261204T134217Z.md",
+  "report": "Triagem textual parcial de DOE, DARPA e Nature. DOE Genesis Mission, balanço de 24/11/2026 (https://www.energy.gov/articles/fact-sheet-energy-department-delivering-president-trumps-genesis-mission): relata 297 projetos, 369 instituições e implantação do supercomputador Lux; meta quântica para 2028 não é capacidade demonstrada. Fonte institucional única, anterior à rodada, sem auditoria independente ou deduplicação integral. DARPA catálogo https://www.darpa.mil/research/programs/narcissus: GEMSTONE, SCOPE e UC-RAPIDS recorrentes. Nature https://doi.org/10.1038/s41467-026-79780-3 e https://doi.org/10.1038/s41593-026-02539-y recorrentes. DOE destaque sobre plasma de 03/12 também recorrente. Nenhum achado novo admitido. H0: ausência de ganho demonstrado para ATLAS; sem atualização probabilística, alerta ou candidato RIA novo. Programa Anímico–Parapsicológico preservado; cobertura específica insuficiente. Sem testes ou mudanças de código/permissões. Apuração multimodal, CIA, GAO, IARPA, AARO, NNSA, NASA, patentes e contratos não auditados individualmente. Glossário: DOE Departamento de Energia; DARPA agência de pesquisa avançada de defesa; H0 hipótese nula; RIA processo de assimilação. Ingestão a verificar.",
+  "findings": []
+}
