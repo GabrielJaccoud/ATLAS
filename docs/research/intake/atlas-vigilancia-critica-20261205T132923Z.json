@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261205T132923Z",
+  "producer": "ATLAS Vigilância Crítica",
+  "generated_at": "2026-12-05T13:29:23Z",
+  "report_path": "docs/research/reports/2026-12-05/atlas-vigilancia-critica-20261205T132923Z.md",
+  "report": "Triagem parcial: DARPA GEMSTONE https://www.darpa.mil/research/programs/gemstone e SCOPE https://www.darpa.mil/research/programs/scope (DPA27TZ03-DV001, 02/12/2026) são solicitações públicas, não capacidades demonstradas. NASA https://www.nasa.gov/missions/station/iss-research/cold-atom-laboratory/nasa-demonstrates-ultra-cool-quantum-sensor-for-first-time-in-space/ é contexto histórico de 2024. Demais áreas sem novidade suficientemente verificada; Congress.gov bloqueado; patentes, contratos e multimodal não auditados. RIA: priorização de mensagens de pesquisa por relevância versus FIFO, H0 sem ganho, métricas perda de evidência crítica, latência e custo; testes pendentes, rollback por desativação. Programa Anímico–Parapsicológico preservado. Sem alertas ou promoção. Esquema de tipos de fonte e deduplicação integral não confirmados, portanto nenhuma entrada admitida. Ingestão a verificar.",
+  "findings": []
+}
