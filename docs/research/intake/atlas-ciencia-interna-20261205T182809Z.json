@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-ciencia-interna-20261205T182809Z",
+  "producer": "ATLAS Ciência Interna",
+  "generated_at": "2026-12-05T18:28:09Z",
+  "report_path": "docs/research/reports/2026-12-05/atlas-ciencia-interna-20261205T182809Z.md",
+  "report": "CI-001: 800 mil erros sintéticos; calibração simétrica cancela deriva linear sob premissas; curvatura e validação operacional pendentes. Nenhuma fonte externa nova verificada; demais rotinas não recuperadas.",
+  "findings": []
+}
