@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261205T190827Z",
+  "producer": "ATLAS Vigilância Crítica",
+  "generated_at": "2026-12-05T19:08:27Z",
+  "report_path": "docs/research/reports/2026-12-05/atlas-vigilancia-critica-20261205T190827Z.md",
+  "report": "Triagem documental parcial em 05/12/2026. Buscas em DARPA/IARPA/AARO, NASA/DOE e Nature. Artigo de 03/12 sobre Brain-state Foundation Modeling (https://doi.org/10.1038/s44488-026-00036-6): resumo define paradigma de caracterização neurofisiológica; texto integral inacessível, estágio experimental e desempenho não verificados. Pesquisa de fronteira, não capacidade clínica comprovada. NASA/NIH QuSAFE (https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/center-of-excellence-for-collaborative-innovation-coeci/nih-nasa-qusafe-challenge/), anúncio de 29/10, inscrições previstas 15/12: desafio público de sensoriamento quântico em modelos in vitro, não resultado experimental. DARPA QBI reapareceu, já discutida. Nenhuma evidência extraordinária admitida. Programa Anímico–Parapsicológico mantido no escopo. Busca do DOI no GitHub sem resultados, mas limitada à branch padrão; deduplicação integral não confirmada. Nenhum achado admitido. RIA: avaliar modelos de estado latente para previsão, sem promoção: H0 ausência de ganho contra modelo temporal simples, controle mesmos dados e horizontes, métricas Brier e custo, rollback descarte do protótipo; nenhum teste executado. CIA, GAO, Congresso, contratos, patentes e multimodal não auditados. Glossário: BFM modelagem fundacional de estado cerebral; NIH institutos nacionais de saúde; NASA agência espacial americana; QBI iniciativa de benchmarking quântico; in vitro fora do organismo. Ingestão a verificar.",
+  "findings": []
+}
