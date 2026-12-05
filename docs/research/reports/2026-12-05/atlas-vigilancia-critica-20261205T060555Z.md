@@ -1,0 +1,7 @@
+# ATLAS — Vigilância Crítica
+
+2026-12-05 06:05:55 UTC
+
+Triagem parcial DARPA e npj Quantum Information. DOI 10.1038/s41534-026-01420-x, publicado 27/11/2026, identificado agora em PDF primário https://www.nature.com/articles/s41534-026-01420-x_reference.pdf#page=2: teste sequencial quântico para hipóteses compostas, com controle não assintótico de erro tipo I; pesquisa teórica, não demonstração de hardware. Referência já discutida na rodada anterior; aprofundamento, não nova admissão. DARPA https://www.darpa.mil/research/programs/addressing-underrepresentation-data-augmentation confirma solicitações AMCOM-DI, Human Universal Remote, UC-RAPIDS, GEMSTONE e SCOPE, recorrentes, não capacidades demonstradas. H0: ausência de ganho operacional. Proposta RIA: comparar teste sequencial clássico com amostragem fixa, medir falsos positivos, poder, número de observações e custo; controlar dependência de fontes, rollback por desativação, compatibilidade e baseline real não auditados. Nenhum teste ou alteração de código. Programa Anímico–Parapsicológico sem alteração proposta; cobertura insuficiente de psi, UAP, demais instituições, contratos, patentes e multimodal. Deduplicação limitada ao histórico visível. Nenhum achado novo admitido. Ingestão a verificar.
+
+Glossário: erro tipo I = rejeição incorreta da hipótese nula; hipótese composta = conjunto de modelos possíveis; RIA = processo investigativo de assimilação; DARPA = agência de pesquisa avançada de defesa.
