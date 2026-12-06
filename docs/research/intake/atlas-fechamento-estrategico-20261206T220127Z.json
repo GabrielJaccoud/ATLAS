@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-fechamento-estrategico-20261206T220127Z",
+  "producer": "ATLAS Fechamento Estratégico",
+  "generated_at": "2026-12-06T22:01:27Z",
+  "report_path": "docs/research/reports/2026-12-06/atlas-fechamento-estrategico-20261206T220127Z.md",
+  "report": "UKMTO #230 reclassificado, #231–234 novos registros em relação a 04/12; autoria e minas não verificadas. NOAA previsão 3,67→3,00, observado máximo 3,00 até 18 UTC. Radar e Fronteira de hoje ausentes na árvore consultada. PR #17/#15 merged, CI e APK pós-merge sucesso; deploy anterior documentado, Render bloqueado por confirmação de workspace. Benchmarks NIST e resultado quântico recuperados, não reproduzidos. Deduplicação global e esquema não verificados nesta rodada; nenhum achado admitido para evitar duplicação. Sem probabilidades recalculadas ou promoção de código.",
+  "findings": []
+}
