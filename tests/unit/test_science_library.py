@@ -33,9 +33,17 @@ class ScienceTests(unittest.TestCase):
         self.assertEqual(source_key("https://example.com/p?id=2&utm_source=x"), source_key("https://example.com/p?id=2"))
         self.assertNotEqual(source_key("https://example.com/p?id=2"), source_key("https://example.com/p?id=3"))
         index = SourceIndex()
-        index.add("one", aliases({"source_id": "10.1234/ABC", "source_url": "https://example.com/p"}))
+        index.add("one", aliases({"source_id": "10.1234/ABC", "source_url": "https://example.com/articles/p"}))
         self.assertEqual(index.match(aliases({"source_url": "https://doi.org/10.1234/abc"})), ["one"])
-        self.assertEqual(index.match(aliases({"source_url": "https://example.com/p"})), ["one"])
+        self.assertEqual(index.match(aliases({"source_url": "https://example.com/articles/p"})), ["one"])
+
+    def test_mutable_and_multi_claim_urls(self):
+        for url in ("https://services.example.org/forecast.txt",
+                    "https://github.com/org/repo/blob/main/docs/research/reports/day.md",
+                    "https://example.org/program/challenges"):
+            a = aliases({"source_id": "reading-1", "source_url": url})
+            b = aliases({"source_id": "reading-2", "source_url": url})
+            self.assertFalse(a & b)
 
     def test_capsule(self):
         result = research_capsule("a", ["source1"], ["m2", "m1"])

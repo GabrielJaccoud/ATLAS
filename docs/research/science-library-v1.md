@@ -14,3 +14,6 @@ Base: branch atlas-evidence-consistency-v0.1. Não altera autenticação, permis
 
 ## Validação e rollback
 Seis testes unitários locais passaram; compilação Python passou. Dependências indisponíveis para teste API e build frontend no ambiente local; CI deve executar pytest, ruff e Vite antes de promoção. Teste ponta a ponta adicionado. Não promover até CI e deploy verificados. Rollback por revert do commit/PR; dados já gravados permanecem compatíveis e rastreáveis. Não remover históricos.
+
+### Revisão após benchmark completo
+Replay completo dos 322 pacotes (130 registros, 9 rótulos de produtor; não são necessariamente 9 rotinas). A primeira regra agrupava 100 identidades vs 120 no baseline, mas incluía falsos agrupamentos em feeds mutáveis e relatórios com múltiplas hipóteses. Regra revisada distingue IDs explícitos nesses casos e só vincula aliases de URL com indícios de documento estável; resultado 114 identidades, 16 observações duplicadas, zero conflitos identificados. Ganho de seis agrupamentos em relação ao baseline (10 duplicações exatas), não inferência de precisão sem rótulo independente. Sete testes unitários locais aprovados, incluindo regressão de feeds. Reproduzível por scripts/research_identity_replay.py; resultados e caminhos em science-library-benchmark-v1-full.json.

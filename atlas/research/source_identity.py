@@ -29,12 +29,32 @@ def source_key(value: str, *, identifier: bool = False) -> str | None:
     return "id:" + value if identifier else None
 
 
+def _document_url(key: str) -> bool:
+    # Mutable feeds, program landing pages and multi-claim internal reports
+    # must not collapse distinct stable identifiers solely on a shared URL.
+    if key.startswith("doi:"):
+        return True
+    if not key.startswith("url:"):
+        return False
+    url = urlsplit(key.removeprefix("url:"))
+    path = url.path.lower()
+    if url.fragment or path.endswith((".json", ".txt", ".csv", ".xml")) or "/docs/research/reports/" in path:
+        return False
+    return bool(re.search(r"/(?:news|articles?|papers?|publications?)/", path)
+                or re.search(r"20\d{2}-[01]\d-[0-3]\d", path))
+
+
 def aliases(finding: dict) -> set[str]:
-    keys = {source_key(str(finding.get("source_id") or ""), identifier=True),
-            source_key(str(finding.get("source_url") or ""))}
-    result = {key for key in keys if key}
+    sid = source_key(str(finding.get("source_id") or ""), identifier=True)
+    url = source_key(str(finding.get("source_url") or ""))
+    result = set()
+    if sid:
+        result.add(sid)
+    if url and (url.startswith("doi:") or (not sid and _document_url(url))
+                or (sid and _document_url(url) and "#" not in sid)):
+        result.add(url)
     if not result:
-        exact = str(finding.get("title", "")) + "\0" + str(finding.get("summary", ""))
+        exact = str(finding.get("title", "")) + "\0" + str(finding.get("summary", "")) + "\0" + str(finding.get("source_url", ""))
         result.add("content:" + hashlib.sha256(exact.encode()).hexdigest())
     return result
 
