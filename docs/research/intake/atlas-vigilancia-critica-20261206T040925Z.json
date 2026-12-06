@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261206T040925Z",
+  "producer": "ATLAS Vigilância Crítica",
+  "generated_at": "2026-12-06T04:09:25Z",
+  "report_path": "docs/research/reports/2026-12-06/atlas-vigilancia-critica-20261206T040925Z.md",
+  "report": "Triagem parcial: SOGRAND (Soft-Output Guessing Random Additive Noise Decoding), DOI https://doi.org/10.1103/hnds-fvry, aceito 02/11/2026; preprint https://arxiv.org/abs/2603.18318 revisado 07/11; divulgação MIT 01/12 https://news.mit.edu/2026/new-study-improves-error-correction-in-quantum-systems-1201. Simulações de códigos Tanner quânticos indicam redução superior a 100 vezes na taxa de erro lógico frente a BP+OSD (propagação de crenças e decodificação por estatísticas ordenadas). Fontes descrevem o mesmo estudo, não replicações independentes. Não é demonstração em hardware nem estudo biológico. RIA: proposta de comparar inferência probabilística por grupos de evidências com atualização convencional, H0 sem ganho, controle mesmos dados e dependências, métricas Brier, latência e custo, rollback desativação; baseline real e compatibilidade não auditados, sem teste ou integração. Busca ampla em tecnologias quânticas, neurotecnologia, biotecnologia, DARPA/IARPA/NASA/AARO e laboratórios; cobertura parcial, demais órgãos, patentes, contratos, psi e multimodal não auditados. Purdue já discutido. Sem promoção de hipótese ou alerta; Programa Anímico–Parapsicológico mantido no escopo. Deduplicação limitada aos relatórios visíveis e DOI; esquema API e acervo integral não verificados, findings vazio por não admissão. Ingestão a verificar.",
+  "findings": []
+}
