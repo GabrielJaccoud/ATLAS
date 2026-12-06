@@ -4,6 +4,7 @@ import { atlasFetch, clearSession, loadConfig, pairOwner, refreshSession } from 
 import { RealtimeHandle, startRealtimeVoice } from "./realtime";
 import "./design-system.css";
 import "./styles.css";
+import ScienceLibrary from "./ScienceLibrary";
 import EvidenceConsistencyLab from "./EvidenceConsistencyLab";
 
 const AtlasScene3D = React.lazy(() => import("./AtlasScene3D"));
@@ -1337,6 +1338,7 @@ function App() {
         return (
           <>
             <SectionHeader eyebrow="Experimental Intelligence" title="Laboratório" description="Do mundo possível ao experimento mínimo." />
+            <ScienceLibrary connected={connected} />
             <EvidenceConsistencyLab connected={connected} />
             {worldError && <div className="notice atlas-surface">{worldError}</div>}
             <div className="cards-grid">
