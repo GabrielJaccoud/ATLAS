@@ -17,3 +17,10 @@ Coeficientes quadráticos do conjunto completo reproduzidos com tolerância rela
 Candidata à expansão da biblioteca após outro conjunto instrumental independente, incerteza de referência, validação de monotonicidade, tratamento de extrapolação, cobertura de intervalo e teste de regressão. Ensaio físico futuro: sensor sob ensaio, referências certificadas com validade e incertezas, temperatura, timestamp, séries em ordem aleatória, zero, cargas ascendentes/descendentes, repetição em dias distintos, validação separada. Fixar tolerância para uso real antes da aquisição; falha se ultrapassada; inconclusivo sem certificado, repetição ou controle. Sem compra, montagem ou intervenção executada.
 
 Script reproduzível: atlas-instrumental-benchmark-20261206T085954Z.py; resultado: atlas-instrumental-benchmark-20261206T085954Z-results.json. Executar com NumPy e código ATLAS no commit acima, PYTHONPATH apontando para raiz do checkout. Classe: replay computacional de medições físicas publicadas; não novo ensaio metrológico.
+
+## Verificação pós-publicação — 06/12/2026 UTC
+- Merge de produção: `084c06a6c0dc3f51c728b12abf29cc2d60a000a7` (PR #17).
+- ATLAS CI 47630556960: success. Android APK 47630556963: success após repetir falha transitória HTTP 429 Maven Central; artefato 15979249608 (debug, instalação física não verificada).
+- Render site `dep-dcai91a9lscs73aksi20`: live; HTTP 200. API `dep-dcai91a9lscs73akshng`: live às 09:03:07Z, mesmo commit; GET /health HTTP 200, production, normal, postgres. GET /openapi.json HTTP 200 com as rotas /research/science-library, /research/global-dedup, /research/adaptive-decision, /research/evidence-consistency e seu histórico. Não houve teste autenticado ponta a ponta em conta real nem instalação de APK.
+- JSON arquivado em `dfd31f0560386f36d83c04040bad4e9113bc779b`; ATLAS Research Intake run 47630967808 completed/success; POST /research/github-intake HTTP 200 observado em logs do Render. Ingestão confirmada.
+- Nenhum ensaio instrumental novo; candidato quadrático permanece em avaliação, não promovido.
