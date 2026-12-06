@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-science-assimilation-20261206T083907Z",
+  "producer": "atlas-science-assimilation",
+  "generated_at": "2026-12-06T08:39:07Z",
+  "report_path": "docs/research/reports/2026-12-06/atlas-science-assimilation-20261206T083907Z.md",
+  "report": "Edição de implementação operacional, sem novas fontes científicas: cinco automações atualizadas; deduplicação global conservadora, biblioteca científica v1, ASAS e API/UI em branch candidata; seis testes locais e compilação passaram; replay histórico 32/322 pacotes, 15 registros e zero duplicados; validação instrumental não executada. CI e promoção pendentes; nenhuma implantação ou ingestão confirmada neste momento.",
+  "findings": []
+}
