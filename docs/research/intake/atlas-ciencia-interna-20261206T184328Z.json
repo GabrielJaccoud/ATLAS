@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-ciencia-interna-20261206T184328Z",
+  "producer": "ATLAS Ciência Interna",
+  "generated_at": "2026-12-06T18:43:28Z",
+  "report_path": "docs/research/reports/2026-12-06/atlas-ciencia-interna-20261206T184328Z.md",
+  "report": "Benchmark retrospectivo NIST Chwirut2 (54 medições, 22 distâncias): RMSE por distância excluída linear 16.8032, quadrático 8.6087, exponencial/racional 3.5348; RSS certificado reproduzido. PR 17 confirmado merged. Sem ensaio físico novo ou promoção de hipótese. Fonte histórica trabalhada, novidade global não verificada; findings vazio para evitar duplicação.",
+  "findings": []
+}
