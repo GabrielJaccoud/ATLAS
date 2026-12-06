@@ -46,6 +46,7 @@ from atlas.worlds.programs import default_world_programs
 from atlas.worlds.synthesis import WorldTechnologySynthesizer
 from atlas.opportunities import Opportunity
 from atlas.research import ResearchStatus
+from atlas.research.evidence_consistency import AuditRequest, audit as audit_evidence
 
 from .auth import create_session_token, verify_session_token
 from .db import get_record, init_db, list_record_dicts, save_record
@@ -739,59 +740,9 @@ def research_package_record_id(batch_id: str, producer: str, generated_at: str) 
 
 
 def store_research_intake(request: ResearchIntakeRequest, *, ingestion_channel: str = "owner_manual") -> dict[str, object]:
-    inserted: list[dict[str, object]] = []
-    duplicates = 0
-    now = datetime.now(timezone.utc).isoformat()
-    finding_ids: list[str] = []
-    for finding in request.findings:
-        source_identity = finding.source_id.strip() or finding.source_url.strip() or f"{finding.title}|{finding.summary[:300]}"
-        fingerprint = hashlib.sha256(source_identity.encode("utf-8")).hexdigest()[:20]
-        external_id = f"research_finding:{fingerprint}"
-        existing = get_record("research_finding", external_id)
-        if existing:
-            duplicates += 1
-            finding_ids.append(external_id)
-            continue
-        data = {
-            **finding.model_dump(),
-            "finding_id": external_id,
-            "producer": request.producer,
-            "batch_id": request.batch_id,
-            "generated_at": request.generated_at,
-            "ingested_at": now,
-            "triage_status": "unverified",
-            "source_verification": "pending",
-        }
-        inserted.append(save_record("research_finding", external_id, title=finding.title, body=finding.summary, data=data))
-        finding_ids.append(external_id)
+    from .research_store import ingest
     package_id = research_package_record_id(request.batch_id, request.producer, request.generated_at)
-    previous = get_record("research_intake_batch", package_id)
-    previous_data = previous.get("data", {}) if previous else {}
-    package = {
-        "package_id": package_id,
-        "batch_id": request.batch_id,
-        "producer": request.producer,
-        "generated_at": request.generated_at,
-        "ingested_at": now,
-        "status": "imported" if request.findings else "completed_no_findings",
-        "ingestion_channel": ingestion_channel,
-        "archive_path": request.archive_path,
-        "report_path": request.report_path,
-        "archive_commit": request.archive_commit,
-        "workflow_run_id": request.workflow_run_id,
-        "workflow_run_url": request.workflow_run_url,
-        "received_count": len(request.findings),
-        "inserted_count": len(inserted),
-        "duplicate_count": duplicates,
-        "finding_ids": finding_ids,
-        "report_summary": request.report,
-        "revision": int(previous_data.get("revision", 0)) + 1,
-    }
-    package_body = f"{len(request.findings)} achado(s): {len(inserted)} novo(s), {duplicates} duplicado(s)."
-    if not request.findings:
-        package_body = "Execução arquivada sem achados novos."
-    save_record("research_intake_batch", package_id, title=request.batch_id or request.producer, body=package_body, data=package)
-    return {"received": len(request.findings), "inserted": len(inserted), "duplicates": duplicates, "package": package, "findings": [item["data"] for item in inserted]}
+    return ingest(request, package_id, ingestion_channel)
 
 
 @lru_cache(maxsize=1)
@@ -1250,6 +1201,43 @@ async def run_publication_review(publication_id: str) -> dict[str, object]:
     return review
 
 
+class ScienceCalculationRequest(BaseModel):
+    method: Literal["abba", "bias_power", "identifiability", "instrument_calibration"]
+    values: list[float] = Field(min_length=1, max_length=8)
+
+
+@app.get("/research/science-library", dependencies=[Depends(require_token)])
+def science_library() -> dict:
+    from atlas.research.science_library import CATALOG, VERSION, synthetic_benchmark
+    return {"version": VERSION, "methods": CATALOG, "benchmark": synthetic_benchmark()}
+
+
+@app.post("/research/science-library", dependencies=[Depends(require_token)])
+def science_calculate(request: ScienceCalculationRequest) -> dict:
+    from atlas.research import science_library as lib
+    v = request.values
+    try:
+        if request.method == "abba":
+            result = lib.abba(v)
+        elif request.method == "bias_power" and len(v) == 4:
+            result = lib.bias_power(*v)
+        elif request.method == "identifiability" and len(v) == 4:
+            result = lib.identifiability(v[:2], v[2:])
+        elif request.method == "instrument_calibration" and len(v) == 5:
+            result = lib.instrument_calibration(*v)
+        else:
+            raise ValueError("Quantidade de parâmetros inválida.")
+    except (ValueError, ArithmeticError) as exc:
+        raise HTTPException(status_code=422, detail=str(exc)) from exc
+    return {"method": request.method, "version": lib.VERSION, "stage": "calculation", "result": result}
+
+
+@app.get("/research/global-dedup", dependencies=[Depends(require_token)])
+def research_global_dedup() -> dict:
+    from .research_store import historical_identity_audit
+    return historical_identity_audit()
+
+
 @app.get("/research/{ministry_id}", dependencies=[Depends(require_token)])
 def list_research(ministry_id: str) -> list[dict[str, object]]:
     rows = list_record_dicts("research")
@@ -1557,3 +1545,36 @@ def observe_possible_world(
 @app.get("/records/{kind}", dependencies=[Depends(require_token)])
 def list_records(kind: str) -> list[dict[str, object]]:
     return list_record_dicts(kind)
+
+
+class AdaptiveEvidence(BaseModel):
+    source_group: str = Field(min_length=1, max_length=200)
+    likelihood_ratio: float = Field(gt=0, le=1000000, allow_inf_nan=False)
+    reliability: float = Field(ge=0, le=1, allow_inf_nan=False)
+
+class AdaptiveDecisionRequest(BaseModel):
+    prior: float = Field(gt=0, lt=1, allow_inf_nan=False)
+    evidence: list[AdaptiveEvidence] = Field(max_length=100)
+    false_alarm_cost: float = Field(default=4, gt=0, le=1000000)
+    missed_event_cost: float = Field(default=1, gt=0, le=1000000)
+    delay_cost: float = Field(default=0, ge=0, le=1000000)
+
+@app.post("/research/adaptive-decision", dependencies=[Depends(require_token)])
+def adaptive_decision(request: AdaptiveDecisionRequest):
+    from atlas.research.adaptive_decision import assess
+    return assess(request.prior, [(e.source_group, e.likelihood_ratio, e.reliability) for e in request.evidence], request.false_alarm_cost, request.missed_event_cost, request.delay_cost)
+
+
+@app.post("/research/evidence-consistency", dependencies=[Depends(require_token)])
+def evidence_consistency(request: AuditRequest) -> dict[str, object]:
+    result = audit_evidence(request)
+    if request.save:
+        audit_id = f"evidence-audit:{uuid4().hex}"
+        result["audit_id"] = audit_id
+        save_record("evidence_consistency", audit_id, title="Auditoria de coerência", data=result)
+    return result
+
+
+@app.get("/research/evidence-consistency/history", dependencies=[Depends(require_token)])
+def evidence_consistency_history() -> list[dict[str, object]]:
+    return [row["data"] for row in list_record_dicts("evidence_consistency")[:20]]
