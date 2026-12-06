@@ -17,3 +17,11 @@ Commit de código: [212cc011](https://github.com/GabrielJaccoud/ATLAS/commit/212
 ## Adendo de validação
 
 CI inicial Python/lint/API/Vite passou. Ingestão do pacote inicial confirmada pelo workflow 47628999477. Replay completo dos 322 pacotes, 130 registros e 120 identidades no baseline. A primeira versão agrupava indevidamente feeds mutáveis e relatórios multi-hipótese; após correção, 114 identidades, 16 duplicações, seis agrupamentos adicionais vs baseline, zero conflitos detectados. Sete testes locais passaram; CI da revisão pendente. Commit de revisão: 0314c37c25199e3406df09c06afa11c7edb5153e. Validação física e publicação em produção pendentes.
+
+## Verificações finais
+
+- CI da revisão: sucesso (push 47629245458 e PR 47629248951).
+- Build Android debug da revisão: sucesso, artefato atlas-1.9-android-debug, workflow 47629248962.
+- Ingestão da revisão JSON: sucesso, workflow 47629287571.
+- PR #17 aberto, pronto para revisão; merge e deploy não executados. Render exige confirmação de workspace antes de verificar a branch de produção. Sem validação instrumental física.
+- Fechamento e Ciência Interna receberam continuidade explícita do PR, sem criar novas rotinas.
