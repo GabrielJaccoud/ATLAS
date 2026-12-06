@@ -13,3 +13,7 @@ Commit de código: [212cc011](https://github.com/GabrielJaccoud/ATLAS/commit/212
 - Benchmark histórico: 15 achados em 32 pacotes arquivados, nenhuma duplicata, ganho inconclusivo. Não houve novos achados científicos externos: findings vazio.
 - Limitações: instalação local de dependências API/Vite bloqueada; CI pendente. Medições físicas e verificação produto final pendentes. Sem modificações de permissões. Rollback por revert.
 - Próximos passos: CI, revisar conflitos, verificar branch real de produção e implantação; benchmark instrumental com dados certificados e holdout.
+
+## Adendo de validação
+
+CI inicial Python/lint/API/Vite passou. Ingestão do pacote inicial confirmada pelo workflow 47628999477. Replay completo dos 322 pacotes, 130 registros e 120 identidades no baseline. A primeira versão agrupava indevidamente feeds mutáveis e relatórios multi-hipótese; após correção, 114 identidades, 16 duplicações, seis agrupamentos adicionais vs baseline, zero conflitos detectados. Sete testes locais passaram; CI da revisão pendente. Commit de revisão: 0314c37c25199e3406df09c06afa11c7edb5153e. Validação física e publicação em produção pendentes.
