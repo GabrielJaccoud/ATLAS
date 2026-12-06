@@ -1,0 +1,40 @@
+{
+  "batch_id": "atlas-instrumental-benchmark-20261206T085954Z",
+  "producer": "atlas-instrumental-benchmark",
+  "generated_at": "2026-12-06T08:59:54Z",
+  "report_path": "docs/research/reports/2026-12-06/atlas-instrumental-benchmark-20261206T085954Z.md",
+  "report": "PR #17 mesclado à branch de produção; CI aprovado. Benchmark computacional de 40 medições físicas históricas NIST Pontius: 20 ajuste, 20 validação; RMSE em unidades de carga 6506,60 (dois pontos ATLAS), 2873,04 (linear por mínimos quadrados), 327,90 (quadrático). Candidato quadrático reduz RMSE em 94,96%; tolerância ilustrativa 0,1% da amplitude: 4/20, 11/20, 20/20. Não houve nova medição física. Deploy em verificação; APK pós-merge falhou por HTTP 429 Maven Central, nova tentativa acionada.",
+  "findings": [
+    {
+      "source_id": "https://itl.nist.gov/div898/handbook/pmd/section6/pmd611.htm",
+      "title": "NIST Pontius: dados instrumentais de calibração de célula de carga",
+      "summary": "40 medições físicas de carga e deflexão em duas rampas ascendentes publicadas pelo NIST. Replay ATLAS: erro máximo de 0,319% da amplitude com dois pontos versus 0,0263% com quadrático em segunda rampa reservada; sem novo ensaio e sem certificação ATLAS.",
+      "source_url": "https://itl.nist.gov/div898/handbook/pmd/section6/pmd611.htm",
+      "published_at": "",
+      "source_type": "official_report",
+      "ministry_id": "research_evolution",
+      "hypothesis_ids": [],
+      "tags": [
+        "instrument_calibration",
+        "physical_data_replay",
+        "RIA",
+        "metrology",
+        "Pontius"
+      ],
+      "confidence": 0.95,
+      "priority": 0.9,
+      "evidence_class": "primary_source",
+      "what_happened": "Aplicados os métodos ATLAS e duas alternativas aos dados originais de célula de carga; o ajuste quadrático superou o baseline linear nesta amostra.",
+      "background": "O NIST publicou dados e valores de referência para testar programas estatísticos; a calibração v1 ATLAS assume linearidade.",
+      "why_it_matters": "Demonstra que um sensor real pode introduzir erro sistemático mesmo com intervalo de medida coberto.",
+      "implications": "Triagem RIA para calibrador não linear, mantendo controle de extrapolação e validação independente.",
+      "glossary": {
+        "NIST": "National Institute of Standards and Technology",
+        "RMSE": "Raiz do erro quadrático médio",
+        "RIA": "Processo de avaliação de assimilação tecnológica do ATLAS"
+      },
+      "recommended_action": "Avaliar segundo dataset instrumental e incorporar incerteza, monotonicidade e testes antes de promover.",
+      "limits": "Uma célula de carga; ordem crescente confunde deriva e carga. Tolerância ilustrativa não é especificação NIST. Não foi realizado novo experimento físico, nem certificação."
+    }
+  ]
+}
