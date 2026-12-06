@@ -1,0 +1,54 @@
+{
+  "evidence_stage": "historical_physical_data_replay",
+  "source": "https://itl.nist.gov/div898/handbook/pmd/section6/pmd611.htm",
+  "software_commit": "084c06a6c0dc3f51c728b12abf29cc2d60a000a7",
+  "train_n": 20,
+  "holdout_n": 20,
+  "span_load_units": 2850000.0,
+  "illustrative_tolerance_load_units": 2850.0,
+  "two_point_atlas": {
+    "rmse_load_units": 6506.6014442902115,
+    "max_abs_load_units": 9084.173448317684,
+    "bias_load_units": 5840.544151585002,
+    "rmse_percent_span": 0.22830180506281444,
+    "max_abs_percent_span": 0.31874292801114684,
+    "within_tolerance": 4,
+    "n": 20
+  },
+  "extrapolations": 0,
+  "linear_ols": {
+    "rmse_load_units": 2873.04159419424,
+    "max_abs_load_units": 5667.593346978538,
+    "bias_load_units": 198.7258278770634,
+    "rmse_percent_span": 0.10080847698927159,
+    "max_abs_percent_span": 0.19886292445538728,
+    "within_tolerance": 11,
+    "n": 20
+  },
+  "quadratic_ols": {
+    "rmse_load_units": 327.89878943380864,
+    "max_abs_load_units": 748.2050748649053,
+    "bias_load_units": 198.7850801526598,
+    "rmse_percent_span": 0.011505220681888022,
+    "max_abs_percent_span": 0.026252809644382643,
+    "within_tolerance": 20,
+    "n": 20
+  },
+  "full_data_certified_coefficients_match": true,
+  "reproduced_coefficients": [
+    0.0006735657894741935,
+    7.32059160401002e-07,
+    -3.1608187134502916e-15
+  ],
+  "certified_coefficients": [
+    0.000673565789473684,
+    7.32059160401003e-07,
+    -3.16081871345029e-15
+  ],
+  "limits": [
+    "Historical measurements, no new sensor measurements or calibration certification",
+    "Sequential ramps confound drift and nonlinearity",
+    "Tolerance is illustrative, not NIST specification",
+    "One instrument dataset, no generalization to other sensors or psi hypotheses"
+  ]
+}
