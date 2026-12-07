@@ -1,0 +1,3 @@
+# ATLAS — Vigilância Crítica
+
+Triagem parcial em 07/12/2026: GEMSTONE (https://www.darpa.mil/research/programs/gemstone) reconfirmado, sem novidade frente à edição anterior. SCOPE (https://www.darpa.mil/research/programs/scope), chamada DPA27TZ03-DV001 de 02/12/2026, sinal documental para avaliação de incerteza em fusão de dados; não demonstra desempenho. NASA UAP (https://science.nasa.gov/uap/) remete ao relatório de 14/09/2023, sem novo resultado identificado. Busca em Nature não retornou novidade qualificada. Sem promoção de hipóteses, alertas ou capacidades. Programa Anímico–Parapsicológico preservado. Inventário inacessível: leitura README na branch retornou 404. Deduplicação global e esquema não verificados; findings vazio por retenção. Sem alterações de código.
