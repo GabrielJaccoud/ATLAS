@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261207T040726Z",
+  "producer": "ATLAS Vigilância Crítica",
+  "generated_at": "2026-12-07T04:07:26Z",
+  "report_path": "docs/research/reports/2026-12-07/atlas-vigilancia-critica-20261207T040726Z.md",
+  "report": "Varredura direcionada DARPA/IARPA/AARO e Nature, 07/12/2026. Event2Flow (04/12/2026, https://doi.org/10.1038/s41592-026-03344-y): artigo primário com simulações, fantomas e camundongos vivos, não ensaio humano. Sensores registram mudanças de luminosidade; autores relatam redução de dados de 10 a 100 vezes em rastreamento esparso, mas perda de movimentos lentos e saturação. Controle por câmera convencional; replicação externa não verificada. RIA proposta: testar processamento por eventos em séries civis do ATLAS com auditoria periódica de sinais lentos; H0 sem ganho líquido; comparar bytes, latência, recall e falsos negativos com amostragem fixa; custo e compatibilidade pendentes; rollback manter fluxo original. Nenhum teste executado. Busca de DOI e inventário no GitHub sem resultados, limitada à branch padrão; novidade global não confirmada, findings vazio. SCOPE, AMCOM-DI, Braille e BrainGate já abordados; sem alerta urgente ou mudança de hipóteses psi/UAP. Cobertura parcial, sem auditoria de contratos, patentes, DOE/NNSA, NASA, CIA ou GAO. ASAS/ZAZA conceitual, sem posterior calibrado. Workflow anterior 47743081419, execução 344, sucesso confirmado. Sem código, deploy ou intervenção. Glossário: fantoma modelo físico de teste; hemodinâmica fluxo sanguíneo; H0 hipótese nula; RIA investigação e assimilação; rollback reversão. Ingestão atual pendente de verificação.",
+  "findings": []
+}
