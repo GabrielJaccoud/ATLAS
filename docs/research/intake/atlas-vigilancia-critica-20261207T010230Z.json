@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261207T010230Z",
+  "producer": "ATLAS Vigilância Crítica",
+  "generated_at": "2026-12-07T01:02:30Z",
+  "report_path": "docs/research/reports/2026-12-07/atlas-vigilancia-critica-20261207T010230Z.md",
+  "report": "Varredura direcionada DARPA/IARPA/AARO e Nature. SCOPE, DPA27TZ03-DV001, publicado 02/12/2026, https://www.darpa.mil/research/programs/scope: chamada pública de pesquisa dual-use em comunicação resiliente e processamento distribuído, não demonstração. Nature Medicine 26/11/2026, https://www.nature.com/articles/s41591-026-04530-3: análise de dados de ensaios clínicos BrainGate, 14 participantes, 20 matrizes, 2289 sessões; 35,6% dos eletrodos registraram sinais em média, queda de 7 pontos percentuais, até 7,3 anos; 11 de 14 matrizes avaliadas mantiveram decodificação significativa. Não prova eficácia universal nem consciência extracerebral. RIA: avaliar monitoramento de degradação de sensores e modelos, H0 sem ganho sobre monitoramento atual, controle baseline, métricas falso alerta, atraso e custo, rollback desativação; proposta sem teste. Busca no inventário por IDs e termos sem resultados, limitada à branch padrão; novidade global não confirmada, findings vazio. Nenhum alerta crítico ou promoção. Programa Anímico–Parapsicológico preservado. Cobertura parcial, sem inspeção exaustiva de patentes, contratos, DOE, NASA, CIA ou GAO. ASAS/ZAZA conceitual, sem posterior calibrado. Workflow anterior 47723791233, commit ea6e9ec3cb845a8541adcc2f0c3a1d19d18007f6, concluído com sucesso. Sem alteração de código ou produção.",
+  "findings": []
+}
