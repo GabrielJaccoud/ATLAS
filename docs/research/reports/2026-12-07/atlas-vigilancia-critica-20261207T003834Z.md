@@ -1,0 +1,3 @@
+# ATLAS Vigilância Crítica
+
+Triagem pública direcionada DARPA, IARPA e Nature. Scientific Reports 05/12/2026 DOI 10.1038/s41598-026-82918-4: benchmark híbrido quântico-clássico de classificação de imagens cerebrais; texto integral inacessível, resultados e vantagem não verificados. Nature 02/12/2026 DOI 10.1038/s12276-026-01902-0: revisão de organoides mesencefálicos humanos, não novo ensaio clínico. IARPA página de oportunidades sem chamadas abertas, não implica ausência de programas. Nenhum achado admitido sem deduplicação global; README na branch retornou 404. Sem alerta, promoção ou intervenção. Cobertura parcial; ASAS/ZAZA não executado computacionalmente.
