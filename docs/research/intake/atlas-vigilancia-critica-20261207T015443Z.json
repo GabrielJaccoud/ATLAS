@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261207T015443Z",
+  "producer": "ATLAS Vigilância Crítica",
+  "generated_at": "2026-12-07T01:54:43Z",
+  "report_path": "docs/research/reports/2026-12-07/atlas-vigilancia-critica-20261207T015443Z.md",
+  "report": "Varredura direcionada DARPA/IARPA/AARO e Nature. GEMSTONE (DPA27BZ02-DV005, 02/12/2026, https://www.darpa.mil/research/programs/gemstone): chamada pública para substratos de carbeto de silício e diamante sobre isolante; maturidade desigual, metas industriais não demonstradas. Nature Materials (04/12/2026, https://doi.org/10.1038/s41563-026-02805-1): resumo relata emaranhamento à temperatura ambiente em nitreto de boro hexagonal; texto integral inacessível, métricas e replicação não auditadas. Busca GitHub por IDs e inventário sem resultados, limitada à branch padrão; novidade global não confirmada. Nenhum achado admitido, alerta ou promoção. RIA: monitorar metrologia civil, comparar sensibilidade, ruído, estabilidade e custo com sensores convencionais; H0 sem ganho líquido, controle convencional, rollback manter baseline; proposta sem teste ou intervenção. ASAS/ZAZA conceitual. Programa Anímico–Parapsicológico sem mudança. Cobertura parcial, sem auditoria de contratos, patentes, DOE/NNSA, NASA, CIA ou GAO. Workflow anterior 47726427389 concluído com sucesso. Sem código ou deploy.",
+  "findings": []
+}
