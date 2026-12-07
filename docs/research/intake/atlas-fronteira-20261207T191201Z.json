@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-fronteira-20261207T191201Z",
+  "producer": "ATLAS Fronteira do Conhecimento",
+  "generated_at": "2026-12-07T19:12:01Z",
+  "report_path": "docs/research/reports/2026-12-07/atlas-fronteira-20261207T191201Z.md",
+  "report": "Triagem focalizada 07/12/2026. DARPA QBI: https://www.darpa.mil/work-with-us/opportunities — chamada de verificação independente até 30/12, não demonstra computador quântico útil. GSANet: https://doi.org/10.1038/s41598-026-83528-w, publicado 07/12, método de classificação de EEG de imaginação motora; avaliação computacional, população e métricas não verificadas no resumo. H0: nenhuma melhoria fora da amostra; controle: modelo simples, divisão por indivíduo, ablação, métricas de acurácia balanceada e latência. Candidato RIA: validação independente e separação de dados por origem, sem promoção. DARPA AMCOM-DI DPA27BZ02-DV002, chamada aberta 02/12, https://www.darpa.mil/research/programs/addressing-underrepresentation-data-augmentation — objetivo de orquestração multimodal, não capacidade demonstrada; aproveitar apenas princípio civil de proveniência. H0: nenhuma melhoria de calibração; controle: coleta fixa; métrica Brier e custo. Sem confirmação nova de UAP, psi ou propulsão exótica; cobertura limitada. Inventário não recuperado (README 404), deduplicação global e tipos API não verificados; findings vazio por prudência. Sem testes empíricos, código ou deploy. Rollback proposto: desativar módulo candidato; baseline operacional desconhecido.",
+  "findings": []
+}
