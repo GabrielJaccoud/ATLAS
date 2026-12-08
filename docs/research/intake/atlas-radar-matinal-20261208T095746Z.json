@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-radar-matinal-20261208T095746Z",
+  "producer": "ATLAS Radar Matinal",
+  "generated_at": "2026-12-08T09:57:46Z",
+  "report_path": "docs/research/reports/2026-12-08/atlas-radar-matinal-20261208T095746Z.md",
+  "report": "Radar 08/12: Reuters 01:15 UTC Brent 89,34 USD e WTI 81,01 USD; oferta e risco marítimo concorrentes, causalidade inconclusiva. Fonte https://piqmarkets.com/reuters/oil-extends-decline-surplus-concern-outweighs-hormuz-shipping-risk-2026-12-08-01-57-05 . NOAA 00:30 UTC https://services.swpc.noaa.gov/text/3-day-forecast.txt : Kp observado 3, máximos previstos 2,67/3,67/2,67; R1–R2 20%, R3+ 1%, S1+ 1% ao dia; checagem documental positiva, sem validação independente. Triagem neurociência, IA e CRISPR sem artigo novo suficientemente analisado; cobertura parcial. ARO: hipóteses de oferta e coerência temporal, controles e datasets descritos no Markdown; testes não executados por falta de dados alinhados. GitHub acessível, branch encontrada; caminhos JSON das edições 06 e 07 retornaram 404; inventário incompleto. Prioridades: reconciliação, deduplicação, benchmark e calibração. Nenhuma promoção de código. Markdown arquivado no commit dfec0de5c4b617d76f5ffbcaad31d8397ad24c4b; ingestão ainda não verificada.",
+  "findings": []
+}
