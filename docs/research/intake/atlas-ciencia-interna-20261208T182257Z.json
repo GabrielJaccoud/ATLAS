@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-ciencia-interna-20261208T182257Z",
+  "producer": "ATLAS Ciência Interna",
+  "generated_at": "2026-12-08T18:22:57Z",
+  "report_path": "docs/research/reports/2026-12-08/atlas-ciencia-interna-20261208T182257Z.md",
+  "report": "Teste sintético CAP-MET-NL-01: 20000 calibrações independentes, 28 observações cada, seed 20261208. Cobertura nominal 95% sem propagação 93.425/94.325/92.56%; com propagação 95.325/95.145/94.99%. Sigma conhecido, modelo correto; sem validação física ou novas fontes externas. PR17 merged confirmado; sem promoção de código.",
+  "findings": []
+}
