@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261208T024738Z",
+  "producer": "ATLAS Vigilância Crítica",
+  "generated_at": "2026-12-08T02:47:38Z",
+  "report_path": "docs/research/reports/2026-12-08/atlas-vigilancia-critica-20261208T024738Z.md",
+  "report": "Triagem parcial em 07/12/2026 23:47 Brasília. Scientific Reports publicou em 07/12 GSANet (https://doi.org/10.1038/s41598-026-83528-w), proposta de classificação de imaginação motora por EEG com filtro Gammatone e atenção temporal; Communications Medicine publicou em 06/12 estudo de semântica da fala com EEG intracraniano (https://doi.org/10.1038/s43856-026-02011-9). Apenas resumos parciais recuperados; abertura integral falhou, métricas, controles e amostras não auditados. Não admitir como novos achados nem inferir leitura irrestrita de pensamentos. DARPA GEMSTONE, SCOPE e QBI reconfirmados, já tratados; busca AARO sem retorno útil. Cobertura não exaustiva de outras instituições, psi, contratos e patentes. Deduplicação global e inventário não verificados. RIA: avaliar representação temporal de sinais apenas após auditoria do baseline; H0 sem ganho em dados independentes, controle classificador atual, métricas erro/calibração/latência, custo desconhecido, rollback ao baseline. Sem implementação ou alerta. Programa Anímico–Parapsicológico sem promoção de hipóteses. Workflow anterior 360 confirmado sucesso https://github.com/GabrielJaccoud/ATLAS/actions/runs/47963339762. Sem deploy ou alterações de segurança.",
+  "findings": []
+}
