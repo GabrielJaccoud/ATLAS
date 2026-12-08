@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261208T013133Z",
+  "producer": "ATLAS Vigilância Crítica",
+  "generated_at": "2026-12-08T01:31:33Z",
+  "report_path": "docs/research/reports/2026-12-08/atlas-vigilancia-critica-20261208T013133Z.md",
+  "report": "Triagem parcial em 07/12/2026 22:31 Brasília. Nature Communications, 06/12/2026, https://doi.org/10.1038/s41467-026-80330-0: protótipo tátil e classificação óptica de Braille; autores relatam 100% em 44 padrões no algoritmo e 99,9% em hardware CMOS. Versão aceita antecipada, sem validação independente ou clínica examinada. Não extrapolar para sensores gerais. RIA: avaliar representação de sinais e classificação civil somente se baseline auditado; H0 sem ganho em dados independentes; controle classificador atual, métricas erro, latência e energia, custo desconhecido, rollback ao baseline. DARPA https://www.darpa.mil/research/programs/mad-bias reconfirma AMCOM-DI e SCOPE; objetivos públicos, não capacidade demonstrada. IARPA https://www.iarpa.gov/engage-with-us/open-r-d-opportunities sem chamadas abertas na página. Busca institucional e Nature parcial, sem cobertura exaustiva de UAP, psi, contratos ou patentes. Programa Anímico–Parapsicológico preservado, sem promoção de hipóteses. Busca GitHub por DOI, source_type e inventory no branch padrão vazia; deduplicação global e esquema não confirmados, achado retido em resumo. Workflow anterior 359 sucesso https://github.com/GabrielJaccoud/ATLAS/actions/runs/47940135464. Sem código ou deploy.",
+  "findings": []
+}
