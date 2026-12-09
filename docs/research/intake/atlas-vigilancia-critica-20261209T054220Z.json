@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261209T054220Z",
+  "producer": "ATLAS Vigilância Crítica",
+  "generated_at": "2026-12-09T05:42:20Z",
+  "report_path": "docs/research/reports/2026-12-09/atlas-vigilancia-critica-20261209T054220Z.md",
+  "report": "Triagem parcial: DOE Genesis Mission, 02/12/2026, https://www.energy.gov/science/articles/energy-department-announces-20-million-funding-advance-genesis-mission-platform: chamada de até US$20 milhões para modelos científicos, infraestrutura de dados e modelagem, não demonstração de desempenho. Communications Biology, 08/12/2026, https://doi.org/10.1038/s42003-026-11135-6: modelo ajustado a registros neuronais humanos in vivo durante estimulação cerebral profunda; texto integral inacessível. DARPA Smash repetido. Deduplicação global não confirmada; busca GitHub vazia e README retornou 404. Cobertura parcial; nenhuma promoção, alerta, teste ou deploy. Programa anímico preservado. Markdown arquivado no commit e4280036731eaa7195e53039d8f53442990b70c6. Ingestão a verificar.",
+  "findings": []
+}
