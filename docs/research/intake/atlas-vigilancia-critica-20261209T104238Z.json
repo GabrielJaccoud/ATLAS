@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261209T104238Z",
+  "producer": "ATLAS Vigilância Crítica",
+  "generated_at": "2026-12-09T10:42:38Z",
+  "report_path": "docs/research/reports/2026-12-09/atlas-vigilancia-critica-20261209T104238Z.md",
+  "report": "Triagem parcial: DARPA GEMSTONE e SCOPE, editais de 02/12/2026, https://www.darpa.mil/research/programs/gemstone e https://www.darpa.mil/research/programs/scope. São objetivos de pesquisa, não capacidades demonstradas. GEMSTONE: materiais para sensores e dispositivos quânticos; SCOPE: comunicação semântica em redes limitadas. Aplicabilidade civil ao ATLAS: avaliar compressão de relatórios preservando proveniência e incerteza, sem implementação. H0: nenhuma melhoria sobre resumo convencional; medir perda de fatos, bytes e latência em corpus fixo; rollback ao resumo original. Nature Biotechnology 08/12/2026 https://doi.org/10.1038/s41587-026-03367-y: edição de bases, resumo localizado, modelo experimental não auditado; não admitir. Busca AARO sem resultado recente qualificado; demais áreas cobertura incompleta. Programa Anímico–Parapsicológico sem atualização. Sem alertas ou promoção de hipóteses. Deduplicação global bloqueada por HTTP 404 na leitura README da branch; findings vazio por ausência de novidade global verificável. Sem benchmark ou deploy.",
+  "findings": []
+}
