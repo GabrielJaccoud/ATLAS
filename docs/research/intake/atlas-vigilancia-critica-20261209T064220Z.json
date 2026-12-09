@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261209T064220Z",
+  "producer": "ATLAS Vigilância Crítica",
+  "generated_at": "2026-12-09T06:42:20Z",
+  "report_path": "docs/research/reports/2026-12-09/atlas-vigilancia-critica-20261209T064220Z.md",
+  "report": "Triagem parcial de 09/12/2026. Itatani e Zavaglia, 07/12/2026, https://doi.org/10.1038/s42003-026-11439-7: resumo de estudo de 45 organoides humanos de prosencéfalo, cultivados in vitro, registros espontâneos em matrizes de oito canais, conectividade funcional não aleatória, topologia small-world e fluxo informacional parcialmente dirigido por entropia de transferência. Não demonstra consciência nem causalidade física; texto integral inacessível nesta rodada, controles e replicação não auditados. Busca GitHub pelo DOI vazia na branch padrão; deduplicação global pendente. RIA: avaliar métricas de conectividade e entropia de transferência em séries temporais civis, contra correlação e modelos simples; H0 ausência de ganho fora da amostra, controles com séries substitutas e causas comuns, métricas erro preditivo e falsos positivos, custo e compatibilidade pendentes, rollback ao baseline. Proposta apenas. DARPA Smash reconfirmado, sem duplicação. Busca institucional DARPA/IARPA/AARO e Nature parcial; DOE/NNSA, NASA, CIA, GAO, contratos, patentes, audiências, propulsão e psi não auditados integralmente. Sem alerta urgente ou atualização ASAS/ZAZA; programa anímico preservado. Nenhuma novidade admitida por falta de deduplicação global e auditoria integral. Sem código ou deploy.",
+  "findings": []
+}
