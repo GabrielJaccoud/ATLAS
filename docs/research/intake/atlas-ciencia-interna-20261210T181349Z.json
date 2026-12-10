@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-ciencia-interna-20261210T181349Z",
+  "producer": "ATLAS Ciência Interna",
+  "generated_at": "2026-12-10T18:13:49Z",
+  "report_path": "docs/research/reports/2026-12-10/atlas-ciencia-interna-20261210T181349Z.md",
+  "report": "UPE metabolic baseline and synthetic Poisson benchmark; PR17 merge, CI/APK and Render live verified. No globally deduplicated new findings confirmed; no empirical posterior update or physical validation.",
+  "findings": []
+}
