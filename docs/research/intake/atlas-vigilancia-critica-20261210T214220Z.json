@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261210T214220Z",
+  "producer": "ATLAS Vigilância Crítica",
+  "generated_at": "2026-12-10T21:42:20Z",
+  "report_path": "docs/research/reports/2026-12-10/atlas-vigilancia-critica-20261210T214220Z.md",
+  "report": "Triagem incremental de 10/12/2026. NSF anunciou em 08/12 competição Quantum+X de US$33 milhões para comparar algoritmos quânticos com barreiras clássicas em energia, biotecnologia e finanças (https://www.nsf.gov/news/nsf-launches-quantumx-grand-research-challenge-33m-national). IBM anunciou em 09/12 apoio ao Q4Bio 2.0, programa de US$40 milhões com comparação clássica e experimental independente (https://www.ibm.com/quantum/blog/q4bio-2-0). São programas anunciados, não demonstrações de vantagem. Reforçam proposta anterior RIA-INDEPENDENT-VV-01, sem criar módulo. H0: método novo não supera baseline clássico; controle: melhor método clássico sob orçamento equivalente; métricas: erro, custo e tempo. Sem teste executado. Fermilab anunciou expansão educacional, excluída por ausência de avanço técnico. Sem alerta extraordinário qualificado. Programa Anímico-Parapsicológico sem promoção. Cobertura parcial de UAP, propulsão, psi e programas classificados. README na branch retornou 404; inventário e deduplicação global não confirmados. Nenhum achado admitido no intake por novidade global e tipos institucionais não verificados. Nenhuma alteração operacional.",
+  "findings": []
+}
