@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261211T044219Z",
+  "producer": "ATLAS Vigilância Crítica",
+  "generated_at": "2026-12-11T04:42:19Z",
+  "report_path": "docs/research/reports/2026-12-11/atlas-vigilancia-critica-20261211T044219Z.md",
+  "report": "Triagem pública incremental em 11/12/2026. DARPA (Agência de Projetos de Pesquisa Avançada de Defesa) publicou aviso Nassau DARPA-SN-27-08, evento previsto para 10/12 com sessões de informação controlada e secreta: https://www.darpa.mil/events/2026/proposers-day-nassau. Confirma agenda, não realização nem capacidade secreta. Altered B, aviso de 17/11, evento previsto 16/12, investiga altermagnetismo para eletrônica de baixo consumo: https://www.darpa.mil/events/2026/proposers-day-altered-b. Objetivos, não resultados. AMCOM-DI, edital DPA27BZ02-DV002 de 03/11 aberto 02/12: https://www.darpa.mil/research/programs/amcom-di. Pesquisa proposta em orquestração metacognitiva de coleta e recomendações rastreáveis; interesse metodológico civil no ATLAS, sem demonstração de ganho. H0: seleção adaptativa de fontes não supera baseline sob orçamento igual; teste retrospectivo cego, Brier, custo, latência, falsos positivos; rollback ao método vigente. Sem teste ou promoção. Fontes da mesma agência não independentes. Busca Nature recuperou sobretudo referências antigas; cobertura de IARPA/AARO parcial, demais domínios não examinados integralmente. Nenhum alerta qualificado, nenhuma mudança no Programa Anímico–Parapsicológico. Deduplicação global e inventário não verificados; nenhum achado admitido. ASAS/ZAZA operacional e apuração multimodal não executados. Sem código, deploy ou alterações de segurança.",
+  "findings": []
+}
