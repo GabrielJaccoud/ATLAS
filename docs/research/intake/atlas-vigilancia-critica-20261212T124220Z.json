@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261212T124220Z",
+  "producer": "ATLAS Vigilância Crítica",
+  "generated_at": "2026-12-12T12:42:20Z",
+  "report_path": "docs/research/reports/2026-12-12/atlas-vigilancia-critica-20261212T124220Z.md",
+  "report": "Triagem parcial de índices DARPA/IARPA, NASA/AARO e Nature. DARPA: AMCOM-DI, DPA27BZ02-DV002, chamada aberta 02/12/2026, encerramento 06/01/2027, https://www.darpa.mil/research/programs/mad-bias — objetivo público de coordenação metacognitiva de coleta multimodal assíncrona e recomendações rastreáveis; chamada não comprova capacidade, contrato ou desempenho. Busca do ID na branch padrão sem resultados; deduplicação global não confirmada. RIA: proposta de avaliação civil de coordenação de fontes, H0 sem ganho versus pipeline atual (baseline real não verificado), comparar Brier, latência, duplicação e custo em replay histórico com fontes dependentes e independentes; rollback manter pipeline anterior. Sem teste ou integração. Nature Communications 10/12/2026, https://www.nature.com/articles/s41467-026-80628-z, título sobre previsão de atividade intracraniana por EEG de escalpo; abertura integral falhou, método e resultados não validados, não promover. NASA FAQ https://science.nasa.gov/uap/faqs/ é contexto antigo, não novidade. Nenhuma evidência nova qualificada de UAP, psi ou propulsão; programa anímico preservado sem mudança. Cobertura DOE/NNSA, CIA/FOIA, GAO, contratos, patentes, biotecnologia e apuração multimodal incompleta. Sem alerta urgente. Findings vazio por novidade global e esquema de tipos não verificados. Sem código, deploy ou alterações de segurança.",
+  "findings": []
+}
