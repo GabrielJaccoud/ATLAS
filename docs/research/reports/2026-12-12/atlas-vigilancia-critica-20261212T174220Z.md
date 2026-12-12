@@ -1,0 +1,5 @@
+# ATLAS — Vigilância Crítica
+
+12/12/2026 17:42:20 UTC
+
+Triagem parcial DARPA e Nature. Nature Physics, 09/12/2026, DOI 10.1038/s41567-026-03506-x, https://www.nature.com/articles/s41567-026-03506-x: experimento físico em microscópio eletrônico de transmissão; autores relatam testemunha de entrelaçamento elétron-fóton com violação do limite clássico superior a 24 desvios padrão. Não é replicação independente nem teste de comunicação supraluminal ou psi. Interesse metodológico: testar limites explícitos de hipóteses nulas e controlar erros sistemáticos; sem ganho ATLAS demonstrado. DARPA sequenciamento de proteínas e Altered B repetem sinais anteriores. Busca GitHub por DOI, source_type e inventário sem resultados na branch padrão; deduplicação global e baseline não confirmados. Sem alerta urgente, sem promoção de hipóteses, programa anímico preservado no escopo. Cobertura de demais órgãos e apuração multimodal incompletas. Findings vazio por novidade global não verificável. Sem código, deploy ou intervenção. Ingestão a verificar após commit.
