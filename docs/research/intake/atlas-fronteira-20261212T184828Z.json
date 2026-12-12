@@ -1,0 +1,64 @@
+{
+  "batch_id": "atlas-fronteira-20261212T184828Z",
+  "producer": "ATLAS Fronteira do Conhecimento",
+  "generated_at": "2026-12-12T18:48:28Z",
+  "report_path": "docs/research/reports/2026-12-12/atlas-fronteira-20261212T184828Z.md",
+  "report": "Varredura parcial; dois preprints primários, pista UAP inconclusiva, teste aritmético documental, sem promoção operacional. Inventário global e esquema API não verificados.",
+  "findings": [
+    {
+      "source_id": "arXiv:2612.17169",
+      "title": "An Audit Framework for Forecast Influence, Latent Localization, and Channel Coupling in Multivariate Forecasting",
+      "summary": "Preprint separa diagnósticos de influência e acoplamento; resultados dependem da intervenção.",
+      "source_url": "https://arxiv.org/abs/2612.17169",
+      "published_at": "2026-12-10",
+      "source_type": "scientific_paper",
+      "ministry_id": "research_evolution",
+      "hypothesis_ids": [],
+      "tags": [
+        "forecast_audit",
+        "preprint"
+      ],
+      "confidence": 0.8,
+      "priority": 0.95,
+      "evidence_class": "primary_source",
+      "what_happened": "Propostos diagnósticos distintos de auditoria.",
+      "background": "Importância única pode confundir mecanismos.",
+      "why_it_matters": "Melhora potencial de auditabilidade.",
+      "implications": "Avaliar extensão existente.",
+      "glossary": {
+        "Jacobiano": "Derivadas locais",
+        "Shapley": "Atribuição de contribuição"
+      },
+      "recommended_action": "Benchmark temporal com deleção e substituição.",
+      "limits": "Resumo primário; sem reprodução, deduplicação global ou validação operacional."
+    },
+    {
+      "source_id": "arXiv:2612.16002",
+      "title": "Physiological Parameter Recovery from Few-Qubit Quantum Encodings of Biosignals",
+      "summary": "Preprint compara cinco codificadores com sinais sintéticos e quatro datasets clínicos; PCA competitiva.",
+      "source_url": "https://arxiv.org/abs/2612.16002",
+      "published_at": "2026-12-10",
+      "source_type": "scientific_paper",
+      "ministry_id": "research_evolution",
+      "hypothesis_ids": [],
+      "tags": [
+        "signal_compression",
+        "quantum",
+        "preprint"
+      ],
+      "confidence": 0.8,
+      "priority": 0.8,
+      "evidence_class": "primary_source",
+      "what_happened": "Quantificada perda de informação na codificação.",
+      "background": "Compressão pode destruir informação útil.",
+      "why_it_matters": "Evita complexidade sem ganho.",
+      "implications": "Benchmark clássico antes de alternativa quântica.",
+      "glossary": {
+        "PCA": "Análise de componentes principais",
+        "qubit": "Unidade de informação quântica"
+      },
+      "recommended_action": "Comparar fidelidade e custo sob orçamento igual.",
+      "limits": "Dados sintéticos e clínicos humanos; não ensaio clínico nem vantagem quântica demonstrada; novidade global não verificada."
+    }
+  ]
+}
