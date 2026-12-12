@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261212T064220Z",
+  "producer": "ATLAS Vigilância Crítica",
+  "generated_at": "2026-12-12T06:42:20Z",
+  "report_path": "docs/research/reports/2026-12-12/atlas-vigilancia-critica-20261212T064220Z.md",
+  "report": "Vigilância parcial: buscas recentes sobre sensoriamento quântico, DARPA/IARPA/AARO/NASA, neurotecnologia e consciência. Sinal documental: edital DARPA QBI de verificação independente https://www.darpa.mil/work-with-us/opportunities/darpa-sn-26-93 (prazo 30/12/2026); programa público, não demonstra capacidade quântica. Artigo https://doi.org/10.1088/1741-2552/aebdcf, dezembro de 2026, resumo indexado em https://scixplorer.org/abs/2026JNEng..23f6021L/abstract?ads_compat=1&fromADS=true: estudo humano com 20 pacientes com distúrbios de consciência, acurácia balanceada diagnóstica 68,8%, sensibilidade 50%, especificidade 87,5%; prognóstica 60,5%. Texto primário inacessível; não promover nem importar como achado primário. Busca DOI na branch padrão sem resultados; deduplicação global não confirmada. RIA: nenhuma capacidade qualificada; proposta de avaliação de classificadores com controles, H0 sem ganho, validação externa e custos de omissão; baseline real não verificado. Sem alerta urgente ou promoção psi/UAP. Programa Anímico–Parapsicológico preservado. Cobertura de demais órgãos, patentes e apuração multimodal incompleta. Workflow anterior 48937683605 confirmado concluído com sucesso. Nenhum achado novo elegível para intake nesta rodada; sem código/deploy.",
+  "findings": []
+}
