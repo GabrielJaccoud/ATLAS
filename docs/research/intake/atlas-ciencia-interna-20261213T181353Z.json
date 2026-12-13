@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-ciencia-interna-20261213T181353Z",
+  "producer": "ATLAS Ciência Interna",
+  "generated_at": "2026-12-13T18:13:53Z",
+  "report_path": "docs/research/reports/2026-12-13/atlas-ciencia-interna-20261213T181353Z.md",
+  "report": "Auditoria confirmou CI e APK bem-sucedidos e deploys live da API e site no merge 084c06a. Modelo analítico de dependência de evidências e risco de duplicação bayesiana; sem novos achados primários, sem teste funcional ou instrumental.",
+  "findings": []
+}
