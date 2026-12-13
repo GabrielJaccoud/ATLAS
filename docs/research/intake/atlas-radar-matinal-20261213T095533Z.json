@@ -1,0 +1,38 @@
+{
+  "batch_id": "atlas-radar-matinal-20261213T095533Z",
+  "producer": "ATLAS Radar Matinal",
+  "generated_at": "2026-12-13T09:55:33Z",
+  "report_path": "docs/research/reports/2026-12-13/atlas-radar-matinal-20261213T095533Z.md",
+  "report": "# ATLAS Radar Matinal — 13/12/2026\nAuditoria: workflow ATLAS Research Intake 431, ID 48960978368, completed/success para commit JSON de 12/12 30ca75b8165378a4d264a6441086a44e0086400f. Inventário da branch atlas-research-data: docs/research/intake e reports, 433 entradas no intake; busca DOI 11439-7 retornou zero mas incomplete_results=true, deduplicação global não comprovada.\n## Mundo\nReuters 12/12: Canadá e Índia concluíram negociações comerciais, ainda sujeitas a revisão e assinatura em 2027; https://www.reuters.com/world/americas/canada-concludes-trade-deal-talks-with-india-carney-says-2026-12-12/ . Reuters 11/12: Brasil contesta propostas de energia e comércio no G20, consenso incerto; https://www.reuters.com/world/americas/brazil-leading-opposition-us-energy-trade-proposals-g20-2026-12-11/ . China anunciou presença de Xi; https://www.reuters.com/world/china/chinas-xi-will-attend-g20-summit-miami-december-13-16-beijing-says-2026-12-11/ . Não inferir acordos efetivos antes de textos oficiais. Brent 84,77 e WTI 77,20 são fechamento de sexta, não novas cotações: https://www.reuters.com/world/middle-east/oil-falls-after-us-house-vote-curb-iran-war-netanyahu-ouster-2026-12-11/ .\nNOAA 13/12 00:30 UTC https://services.swpc.noaa.gov/text/3-day-forecast.txt : Kp observado máximo 4 (ontem 3), previsão máxima 3,67/3,67/2,67 para 13–15/12; R1–R2 15/10/10%, R3+ e S1+ 1% ao dia; sem blecautes nas 24h anteriores. Fonte única; falso alarme mobiliza recursos, omissão expõe comunicações, atraso reduz preparação; custos não quantificados, revisão humana.\n## Ciência\nItatani e Zavaglia, 07/12, https://doi.org/10.1038/s42003-026-11439-7 : 45 organoides de prosencéfalo humano in vitro, oito eletrodos, atividade espontânea; associação entre razão de ramificação e entropia amostral r=-0,82. Múltiplas métricas convergem mas compartilham registros; uma linhagem, meio compartilhado e subamostragem limitam generalização. Não demonstra consciência ou vantagem computacional. Dataset e código declarados em https://doi.org/10.5281/zenodo.22755004 , acesso falhou nesta rodada. H0: associação explicável por taxa de disparo, lote e amostragem; controles: surrogates preservando taxa, permutação por lote/chip, sensibilidade à janela e estimador. Faltam timestamps de spikes, IDs de chip/lote, duração, taxas e dados por organoide. Sem teste empírico.\n## Ciência interna / RIA\nCandidato provisório: coerência condicionada à proveniência. Baseline: soma de log-razões de verossimilhança assumindo independência. Teste analítico sintético: prior 0,5 e LR=3, uma observação produz 0,75; duplicação indevida produz 0,9. Agrupar cópias exatas preserva 0,75; não prova correção para dependência parcial. H0 operacional: agrupamento não melhora Brier sob orçamento igual; controle temporal e mesmos eventos; faltam previsões, rótulos, IDs de origem, dependências e custos. Métricas Brier, latência, falsos alertas; custo baixo estimado não medido; compatibilidade Evidence Graph a verificar; rollback política anterior; sem alteração de código, CI, deploy ou permissões. ASAS/ZAZA conceitual, motor não executado. Prioridades: 72h G20 e Kp; 7d inventário e dados; 30d benchmark; 90d validação prospectiva; 1 ano calibração. Sem probabilidades próprias calibradas. Triagem seletiva neurociência, IA, biotecnologia; nenhum outro artigo qualificado, ciber/UAP/clima terrestre sem cobertura dedicada. Glossário: Kp índice geomagnético; NOAA agência oceânica e atmosférica dos EUA; G20 grupo das principais economias; LR razão de verossimilhança; H0 hipótese nula; Brier erro quadrático probabilístico; RIA pesquisa/inovação/engenharia reversa. Ingestão atual a verificar após commit.",
+  "findings": [
+    {
+      "source_id": "10.1038/s42003-026-11439-7",
+      "title": "Coherent functional organisation and near-critical dynamics in human forebrain organoids",
+      "summary": "45 organoides humanos in vitro, oito eletrodos; métricas convergentes de dinâmica próxima da criticalidade, associação r=-0,82; dependência entre métricas e uma linhagem limitam inferência.",
+      "source_url": "https://doi.org/10.1038/s42003-026-11439-7",
+      "published_at": "2026-12-07",
+      "source_type": "scientific_paper",
+      "ministry_id": "research_evolution",
+      "hypothesis_ids": [],
+      "tags": [
+        "organoids",
+        "neuroscience",
+        "criticality",
+        "provenance"
+      ],
+      "confidence": 0.8,
+      "priority": 0.75,
+      "evidence_class": "primary_source",
+      "what_happened": "Análise de atividade espontânea de organoides.",
+      "background": "Criticalidade é hipótese sobre regime de propagação de atividade.",
+      "why_it_matters": "Permite investigar convergência de métricas dependentes.",
+      "implications": "Referência metodológica, não validação do ATLAS.",
+      "glossary": {
+        "organoide": "Modelo celular tridimensional in vitro",
+        "criticalidade": "Regime próximo de transição dinâmica"
+      },
+      "recommended_action": "Reanalisar dados Zenodo com controles de taxa, lote e amostragem.",
+      "limits": "Uma linhagem, oito eletrodos, meio compartilhado; dataset não acessado; novidade global não confirmada; escores heurísticos."
+    }
+  ]
+}
