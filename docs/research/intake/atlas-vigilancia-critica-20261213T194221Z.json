@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261213T194221Z",
+  "producer": "ATLAS Vigilância Crítica",
+  "generated_at": "2026-12-13T19:42:21Z",
+  "report_path": "docs/research/reports/2026-12-13/atlas-vigilancia-critica-20261213T194221Z.md",
+  "report": "Triagem parcial DOE Genesis Mission (https://www.energy.gov/undersecretaryforscience/genesis-mission/genesis-mission-national-science-and-technology-challenges): Brookhaven propõe calibração autônoma de sensores quânticos; metas de disponibilidade >95% e sinal/ruído duplicado, não resultados. Argonne propõe busca de fluxos por grafos de compatibilidade e desempenho; RIA proposta sem benchmark. IARPA BENGAL (https://www.iarpa.gov/index.php/research-programs/BENGAL), edital de 2023, referência histórica sobre alucinações e fontes contaminadas. AARO relatório histórico 2024 sem evidência empírica de engenharia reversa extraterrestre. Busca no GitHub sem resultados, limitada à branch padrão; deduplicação global e tipos aceitos não confirmados. Nenhum achado promovido ou alerta urgente identificado na cobertura parcial. Programa Anímico mantido no escopo. Sem execução ASAS/ZAZA, apuração multimodal independente, código ou deploy.",
+  "findings": []
+}
