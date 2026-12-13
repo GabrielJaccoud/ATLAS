@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261213T004220Z",
+  "producer": "ATLAS Vigilância Crítica",
+  "generated_at": "2026-12-13T00:42:20Z",
+  "report_path": "docs/research/reports/2026-12-13/atlas-vigilancia-critica-20261213T004220Z.md",
+  "report": "Triagem documental parcial DARPA, IARPA e Nature. Sinal: Scalp EEG predicts intracranial brain activity in humans, publicado 10/12/2026, https://doi.org/10.1038/s41467-026-80628-z. Resumo indexado relata registros simultâneos em 20 pacientes com epilepsia resistente, 1918 contatos intracranianos, regressão linear regularizada e validação cruzada intrapaciente; desempenho varia por região, profundidade e frequência. Observação humana clínica, não ensaio de intervenção. Texto integral inacessível; métricas, vazamento temporal e generalização entre pacientes não auditados. H0: modelo não supera baseline simples em dados independentes; proposta RIA: comparar regressão com baseline temporal e validação por blocos e por paciente, medir erro e calibração; custo e compatibilidade não avaliados, rollback manter modelo existente. Busca DOI no branch padrão vazia, deduplicação global não confirmada; não promover achado ao intake. DARPA Altered B e proteína recuperados, já discutidos. Nenhum alerta urgente qualificado. Programa Anímico–Parapsicológico preservado sem mudança de hipótese; EEG não prova psi. Cobertura UAP, propulsão, CIA, GAO, DOE/NNSA, NASA, patentes e contratos incompleta; sem apuração multimodal independente ou execução ASAS/ZAZA. Glossário: EEG eletroencefalografia; H0 hipótese nula; DOI identificador digital; RIA avaliação de assimilação. Workflow anterior confirmado success, run 49041652405. Sem código, deploy ou alteração de permissões.",
+  "findings": []
+}
