@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261213T064221Z",
+  "producer": "ATLAS Vigilância Crítica",
+  "generated_at": "2026-12-13T06:42:21Z",
+  "report_path": "docs/research/reports/2026-12-13/atlas-vigilancia-critica-20261213T064221Z.md",
+  "report": "Triagem parcial em DARPA, IARPA, NASA, DOE e Nature. Revalidação de sinais anteriores: DARPA confirmou contratos de sequenciamento de proteínas em 11/12 (https://www.darpa.mil/news/2026/funding-protein-sequencing) e evento Altered B em 16/12 (https://www.darpa.mil/events/2026/proposers-day-altered-b); não são demonstrações. Aprofundamento do artigo de 10/12 https://doi.org/10.1038/s41467-026-80628-z: observação humana em 20 pacientes com epilepsia resistente, 1918 contatos intracranianos, regressão regularizada com validação cruzada intraindivíduo; precisão variável por região, profundidade e frequência. Não demonstra generalização entre indivíduos nem leitura de pensamentos. H0 proposta: modelo não supera baseline em dados externos; comparar erro e calibração com separação por paciente, sem intervenção. Fonte única, sem replicação independente. RIA: aprofundar proposta anterior de estados latentes, sem novo módulo, custo e baseline ATLAS não auditados, rollback por desativação. Sem novidade qualificada para importação, sem alerta urgente ou promoção de hipótese psi; Programa Anímico–Parapsicológico mantido no escopo. Cobertura AARO, CIA/FOIA, GAO, Congresso, patentes e laboratórios incompleta; sem execução ASAS/ZAZA ou apuração multimodal independente. Deduplicação global não confirmada; consulta ao JSON anterior retornou 404. Sem código, deploy ou alterações de segurança.",
+  "findings": []
+}
