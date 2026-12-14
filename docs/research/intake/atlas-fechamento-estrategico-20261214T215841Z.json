@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-fechamento-estrategico-20261214T215841Z",
+  "producer": "atlas-fechamento-estrategico",
+  "generated_at": "2026-12-14T21:58:41Z",
+  "report_path": "docs/research/reports/2026-12-14/atlas-fechamento-estrategico-20261214T215841Z.md",
+  "report": "Pesquisa parcial G20 e NOAA; Radar Matinal não recuperado. NOAA Kp máximo observado 2 a 3, previsto 3,67 até 16/12. PR17, CI, APK e deploy Render API/site confirmados pelo SHA 084c06a6c0dc3f51c728b12abf29cc2d60a000a7. Testes funcionais pendentes. Sem achados admitidos por falta de deduplicação global e validação de tipos; probabilidades não recalculadas.",
+  "findings": []
+}
