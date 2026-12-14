@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261214T164221Z",
+  "producer": "ATLAS Vigilância Crítica",
+  "generated_at": "2026-12-14T16:42:21Z",
+  "report_path": "docs/research/reports/2026-12-14/atlas-vigilancia-critica-20261214T164221Z.md",
+  "report": "Triagem parcial em DARPA, IARPA, AARO e Nature. Artigo de Zuo e Pirandola publicado 14/12/2026, DOI https://doi.org/10.1038/s41534-026-01442-5, sobre distribuição quântica de chaves independente do dispositivo de medição: resumo confirma pesquisa revisada, mas não demonstra implantação ou ganho para ATLAS. DARPA Altered B, https://www.darpa.mil/events/2026/proposers-day-altered-b, evento previsto 16/12, anúncio 17/11: pesquisa de altermagnetismo, não capacidade demonstrada. EEG de 10/12 excluído por repetição local. Sem alerta urgente ou promoção de hipóteses; programa anímico preservado. Cobertura insuficiente de demais órgãos e áreas; deduplicação global e baseline não verificados. RIA: apenas avaliação documental futura, sem integração. ASAS/ZAZA qualitativo. Nenhum achado admitido no intake por falta de verificação global e técnica suficiente.",
+  "findings": []
+}
