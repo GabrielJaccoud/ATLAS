@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-fronteira-20261130T183637Z",
+  "producer": "ATLAS Fronteira do Conhecimento",
+  "generated_at": "2026-11-30T18:36:37Z",
+  "report_path": "docs/research/reports/2026-11-30/atlas-fronteira-20261130T183637Z.md",
+  "report": "Triagem documental focalizada em inteligencia artificial, calibracao probabilistica, quantificacao de incerteza e infraestrutura cientifica. Candidatos identificados: https://www.nature.com/articles/s41598-026-74619-9 e https://www.nature.com/articles/s41598-026-65730-y. Monitoramento institucional: https://www.energy.gov/undersecretaryforscience/genesis-mission/genesis-mission-one-year. Revisao complementar: https://www.nature.com/articles/s12276-026-01896-9. Deduplicacao integral e verificacao experimental pendentes. Proposto Calibration Lab v0.1 com verificacao matematica sintetica: frequencia real 0.6, Brier esperado 0.24 para previsao 0.6 e 0.33 para previsoes 0.9 ou 0.3. Reducao relativa ilustrativa de 27.27%, sem benchmark operacional. H0: recalibracao nao melhora desempenho fora da amostra. RIA: comparar baseline, dados historicos, controles, custo, seguranca, compatibilidade e rollback antes de promover. Nenhuma confirmacao extraordinaria nova. Arquivamento GitHub nao executado e ingestao API nao confirmada.",
+  "findings": []
+}

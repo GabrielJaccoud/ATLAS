@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-ciencia-interna-20261212T180520Z",
+  "producer": "ATLAS Ciência Interna",
+  "generated_at": "2026-12-12T18:05:20Z",
+  "report_path": "docs/research/reports/2026-12-12/atlas-ciencia-interna-20261212T180520Z.md",
+  "report": "Desenvolvimento conceitual do modelo AMIF v0.1 para identificabilidade de mecanismos, divergência probabilística e seleção de experimentos por ganho esperado de informação. Calculadora bayesiana analítica interativa. Aplicação conceitual às hipóteses de consciência fundamental, biofótons, fenômenos psi e acoplamento planetário. Nenhuma nova evidência empírica apurada. Consulta direta ao GitHub confirmou PRs 15 e 17 integrados à branch atlas-1.9-possible-worlds; PRs 14 e 16 permanecem abertos. Branch padrão main. Arquivamento não concluído após erro 404 na leitura do README da branch atlas-research-data. Ingestão, APK, Render, produção e benchmark instrumental não confirmados.",
+  "findings": []
+}

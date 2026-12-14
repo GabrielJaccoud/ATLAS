@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-fronteira-20261206T183927Z",
+  "producer": "ATLAS Fronteira do Conhecimento",
+  "generated_at": "2026-12-06T18:39:27Z",
+  "report_path": "docs/research/reports/2026-12-06/atlas-fronteira-20261206T183927Z.md",
+  "report": "Triagem documental focalizada em calibração probabilística, inteligência artificial, materiais para sensores, computação bioinspirada e transição tecnológica. Fonte científica: https://doi.org/10.1038/s41598-026-80543-9, artigo aceito em 09/11/2026, 142 sessões experimentais, seis produtos de IA. Cobertura nominal de 90%, observada em grupos de 65,7–80% e 22,9–29,7%. Candidato RIA: calibração por domínio e horizonte, H0 ausência de melhoria fora da amostra, controle previsões originais, métricas Brier Score e cobertura. Desenvolvido simulador conceitual de dependência informacional com desconto heurístico, sem validação operacional. DARPA GEMSTONE: https://www.darpa.mil/research/programs/gemstone, publicação 02/12/2026, objetivos de desenvolvimento de materiais para sensores e dispositivos quânticos, sem desempenho final demonstrado. Computação bioinspirada: https://www.sciencedaily.com/releases/2026/11/261128193125.htm, divulgação de 30/11/2026, fonte primária pendente. Transição tecnológica institucional: https://www.darpa.mil/news/2026/ipto, 04/12/2026. Nenhuma evidência extraordinária nova validada. Cobertura documental limitada. Inventário, deduplicação global e tipos aceitos pela API não verificados. Nenhum código promovido. Arquivamento GitHub não executado; ingestão, CI, API, site e aplicativo não confirmados.",
+  "findings": []
+}

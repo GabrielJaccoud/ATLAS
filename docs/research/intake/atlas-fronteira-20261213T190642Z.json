@@ -1,0 +1,67 @@
+{
+  "batch_id": "atlas-fronteira-20261213T190642Z",
+  "producer": "ATLAS Fronteira do Conhecimento",
+  "generated_at": "2026-12-13T19:06:42Z",
+  "report_path": "docs/research/reports/2026-12-13/atlas-fronteira-20261213T190642Z.md",
+  "report": "Varredura parcial com dois preprints primários sobre calibração contextual e incerteza adaptativa. Investigação documental da iniciativa QBI da DARPA. Três candidatos RIA, sem reprodução experimental ou promoção operacional. Deduplicação global, arquivamento e ingestão pendentes.",
+  "findings": [
+    {
+      "source_id": "arXiv:2612.17188",
+      "title": "Calibrated on Average, Biased for the Class: Peer-Informed Recalibration of Knowledge-Tracing Forecasts",
+      "summary": "Estudo computacional identifica erros contextuais ocultos pela calibração global e relata melhorias com uma camada corretiva de sete coeficientes.",
+      "source_url": "https://arxiv.org/abs/2612.17188",
+      "published_at": "2026-12-10",
+      "source_type": "scientific_paper",
+      "ministry_id": "research_evolution",
+      "hypothesis_ids": [],
+      "tags": [
+        "calibration",
+        "contextual_recalibration",
+        "forecasting",
+        "preprint"
+      ],
+      "confidence": 0.82,
+      "priority": 0.96,
+      "evidence_class": "primary_source",
+      "what_happened": "Proposta de recalibração contextual aplicada a modelos de previsão educacional.",
+      "background": "A calibração agregada pode ocultar erros sistemáticos em grupos.",
+      "why_it_matters": "Permite investigar vieses específicos por domínio preditivo.",
+      "implications": "Avaliar extensão dos calibradores existentes do ATLAS.",
+      "glossary": {
+        "PIR": "Recalibração informada por grupos relacionados",
+        "Brier Score": "Erro quadrático médio probabilístico"
+      },
+      "recommended_action": "RIA-CAL-CTX-001: comparar calibração contextual e global em previsões históricas, com controles aleatórios e teste cronológico.",
+      "limits": "Preprint computacional com dados educacionais humanos. Sem reprodução independente, validação no ATLAS ou deduplicação global."
+    },
+    {
+      "source_id": "arXiv:2612.15806",
+      "title": "Instance-Dependent Conformal Prediction with Temporal Adaptation for Time-Series Forecasting",
+      "summary": "Método combina incerteza específica por previsão e recalibração temporal, relatando redução aproximada de 30% na largura média dos intervalos.",
+      "source_url": "https://arxiv.org/abs/2612.15806",
+      "published_at": "2026-12-09",
+      "source_type": "scientific_paper",
+      "ministry_id": "research_evolution",
+      "hypothesis_ids": [],
+      "tags": [
+        "conformal_prediction",
+        "uncertainty",
+        "time_series",
+        "preprint"
+      ],
+      "confidence": 0.8,
+      "priority": 0.94,
+      "evidence_class": "primary_source",
+      "what_happened": "Integração de duas formas complementares de adaptação da incerteza preditiva.",
+      "background": "Métodos temporais convencionais podem não refletir a dificuldade de cada previsão.",
+      "why_it_matters": "Pode tornar intervalos preditivos mais informativos.",
+      "implications": "Avaliar aplicação nos diferentes horizontes do ATLAS.",
+      "glossary": {
+        "Previsão conformal": "Método de construção de conjuntos ou intervalos preditivos",
+        "Cobertura": "Frequência de resultados contidos no intervalo"
+      },
+      "recommended_action": "RIA-UNC-ADAPT-001: benchmark temporal de cobertura, largura e Winkler Score; manter o calibrador anterior como rollback.",
+      "limits": "Preprint com benchmarks computacionais. Garantias tradicionais dependem de premissas estatísticas. Sem reprodução ou validação operacional no ATLAS."
+    }
+  ]
+}

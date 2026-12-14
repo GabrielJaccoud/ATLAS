@@ -1,0 +1,68 @@
+{
+  "batch_id": "atlas-fronteira-20261211T184011Z",
+  "producer": "ATLAS Fronteira do Conhecimento",
+  "generated_at": "2026-12-11T18:40:11Z",
+  "report_path": "docs/research/reports/2026-12-11/atlas-fronteira-20261211T184011Z.md",
+  "report": "Varredura documental internacional parcial. Identificadas pesquisas em geometria neural, recalibracao contextual, redes bioinspiradas, verificacao quantica independente e divulgacao documental UAP. Propostos protocolos RIA e simulador sintetico de recalibracao. Nenhuma capacidade extraordinaria confirmada. Nenhuma promocao operacional. Inventario global, deduplicacao, arquivamento GitHub e ingestao API nao confirmados. Os caminhos representam destinos planejados, nao arquivos publicados.",
+  "findings": [
+    {
+      "source_id": "10.1038/s41593-026-02311-2",
+      "title": "Human learning of noninvasive brain-computer interfaces via manifold geometry",
+      "summary": "Pesquisa experimental humana utilizando fMRI e interfaces alinhadas a geometria da atividade neural. Transferencia para modelos preditivos do ATLAS permanece hipotetica.",
+      "source_url": "https://doi.org/10.1038/s41593-026-02311-2",
+      "published_at": "",
+      "source_type": "scientific_paper",
+      "ministry_id": "research_evolution",
+      "hypothesis_ids": [],
+      "tags": [
+        "neuroscience",
+        "manifold_geometry",
+        "BCI",
+        "RIA-GEOMETRY-001"
+      ],
+      "confidence": 0.85,
+      "priority": 0.98,
+      "evidence_class": "primary_source",
+      "what_happened": "Interfaces alinhadas a atividade neural natural favoreceram aprendizagem humana.",
+      "background": "Interfaces anteriores podiam exigir treinamento prolongado e apresentar baixa aprendizagem.",
+      "why_it_matters": "Sugere investigar representacoes computacionais alinhadas a estrutura dos dados.",
+      "implications": "Possivel extensao experimental do World State Engine.",
+      "glossary": {
+        "BCI": "Interface cerebro-computador",
+        "fMRI": "Ressonancia magnetica funcional",
+        "manifold": "Estrutura geometrica intrinseca dos dados"
+      },
+      "recommended_action": "Recuperar artigo integral e avaliar benchmark temporal contra PCA e modelos convencionais.",
+      "limits": "Resultado humano, nao validacao do ATLAS. Artigo identificado por DOI e descricao institucional republicada. Texto integral nao examinado. Novidade global nao confirmada."
+    },
+    {
+      "source_id": "10.1088/1741-2552/aec738",
+      "title": "Compact SC-LIF: a factorized hybrid network for motor imagery EEG decoding",
+      "summary": "Arquitetura computacional hibrida para classificacao de EEG, com convolucoes fatoradas e neuronios LIF. Comparacao experimental padronizada entre modelos.",
+      "source_url": "https://doi.org/10.1088/1741-2552/aec738",
+      "published_at": "2026-12-09",
+      "source_type": "scientific_paper",
+      "ministry_id": "research_evolution",
+      "hypothesis_ids": [],
+      "tags": [
+        "bioinspired_computing",
+        "EEG",
+        "signal_processing",
+        "RIA-EFFICIENT-SIGNAL-001"
+      ],
+      "confidence": 0.88,
+      "priority": 0.9,
+      "evidence_class": "primary_source",
+      "what_happened": "Publicado estudo de arquitetura compacta para interpretacao de sinais cerebrais.",
+      "background": "Classificadores neurais podem exigir recursos computacionais elevados.",
+      "why_it_matters": "Permite investigar relacao entre desempenho e custo computacional.",
+      "implications": "Candidato a processamento temporal eficiente no ATLAS.",
+      "glossary": {
+        "EEG": "Eletroencefalografia",
+        "LIF": "Leaky Integrate-and-Fire"
+      },
+      "recommended_action": "Comparar arquitetura com baseline temporal em datasets publicos, medindo acuracia, latencia e memoria.",
+      "limits": "Analise computacional de dados humanos. Sem reproducao nesta rodada. Ganho operacional e novidade global nao confirmados."
+    }
+  ]
+}
