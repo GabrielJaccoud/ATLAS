@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-fechamento-estrategico-20261211T215549Z",
+  "producer": "atlas-fechamento-estrategico",
+  "generated_at": "2026-12-11T21:55:49Z",
+  "report_path": "docs/research/reports/2026-12-11/atlas-fechamento-estrategico-20261211T215549Z.md",
+  "report": "Execução parcial. Consolidação das cinco rotinas não concluída. Revisão conceitual da deduplicação e dependência informacional, com demonstração heurística de atualização probabilística. Nenhum novo achado externo admitido. Probabilidades estratégicas não recalculadas. Benchmark anterior não reproduzido. Arquivamento, ingestão, integração de código e implantação não confirmados.",
+  "findings": []
+}

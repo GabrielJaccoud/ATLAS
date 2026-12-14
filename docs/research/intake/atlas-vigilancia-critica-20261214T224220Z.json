@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261214T224220Z",
+  "producer": "ATLAS Vigilância Crítica",
+  "generated_at": "2026-12-14T22:42:20Z",
+  "report_path": "docs/research/reports/2026-12-14/atlas-vigilancia-critica-20261214T224220Z.md",
+  "report": "Pesquisa pública parcial. NASA e NIH QuSAFE, anunciado em 29/10/2026, abertura prevista 15/12/2026, encerramento 27/07/2027, premiação de até US$ 7,1 milhões. Fonte: https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/center-of-excellence-for-collaborative-innovation-coeci/nih-nasa-qusafe-challenge/. Programa de sensoriamento quântico para modelos pré-clínicos, incluindo organoides, sem novos resultados experimentais verificados. Quantum Sensing Analyzer, DAF27BZ02-NV014, publicado 04/11/2026, abertura 02/12/2026, encerramento 06/01/2027: https://www.sbir.gov/topics/13065. Solicitação pública de pesquisa, não demonstração operacional. Firefox DARPA: https://everglade.com/wp-content/uploads/DARPA-PS-26-137-Amendment-01.pdf, documentação complementar de programa previamente acompanhado. UNIQUE excluído como duplicidade local. RIA: avaliar detecção de sinais fracos no Precursor Engine existente; H0 ausência de ganho; controle histórico, métricas de precisão, sensibilidade, falsos alarmes e antecedência; custo não medido, rollback ao método anterior. Nenhuma validação ou integração. Programa Anímico-Parapsicológico preservado no escopo. Nenhuma hipótese promovida. ASAS/ZAZA qualitativo, motores não executados. Cobertura insuficiente das demais áreas. Conector GitHub e operações de criação e consulta localizados, gravação não executada. Deduplicação global pendente. Ingestão não confirmada. Sem alterações de produção, segurança ou permissões.",
+  "findings": []
+}

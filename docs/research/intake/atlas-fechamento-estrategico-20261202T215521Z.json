@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-fechamento-estrategico-20261202T215521Z",
+  "producer": "ATLAS Fechamento Estratégico",
+  "generated_at": "2026-12-02T21:55:21Z",
+  "report_path": "docs/research/reports/2026-12-02/atlas-fechamento-estrategico-20261202T215521Z.md",
+  "report": "Execução incompleta. Recuperação do Radar Matinal e pesquisa externa não concluídas. Nenhum achado externo validado. Nenhuma atualização probabilística realizada. Proposta conceitual Evidence Availability Guard v0.1 para distinguir evidência positiva, negativa, inconclusiva e indisponível. Hipótese nula: a distinção não melhora a confiabilidade. Teste candidato: simulação de interrupções das fontes. Métrica: alterações probabilísticas indevidas. Sem testes executados, benchmark ou validação operacional. Catálogo de operações GitHub recuperado, mas arquivos não publicados. Ingestão na API não confirmada. Nenhuma intervenção externa realizada.",
+  "findings": []
+}

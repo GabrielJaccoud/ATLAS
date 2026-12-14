@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-fechamento-estrategico-20261213T220434Z",
+  "producer": "atlas-fechamento-estrategico",
+  "generated_at": "2026-12-13T22:04:34Z",
+  "report_path": "docs/research/reports/2026-12-13/atlas-fechamento-estrategico-20261213T220434Z.md",
+  "report": "Execução parcial. Pesquisa documental sobre G20, relações EUA-China, Ucrânia, alegações marítimas conflitantes em Ormuz e condições solares. Boletins oficiais NOAA de 13/12 consultados, com Kp máximo previsto de 3,67 até 15/12. Fonte candidata preservada no relatório, sem admissão por ausência de deduplicação global e verificação do tipo aceito pela API. PR 17 reconfirmado diretamente no GitHub, merge 084c06a6c0dc3f51c728b12abf29cc2d60a000a7. Workspace Render localizado. Deploy, consolidação integral das cinco rotinas, arquivamento desta edição e ingestão não confirmados. Proposta experimental de controle temporal das evidências, sem implementação ou validação.",
+  "findings": []
+}

@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261214T184221Z",
+  "producer": "ATLAS Vigilância Crítica",
+  "generated_at": "2026-12-14T18:42:21Z",
+  "report_path": "docs/research/reports/2026-12-14/atlas-vigilancia-critica-20261214T184221Z.md",
+  "report": "Triagem documental parcial em sensoriamento quantico, DARPA, ARPA-H e literatura cientifica. Dois artigos Nature Nanotechnology publicados em 09/12/2026 examinados por seus resumos: https://doi.org/10.1038/s41565-026-02321-y e https://doi.org/10.1038/s41565-026-02324-9. Arquiteturas experimentais de spins moleculares de pentaceno sobre nitreto de boro hexagonal. Segundo artigo relata coerencia de 22 microssegundos por eco de Hahn e 214 microssegundos por desacoplamento dinamico. Experimentos de fisica de materiais, sem demonstracao clinica ou militar. Independencia entre estudos, dados brutos e deduplicacao global nao verificados. DARPA QBI, Altered B e ARPA-H UNIQUE excluidos da contagem de novidades por repeticao local. Proposta RIA-INSTRUMENTAL-DETECTABILITY, simulador didatico v0.1, SNR_N=(S/sigma)*sqrt(N), pressuposto de ruido independente. H0 sem melhoria sobre baseline. Benchmark e integracao nao executados. Nenhum alerta urgente identificado na cobertura parcial. Nenhuma hipotese promovida. Programa Animico-Parapsicologico preservado no escopo. ASAS/ZAZA qualitativo. Operacoes especificas do GitHub nao localizadas na tentativa realizada. Arquivamento nao concluido, ingestao nao confirmada. Nenhuma alteracao de codigo, seguranca, permissoes ou rotinas.",
+  "findings": []
+}

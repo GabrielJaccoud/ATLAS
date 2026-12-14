@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261214T194220Z",
+  "producer": "ATLAS Vigilância Crítica",
+  "generated_at": "2026-12-14T19:42:20Z",
+  "report_path": "docs/research/reports/2026-12-14/atlas-vigilancia-critica-20261214T194220Z.md",
+  "report": "Pesquisa publica parcial realizada em 14/12/2026. Revalidacao de tres programas previamente acompanhados: ARPA-H UNIQUE, solicitacao ARPA-H-SOL-26-162, emenda de 09/12/2026, prazo 15/12/2026 as 17h EST, https://arpa-h.gov/explore-funding/programs/unique/faqs; DARPA QBI, solicitacao DARPA-PA-26-02-01, prazo indicado 30/12/2026, https://www.darpa.mil/work-with-us/opportunities/darpa-sn-26-93; DARPA Altered B, apresentacao prevista 16/12/2026, https://www.darpa.mil/research/programs/altered-b. Nenhuma nova demonstracao tecnologica qualificada. Catalogos que reproduzem a mesma solicitacao foram tratados como fontes dependentes. Reforco metodologico de proveniencia e independencia no Evidence Graph, sem novo modulo, benchmark ou integracao. H0: ausencia de ganho sobre baseline atual. Deduplicacao global nao verificada. Programa Animico-Parapsicologico preservado no escopo, sem promocao de hipoteses. ASAS/ZAZA qualitativo. Cobertura insuficiente das demais areas. Operacoes de consulta de workflows localizadas, operacoes de gravacao nao localizadas na busca realizada. Arquivamento nao executado, ingestao nao confirmada. Nenhuma alteracao de codigo, seguranca, permissoes ou rotinas.",
+  "findings": []
+}

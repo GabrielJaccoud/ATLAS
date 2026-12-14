@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-fechamento-estrategico-20261208T220258Z",
+  "producer": "ATLAS Fechamento Estratégico",
+  "generated_at": "2026-12-08T22:02:58Z",
+  "report_path": "docs/research/reports/2026-12-08/atlas-fechamento-estrategico-20261208T220258Z.md",
+  "report": "Execução parcial de 08/12/2026. Ferramentas GitHub localizadas, mas leitura, arquivamento e verificação de workflows não concluídos. Radar Matinal não recuperado integralmente. Pesquisa externa e apuração multimodal incompletas. Nenhum achado novo admitido e nenhuma probabilidade recalibrada. Estado operacional de 07/12 preservado exclusivamente como referência histórica, sem revalidação. Proposta metodológica de ajuste temporal da relevância das evidências: p(t)=p0+(pe-p0)*exp(-lambda*t). Modelo heurístico não validado, sujeito à consulta do inventário existente, benchmark histórico, avaliação por domínio e rollback. Nenhum código promovido, nenhuma intervenção realizada e nenhuma permissão alterada. Markdown e JSON não publicados. Ingestão não confirmada. Manter pendências de recuperação do Radar, verificação de ingestão por SHA, deduplicação global, validação instrumental e testes funcionais da API, site e aplicativo.",
+  "findings": []
+}

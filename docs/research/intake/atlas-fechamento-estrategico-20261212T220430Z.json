@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-fechamento-estrategico-20261212T220430Z",
+  "producer": "atlas-fechamento-estrategico",
+  "generated_at": "2026-12-12T22:04:30Z",
+  "report_path": "docs/research/reports/2026-12-12/atlas-fechamento-estrategico-20261212T220430Z.md",
+  "report": "Execução parcial com pesquisa externa sobre Rússia-Ucrânia, Oriente Médio, petróleo e relações tecnológicas EUA-China. Fontes predominantemente secundárias, sem independência demonstrada. Nenhum achado externo admitido para ingestão. Comparação integral com Radar Matinal pendente. Auditoria direta do GitHub confirmou merge do PR 17 em 06/12/2026, commit 084c06a6c0dc3f51c728b12abf29cc2d60a000a7, branch atlas-1.9-possible-worlds. Workflows ATLAS CI 47630556960 e Android APK 47630556963 concluídos com sucesso. PR 15 integrado; PRs 14 e 16 sem merge confirmado. Deploy Render, verificação funcional, arquivamento desta edição e ingestão não confirmados.",
+  "findings": []
+}
