@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261214T234221Z",
+  "producer": "ATLAS Vigilância Crítica",
+  "generated_at": "2026-12-14T23:42:21Z",
+  "report_path": "docs/research/reports/2026-12-14/atlas-vigilancia-critica-20261214T234221Z.md",
+  "report": "Triagem pública parcial: rastreador Quantum Brief relata em 11/12/2026 estudo de super-resolução óptica (https://doi.org/10.1103/l15w-pswh) e em 11/12 estudo de emaranhamento elétron-fóton (https://doi.org/10.1038/s41567-026-03506-x). Ambos DOI inacessíveis nesta consulta; fonte secundária https://quantumbrief.ca/research/. Não admitidos como achados novos: fonte primária e deduplicação global não verificadas. MIT publicou em 01/12 notícia sobre decodificação probabilística de erros quânticos https://news.mit.edu/2026/new-study-improves-error-correction-in-quantum-systems-1201; referência institucional, não novidade horária nem ganho ATLAS demonstrado. RIA proposta: comparar classificação probabilística de evidências com baseline existente em corpus histórico, H0 sem ganho, métricas Brier, calibração, custo e falsos alarmes; rollback ao método anterior. Sem testes, sem promoção. DARPA índice consultado https://www.darpa.mil/news-events/; demais áreas, inclusive psi, UAP, propulsão, CIA, IARPA, DOE/NNSA, GAO, patentes e audiências, sem cobertura suficiente. Programa Anímico-Parapsicológico preservado no escopo. ASAS/ZAZA não executados; acompanhamento qualitativo em 7 dias para fontes primárias. Sem alerta crítico identificado na amostra. Arquivo sem backend; ingestão deliberadamente pausada. Glossário: DOI identificador persistente; H0 hipótese nula; Brier erro quadrático de probabilidades; RIA investigação e assimilação. Nenhum dado privado ou detalhe operacional sensível.",
+  "findings": []
+}
