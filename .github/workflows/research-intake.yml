@@ -16,6 +16,9 @@ permissions:
 
 jobs:
   ingest:
+    # Archive-only mode: keep new JSON and report commits without contacting Render.
+    # Re-enable only after the replacement backend and historical replay are verified.
+    if: ${{ false }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
