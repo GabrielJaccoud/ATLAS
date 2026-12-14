@@ -1,0 +1,64 @@
+{
+  "batch_id": "atlas-fronteira-20261214T191404Z",
+  "producer": "ATLAS Fronteira do Conhecimento",
+  "generated_at": "2026-12-14T19:14:04Z",
+  "report_path": "docs/research/reports/2026-12-14/atlas-fronteira-20261214T191404Z.md",
+  "report": "Varredura parcial; dois preprints, cálculos documentais, pistas DARPA, sem promoção; novidade global e esquema API não confirmados.",
+  "findings": [
+    {
+      "source_type": "scientific_paper",
+      "ministry_id": "research_evolution",
+      "hypothesis_ids": [],
+      "evidence_class": "primary_source",
+      "source_id": "arXiv:2612.07212",
+      "title": "IRMA: Irregular Multivariate Time Series Forecasting and Classification with Transformers",
+      "summary": "Tokens de observações irregulares; MAE 7% menor, MSE 0,9% menor; classificação ligeiramente inferior.",
+      "source_url": "https://arxiv.org/abs/2612.07212",
+      "published_at": "2026-12-04",
+      "tags": [
+        "irregular_series",
+        "preprint"
+      ],
+      "confidence": 0.8,
+      "priority": 0.9,
+      "what_happened": "Benchmark computacional em quatro datasets.",
+      "background": "Imputação pode introduzir erros.",
+      "why_it_matters": "Dados assíncronos do ATLAS.",
+      "implications": "Avaliar pipeline existente.",
+      "glossary": {
+        "MAE": "Erro absoluto médio",
+        "MSE": "Erro quadrático médio"
+      },
+      "recommended_action": "Comparação cronológica offline com mesmo orçamento; rollback pipeline anterior.",
+      "limits": "Preprint, dados observacionais, sem reprodução ou deduplicação global."
+    },
+    {
+      "source_type": "scientific_paper",
+      "ministry_id": "research_evolution",
+      "hypothesis_ids": [],
+      "evidence_class": "primary_source",
+      "source_id": "arXiv:2612.04611",
+      "title": "Deep Learning and Conformal Prediction for Uncertainty-Aware Solar Irradiance Forecasting in Rural Microgrids in Limpopo Province",
+      "summary": "Cobertura diurna próxima dos alvos 90% e 95%; XGBoost tem MAE menor.",
+      "source_url": "https://arxiv.org/abs/2612.04611",
+      "published_at": "2026-12-02",
+      "tags": [
+        "calibration",
+        "solar",
+        "preprint"
+      ],
+      "confidence": 0.8,
+      "priority": 0.85,
+      "what_happened": "Teste temporal em 12 locais com dados NASA POWER.",
+      "background": "Regimes dia/noite diferem.",
+      "why_it_matters": "Validação contextual de incerteza.",
+      "implications": "Estender candidato existente sem duplicar.",
+      "glossary": {
+        "MAE": "Erro absoluto médio",
+        "cobertura": "Fração de resultados dentro do intervalo"
+      },
+      "recommended_action": "Comparar cobertura e largura por regime offline; rollback calibrador anterior.",
+      "limits": "Preprint, dados satelitais, sem reprodução ou deduplicação global."
+    }
+  ]
+}
