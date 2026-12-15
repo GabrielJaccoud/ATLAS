@@ -1,0 +1,413 @@
+{
+  "version": "0.1.0",
+  "baseline_sha": "084c06a6c0dc3f51c728b12abf29cc2d60a000a7",
+  "kind": "synthetic_only",
+  "cases": [
+    {
+      "case": "neutral_origin",
+      "expected_candidate": "monitor",
+      "baseline_a": "review_alert",
+      "baseline_b": "alert_review",
+      "candidate": "monitor",
+      "a_score": 0.9090909090909091,
+      "b_score": 0.9090909090909091,
+      "candidate_score": 0.9090909090909091,
+      "passed": true
+    },
+    {
+      "case": "zero_reliability",
+      "expected_candidate": "monitor",
+      "baseline_a": "review_alert",
+      "baseline_b": "alert_review",
+      "candidate": "monitor",
+      "a_score": 0.9090909090909091,
+      "b_score": 0.9090909090909091,
+      "candidate_score": 0.9090909090909091,
+      "passed": true
+    },
+    {
+      "case": "duplicate",
+      "expected_candidate": "monitor",
+      "baseline_a": "monitor",
+      "baseline_b": "alert_review",
+      "candidate": "monitor",
+      "a_score": 0.9090909090909091,
+      "b_score": 0.9090909090909091,
+      "candidate_score": 0.9090909090909091,
+      "passed": true
+    },
+    {
+      "case": "two_supporting",
+      "expected_candidate": "review_alert",
+      "baseline_a": "review_alert",
+      "baseline_b": "alert_review",
+      "candidate": "review_alert",
+      "a_score": 0.9411764705882353,
+      "b_score": 0.9411764705882353,
+      "candidate_score": 0.9411764705882353,
+      "passed": true
+    },
+    {
+      "case": "contradiction",
+      "expected_candidate": "review",
+      "baseline_a": "review_alert",
+      "baseline_b": "review",
+      "candidate": "review",
+      "a_score": 0.9090909090909091,
+      "b_score": 0.9090909090909091,
+      "candidate_score": 0.9090909090909091,
+      "passed": true
+    },
+    {
+      "case": "unverified",
+      "expected_candidate": "review",
+      "baseline_a": "review_alert",
+      "baseline_b": "alert_review",
+      "candidate": "review",
+      "a_score": 0.9900990099009901,
+      "b_score": 0.9900990099009901,
+      "candidate_score": 0.9090909090909091,
+      "passed": true
+    },
+    {
+      "case": "opposing_origin",
+      "expected_candidate": "monitor",
+      "baseline_a": "review_alert",
+      "baseline_b": "alert_review",
+      "candidate": "monitor",
+      "a_score": 0.9782608695652175,
+      "b_score": 0.9782608695652175,
+      "candidate_score": 0.9782608695652175,
+      "passed": true
+    },
+    {
+      "case": "no_evidence",
+      "expected_candidate": "monitor",
+      "baseline_a": "monitor",
+      "baseline_b": "alert_review",
+      "candidate": "monitor",
+      "a_score": 0.99,
+      "b_score": 0.99,
+      "candidate_score": 0.99,
+      "passed": true
+    }
+  ],
+  "triage_cases": [
+    {
+      "case": "neutral_origin",
+      "expected": "review_single_origin",
+      "actual": "review_single_origin",
+      "passed": true
+    },
+    {
+      "case": "zero_reliability",
+      "expected": "review_single_origin",
+      "actual": "review_single_origin",
+      "passed": true
+    },
+    {
+      "case": "duplicate",
+      "expected": "review_single_origin",
+      "actual": "review_single_origin",
+      "passed": true
+    },
+    {
+      "case": "two_supporting",
+      "expected": "review_alert",
+      "actual": "review_alert",
+      "passed": true
+    },
+    {
+      "case": "contradiction",
+      "expected": "review",
+      "actual": "review",
+      "passed": true
+    },
+    {
+      "case": "unverified",
+      "expected": "review",
+      "actual": "review",
+      "passed": true
+    },
+    {
+      "case": "opposing_origin",
+      "expected": "review_single_origin",
+      "actual": "review_single_origin",
+      "passed": true
+    },
+    {
+      "case": "no_evidence",
+      "expected": "monitor",
+      "actual": "monitor",
+      "passed": true
+    }
+  ],
+  "checks": {
+    "triage_cases": true,
+    "duplicate_invariance": true,
+    "order_invariance": true,
+    "neutral_invariance": true,
+    "delay_not_threshold": true,
+    "fa_monotonicity": true,
+    "finite_large_costs": true,
+    "nan_fa": true,
+    "inf_delay": true,
+    "negative_cost": true,
+    "nan_reliability": true,
+    "invalid_prior": true
+  },
+  "invalid_inputs": {
+    "nan_fa": {
+      "baseline_a": "accepted",
+      "baseline_b": "rejected",
+      "candidate": "rejected"
+    },
+    "inf_delay": {
+      "baseline_a": "accepted",
+      "baseline_b": "rejected",
+      "candidate": "rejected"
+    },
+    "negative_cost": {
+      "baseline_a": "rejected",
+      "baseline_b": "rejected",
+      "candidate": "rejected"
+    },
+    "nan_reliability": {
+      "baseline_a": "rejected",
+      "baseline_b": "rejected",
+      "candidate": "rejected"
+    },
+    "invalid_prior": {
+      "baseline_a": "rejected",
+      "baseline_b": "rejected",
+      "candidate": "rejected"
+    }
+  },
+  "simulations": [
+    {
+      "scenario": "one_strong_two_neutral",
+      "n": 20000,
+      "seed": 20261215,
+      "prior": 0.25,
+      "fa_cost": 4,
+      "miss_cost": 1,
+      "quality": [
+        [
+          0.9,
+          0.05
+        ],
+        [
+          0.5,
+          0.5
+        ],
+        [
+          0.5,
+          0.5
+        ]
+      ],
+      "policies": {
+        "baseline_a": {
+          "tp": 4385,
+          "fp": 730,
+          "tn": 14385,
+          "fn": 500,
+          "weighted_loss_per_case": 0.171,
+          "recall": 0.8976458546571137,
+          "false_positive_rate": 0.048296394310287795,
+          "brier": 0.055451115091247845
+        },
+        "baseline_b": {
+          "tp": 4385,
+          "fp": 730,
+          "tn": 14385,
+          "fn": 500,
+          "weighted_loss_per_case": 0.171,
+          "recall": 0.8976458546571137,
+          "false_positive_rate": 0.048296394310287795,
+          "brier": 0.055451115091247845
+        },
+        "candidate": {
+          "tp": 0,
+          "fp": 0,
+          "tn": 15115,
+          "fn": 4885,
+          "weighted_loss_per_case": 0.24425,
+          "recall": 0.0,
+          "false_positive_rate": 0.0,
+          "brier": 0.055451115091247845
+        },
+        "candidate_triage_review_any": {
+          "tp": 4385,
+          "fp": 730,
+          "tn": 14385,
+          "fn": 500,
+          "weighted_loss_per_case": 0.171,
+          "recall": 0.8976458546571137,
+          "false_positive_rate": 0.048296394310287795,
+          "brier": 0.055451115091247845
+        },
+        "candidate_triage_corroborated": {
+          "tp": 0,
+          "fp": 0,
+          "tn": 15115,
+          "fn": 4885,
+          "weighted_loss_per_case": 0.24425,
+          "recall": 0.0,
+          "false_positive_rate": 0.0,
+          "brier": 0.055451115091247845
+        }
+      }
+    },
+    {
+      "scenario": "three_moderate",
+      "n": 20000,
+      "seed": 20261216,
+      "prior": 0.25,
+      "fa_cost": 4,
+      "miss_cost": 1,
+      "quality": [
+        [
+          0.75,
+          0.15
+        ],
+        [
+          0.75,
+          0.15
+        ],
+        [
+          0.75,
+          0.15
+        ]
+      ],
+      "policies": {
+        "baseline_a": {
+          "tp": 2100,
+          "fp": 44,
+          "tn": 14967,
+          "fn": 2889,
+          "weighted_loss_per_case": 0.15325,
+          "recall": 0.42092603728202044,
+          "false_positive_rate": 0.002931183798547732,
+          "brier": 0.06578763716842215
+        },
+        "baseline_b": {
+          "tp": 2100,
+          "fp": 44,
+          "tn": 14967,
+          "fn": 2889,
+          "weighted_loss_per_case": 0.15325,
+          "recall": 0.42092603728202044,
+          "false_positive_rate": 0.002931183798547732,
+          "brier": 0.06578763716842215
+        },
+        "candidate": {
+          "tp": 2100,
+          "fp": 44,
+          "tn": 14967,
+          "fn": 2889,
+          "weighted_loss_per_case": 0.15325,
+          "recall": 0.42092603728202044,
+          "false_positive_rate": 0.002931183798547732,
+          "brier": 0.06578763716842215
+        },
+        "candidate_triage_review_any": {
+          "tp": 2100,
+          "fp": 44,
+          "tn": 14967,
+          "fn": 2889,
+          "weighted_loss_per_case": 0.15325,
+          "recall": 0.42092603728202044,
+          "false_positive_rate": 0.002931183798547732,
+          "brier": 0.06578763716842215
+        },
+        "candidate_triage_corroborated": {
+          "tp": 2100,
+          "fp": 44,
+          "tn": 14967,
+          "fn": 2889,
+          "weighted_loss_per_case": 0.15325,
+          "recall": 0.42092603728202044,
+          "false_positive_rate": 0.002931183798547732,
+          "brier": 0.06578763716842215
+        }
+      }
+    },
+    {
+      "scenario": "three_strong",
+      "n": 20000,
+      "seed": 20261217,
+      "prior": 0.25,
+      "fa_cost": 4,
+      "miss_cost": 1,
+      "quality": [
+        [
+          0.9,
+          0.05
+        ],
+        [
+          0.9,
+          0.05
+        ],
+        [
+          0.9,
+          0.05
+        ]
+      ],
+      "policies": {
+        "baseline_a": {
+          "tp": 4785,
+          "fp": 112,
+          "tn": 14969,
+          "fn": 134,
+          "weighted_loss_per_case": 0.0291,
+          "recall": 0.9727586907908111,
+          "false_positive_rate": 0.007426563225250315,
+          "brier": 0.011467297597286397
+        },
+        "baseline_b": {
+          "tp": 4785,
+          "fp": 112,
+          "tn": 14969,
+          "fn": 134,
+          "weighted_loss_per_case": 0.0291,
+          "recall": 0.9727586907908111,
+          "false_positive_rate": 0.007426563225250315,
+          "brier": 0.011467297597286397
+        },
+        "candidate": {
+          "tp": 4785,
+          "fp": 112,
+          "tn": 14969,
+          "fn": 134,
+          "weighted_loss_per_case": 0.0291,
+          "recall": 0.9727586907908111,
+          "false_positive_rate": 0.007426563225250315,
+          "brier": 0.011467297597286397
+        },
+        "candidate_triage_review_any": {
+          "tp": 4785,
+          "fp": 112,
+          "tn": 14969,
+          "fn": 134,
+          "weighted_loss_per_case": 0.0291,
+          "recall": 0.9727586907908111,
+          "false_positive_rate": 0.007426563225250315,
+          "brier": 0.011467297597286397
+        },
+        "candidate_triage_corroborated": {
+          "tp": 4785,
+          "fp": 112,
+          "tn": 14969,
+          "fn": 134,
+          "weighted_loss_per_case": 0.0291,
+          "recall": 0.9727586907908111,
+          "false_positive_rate": 0.007426563225250315,
+          "brier": 0.011467297597286397
+        }
+      }
+    }
+  ],
+  "assertions_passed": 20,
+  "assertions_total": 20,
+  "promotion": false
+}

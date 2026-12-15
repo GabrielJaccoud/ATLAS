@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261215T163007Z",
+  "producer": "ATLAS Vigilância Crítica",
+  "generated_at": "2026-12-15T16:30:07Z",
+  "report_path": "docs/research/reports/2026-12-15/atlas-vigilancia-critica-20261215T163007Z.md",
+  "report": "Auditoria interna extraordinária do baseline de decisão adaptativa 084c06a. Foram reproduzidas falhas de contagem de grupos neutros e validação de custos; 20 verificações passaram, incluindo 8 casos agrupados de triagem. Em 60.000 simulações, a regra rígida de duas fontes aumentou perda hipotética de 0,17100 para 0,24425 no cenário de fonte única forte; a triagem diferenciada recuperou cobertura sem promover corroboração e não mostrou ganho de perda ou calibração. Candidato C2 não promovido; validação cronológica externa pendente. Código experimental e resultados estão arquivados separadamente. Sem novos achados científicos externos; esta edição focalizou testes internos, sem alteração de hipóteses psi/UAP. Backend deliberadamente pausado.",
+  "findings": []
+}
