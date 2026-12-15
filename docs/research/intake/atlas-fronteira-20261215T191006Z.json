@@ -1,0 +1,39 @@
+{
+  "batch_id": "atlas-fronteira-20261215T191006Z",
+  "producer": "ATLAS Fronteira do Conhecimento",
+  "generated_at": "2026-12-15T19:10:06Z",
+  "report_path": "docs/research/reports/2026-12-15/atlas-fronteira-20261215T191006Z.md",
+  "report": "Varredura parcial de fontes públicas; um preprint qualificado provisoriamente, pistas DARPA e UAP sem confirmação extraordinária. Deduplicação global não verificável. Arquivo sem backend; nenhuma ingestão ou promoção.",
+  "findings": [
+    {
+      "source_id": "arXiv:2612.12443",
+      "title": "ProbTraj: Benchmarking and Post-Training for Probabilistic Forecasting",
+      "summary": "Preprint relata avaliação de 586 casos de desenvolvimento com evidências congeladas e Brier de 0,2037 para 0,1453; não é teste externo independente.",
+      "source_url": "https://arxiv.org/abs/2612.12443",
+      "published_at": "2026-12-08",
+      "source_type": "scientific_paper",
+      "ministry_id": "research_evolution",
+      "hypothesis_ids": [],
+      "tags": [
+        "forecasting",
+        "temporal_integrity",
+        "benchmark",
+        "preprint"
+      ],
+      "confidence": 0.8,
+      "priority": 0.9,
+      "evidence_class": "primary_source",
+      "what_happened": "Comparação de ajuste supervisionado e aprendizagem por reforço em benchmark de desenvolvimento.",
+      "background": "Previsões retrospectivas podem sofrer vazamento temporal.",
+      "why_it_matters": "Avaliar previsões com evidência disponível na data de corte.",
+      "implications": "Estender benchmark existente, sem novo módulo.",
+      "glossary": {
+        "Brier": "Erro quadrático médio probabilístico",
+        "SFT": "Ajuste supervisionado",
+        "RL": "Aprendizagem por reforço"
+      },
+      "recommended_action": "Teste cronológico offline com casos resolvidos independentes, baseline atual e cobertura de respostas válidas; rollback por desativação.",
+      "limits": "Resumo primário, sem dados brutos ou reprodução; novidade global não confirmada; escores heurísticos."
+    }
+  ]
+}
