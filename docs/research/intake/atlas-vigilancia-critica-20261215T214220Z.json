@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261215T214220Z",
+  "producer": "atlas-vigilancia-critica",
+  "generated_at": "2026-12-15T21:42:20Z",
+  "report_path": "docs/research/reports/2026-12-15/atlas-vigilancia-critica-20261215T214220Z.md",
+  "report": "Revisão do sinal molecular de superfície da edição anterior: artigo primário publicado em 09/12/2026, DOI 10.1038/s41565-026-02324-9, https://www.nature.com/articles/s41565-026-02324-9. Experimento físico de laboratório: coerência de 22,4 ± 0,5 microssegundos e 214 ± 19 microssegundos com desacoplamento a 4 K; não é validação clínica nem operacional. Comunicações universitárias de 10 e 14/12 e PubMed reproduzem o mesmo estudo. Comentário https://www.nature.com/articles/s41565-026-02344-5 e artigo relacionado https://www.nature.com/articles/s41565-026-02321-y identificados, sem avaliação de independência completa. INQS e UNIQUE repetidos. Atualização documental de sinal anterior, não novo evento; deduplicação global pendente, nenhum novo registro promovido. Sem alerta, mudança ASAS/ZAZA ou promoção RIA. Programa Anímico–Parapsicológico preservado. Cobertura limitada, demais áreas não revisadas exaustivamente. ARQUIVO.md consultado; ingestão pausada.",
+  "findings": []
+}
