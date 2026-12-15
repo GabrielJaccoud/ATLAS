@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261215T094230Z",
+  "producer": "ATLAS Vigilância Crítica",
+  "generated_at": "2026-12-15T09:42:30Z",
+  "report_path": "docs/research/reports/2026-12-15/atlas-vigilancia-critica-20261215T094230Z.md",
+  "report": "Triagem documental parcial: Universidade de Chicago, 10/12/2026, relata qubit molecular de superfície, coerência de 214 microssegundos em temperatura criogênica e detecção de sinais magnéticos em bancada; artigo de 09/12 DOI 10.1038/s41565-026-02324-9, https://www.quantum.uchicago.edu/news-events/news/big-step-forward-quantum-sensing-surface-qubit . DOI não abriu; fonte institucional da própria equipe, sem replicação independente verificada. Não é teste biológico ou clínico. NSF, 07/12, anuncia sete equipes de instrumentação em fase de planejamento: https://www.nsf.gov/news/nsf-announces-inaugural-x-labs-selections-focused-advancing ; não é resultado experimental. Nenhum achado admitido como novo: deduplicação global não verificada e artigo primário indisponível. H0: nenhum ganho sobre baseline ATLAS demonstrado; RIA sem candidato validado; comparar sensibilidade e falsos positivos em dados públicos antes de propor integração. ASAS/ZAZA não executados; análise qualitativa. Programa Anímico-Parapsicológico preservado, sem alteração. Sem alerta urgente na amostra; cobertura de UAP, psi, neurotecnologia, patentes e demais agências insuficiente. Glossário: qubit unidade de informação quântica; coerência duração de preservação de estado quântico; NSF Fundação Nacional de Ciência dos EUA. ARQUIVO.md consultado; ingestão externa suspensa.",
+  "findings": []
+}
