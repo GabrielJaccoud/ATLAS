@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261215T164147Z",
+  "producer": "ATLAS Vigilância Crítica",
+  "generated_at": "2026-12-15T16:41:47Z",
+  "report_path": "docs/research/reports/2026-12-15/atlas-vigilancia-critica-20261215T164147Z.md",
+  "report": "Auditoria retrospectiva do arquivo 1c46b65 e código 084c06a: 496 pacotes e 495 relatórios Markdown examinados de modo estruturado/lexical; 148 registros, 131 identidades normalizadas, 17 observações repetidas. 66/66 testes existentes executados, 21 verificações sintéticas adicionais (8 coerência, 5 guardas de mundos e 8 gate) aprovadas. Replay instrumental histórico reproduzido (quadrático RMSE 327,90 contra 6506,60 em dois pontos, limite de um dataset); 27 capacidades consolidadas com protocolos. Falhas demonstradas em mundos sem previsão e gate de assimilação; protótipos experimentais, sem promoção. Simulações de ABBA, poder, eventos, fusão, invariantes e calibração com resultados negativos sob drift. Sem novos achados científicos externos; nenhum backend, API ou produto acionado.",
+  "findings": []
+}
