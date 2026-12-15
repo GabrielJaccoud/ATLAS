@@ -1,0 +1,37 @@
+{
+  "batch_id": "atlas-ciencia-interna-20261215T184424Z",
+  "producer": "atlas-ciencia-interna",
+  "generated_at": "2026-12-15T18:44:24Z",
+  "report_path": "docs/research/reports/2026-12-15/atlas-ciencia-interna-20261215T184424Z.md",
+  "report": "Continuação do MCCM de 14/12: benchmark sintético de confundimento, 4000 replicações; estudo celular UPE de 23/10/2026; sem validação física ou mudança de pesos empíricos. Deduplicação global não confirmada.",
+  "findings": [
+    {
+      "source_id": "10.1016/j.jphotobiol.2026.113585",
+      "title": "Direct ultra-weak photon emission detection from mammalian cells using a photomultiplier tube-based system",
+      "summary": "Culturas celulares MCF7, A549 e MCF10A apresentaram contagens superiores ao meio; resumo relata distinção de luminescência retardada. Não demonstra comunicação ou consciência.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42933315/",
+      "published_at": "2026-10-23",
+      "source_type": "scientific_paper",
+      "ministry_id": "research_evolution",
+      "hypothesis_ids": [],
+      "tags": [
+        "UPE",
+        "metrologia",
+        "MCCM"
+      ],
+      "confidence": 0.75,
+      "priority": 0.8,
+      "evidence_class": "primary_source",
+      "what_happened": "Detecção em culturas de mamíferos com fotomultiplicadores.",
+      "background": "Imagem de UPE em animais e plantas publicada em 24/04/2025, DOI 10.1021/acs.jpclett.4c03546.",
+      "why_it_matters": "Permite separar emissão de hipóteses de comunicação.",
+      "implications": "Candidato a benchmark de detecção, não prova de canal funcional.",
+      "glossary": {
+        "UPE": "emissão ultrafraca de fótons",
+        "MCCM": "modelo de coerência causal multiescala"
+      },
+      "recommended_action": "Obter séries brutas, calibração e controles de meio, luz residual e temperatura.",
+      "limits": "Resumo consultado; sem dados brutos, replicação independente ou deduplicação global confirmada."
+    }
+  ]
+}
