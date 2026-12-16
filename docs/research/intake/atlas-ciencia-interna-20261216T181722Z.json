@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-ciencia-interna-20261216T181722Z",
+  "producer": "atlas-ciencia-interna",
+  "generated_at": "2026-12-16T18:17:22Z",
+  "report_path": "docs/research/reports/2026-12-16/atlas-ciencia-interna-20261216T181722Z.md",
+  "report": "Benchmark sintético MCCM-001: 3000 réplicas por cenário, n=200; sob causa comum sem acoplamento rejeição bruta 100%, parcial 4,27%; com k=0,2 parcial 79,03%. Triagem UPE de três fontes DOI documentadas no Markdown; deduplicação global não confirmada, findings vazio. Nenhum peso empírico alterado. PR #17 merged; APK e dependências não verificados. Ingestão pausada.",
+  "findings": []
+}
