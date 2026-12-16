@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261216T164221Z",
+  "producer": "atlas-vigilancia-critica",
+  "generated_at": "2026-12-16T16:42:21Z",
+  "report_path": "docs/research/reports/2026-12-16/atlas-vigilancia-critica-20261216T164221Z.md",
+  "report": "Triagem documental parcial em 16/12/2026. Artigo revisado por pares publicado em 10/12/2026, DOI 10.1038/s41467-026-80628-z (https://doi.org/10.1038/s41467-026-80628-z): regressão linear regularizada com validação cruzada intrapessoal em registros simultâneos de EEG de superfície e 1918 contatos intracranianos de 20 pacientes com epilepsia resistente. Estudo observacional humano; desempenho variável por região, profundidade e frequência. Não demonstra leitura de pensamentos, causalidade ou generalização entre pessoas. Versão aceita antecipada; patente provisória declarada. RIA: proposta de inferência de estados latentes com observações pareadas, controle por modelo atual e validação temporal independente; H0 ausência de ganho, métricas erro e calibração, custo e compatibilidade a medir, rollback por preservação do baseline. Nenhum teste executado. Busca no código da branch padrão não retornou DOI; deduplicação global da branch de pesquisa não confirmada, portanto findings vazio. SLAC é repetição; outras áreas, incluindo UAP, propulsão, biotecnologia, psi e programas classificados, tiveram cobertura insuficiente. Nenhum alerta urgente qualificado ou promoção ASAS/ZAZA; Programa Anímico-Parapsicológico sem alteração proposta. Glossário: EEG = eletroencefalografia; H0 = hipótese nula; RIA = reconhecimento, investigação e assimilação. ARQUIVO.md consultado; ingestão externa pausada.",
+  "findings": []
+}
