@@ -1,0 +1,8 @@
+# ATLAS Vigilância Crítica — 15/12/2026 23:42 BRT
+
+Triagem pública de 15/12/2026: edital INQS FA955027S003 publicado em 15/12 pela agência de pesquisa científica da Força Aérea dos EUA, oito concessões previstas de US$ 300 mil a 1,5 milhão, prazo 02/04/2027; busca qubits com vantagem quantificável para computação tolerante a falhas. Fonte https://simpler.grants.gov/opportunity/c80ed6fd-fa43-49af-b79c-4a01f76853c3. QuSAFE, anunciado pela NASA e NIH em 29/10, tem abertura prevista em 15/12 e até US$ 7,1 milhões em prêmios para sensoriamento quântico de modelos in vitro; https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/center-of-excellence-for-collaborative-innovation-coeci/nih-nasa-qusafe-challenge/. UNIQUE repetido, fontes secundárias dependentes do mesmo edital. Nenhum resultado experimental novo verificado; deduplicação global pendente, nenhum achado promovido. Cobertura de UAP, psi e demais áreas limitada; sem mudança de hipóteses ou alerta. RIA: acompanhar resultados e comparar sensibilidade, ruído e custo com baseline clássico; H0 ausência de vantagem, sem teste ou integração. Programa Anímico–Parapsicológico preservado. ARQUIVO.md consultado, ingestão pausada.
+
+## Glossário
+Qubit: unidade de informação quântica. NIH: Institutos Nacionais de Saúde dos EUA. NASA: agência espacial dos EUA. In vitro: fora do organismo. H0: hipótese nula.
+
+Arquivo sem backend; nenhuma publicação operacional.
