@@ -1,0 +1,37 @@
+{
+  "batch_id": "atlas-fronteira-20261216T182205Z",
+  "producer": "ATLAS Fronteira do Conhecimento",
+  "generated_at": "2026-12-16T18:22:05Z",
+  "report_path": "docs/research/reports/2026-12-16/atlas-fronteira-20261216T182205Z.md",
+  "report": "Varredura parcial; um preprint, teste sintético de perda assimétrica, monitoramento civil de materiais; sem promoção, novidade global não confirmada, ingestão pausada.",
+  "findings": [
+    {
+      "source_id": "arXiv:2612.22554",
+      "title": "Preference Alignment for Probabilistic Forecasts: The Decision Rule Matters More Than the Objective",
+      "summary": "Preprint em cinco benchmarks; regra de decisão sensível a custos pode superar uso da mediana; teste sintético local não reproduz estudo.",
+      "source_url": "https://arxiv.org/abs/2612.22554",
+      "published_at": "2026-12-14",
+      "source_type": "scientific_paper",
+      "ministry_id": "research_evolution",
+      "hypothesis_ids": [],
+      "tags": [
+        "decision_policy",
+        "forecasting",
+        "preprint"
+      ],
+      "confidence": 0.8,
+      "priority": 0.9,
+      "evidence_class": "primary_source",
+      "what_happened": "Comparação computacional de regras de decisão.",
+      "background": "Previsões calibradas podem ser mal utilizadas.",
+      "why_it_matters": "Política adaptativa de decisão ATLAS.",
+      "implications": "Avaliar extensão existente offline.",
+      "glossary": {
+        "quantil": "Valor associado a uma fração da distribuição",
+        "H0": "Hipótese nula"
+      },
+      "recommended_action": "Comparar perdas em eventos congelados com custos predefinidos e rollback.",
+      "limits": "Resumo primário, sem reprodução, deduplicação global pendente; escores heurísticos."
+    }
+  ]
+}
