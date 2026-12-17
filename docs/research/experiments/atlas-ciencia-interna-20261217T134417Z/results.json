@@ -1,0 +1,430 @@
+{
+  "seed": 20261217,
+  "energy": {
+    "lambda_nm": 550,
+    "photon_J": 3.611719740270779e-19,
+    "photon_eV": 2.254258153330914,
+    "flux_photons_cm2_s": 3000.0,
+    "assumed_area_cm2": 100.0,
+    "emitted_W": 1.0835159220812337e-13,
+    "one_hour_J": 3.900657319492441e-10,
+    "mass_equiv_one_hour_kg": 4.340066585179222e-27,
+    "cake_kg": 0.1,
+    "mass_energy_J": 8987551787368177.0,
+    "time_years_all_UPE": 2.6284646535162186e+21,
+    "time_years_20W_all_conversion": 14239916.513562784,
+    "required_visible_photons_naive_energy_only": 2.488441084494103e+34,
+    "pair_threshold_each_eV_head_on": 510998.95,
+    "threshold_over_visible": 226681.6465740372,
+    "max_reflective_force_N": 7.228440163636363e-22,
+    "cake_weight_N": 0.9810000000000001,
+    "force_to_weight": 7.368440533778147e-22
+  },
+  "optical_channel": [
+    {
+      "dark_counts_s": 1.0,
+      "bin_s": 1.0,
+      "trial_s": 4.0,
+      "modulation": 0.0,
+      "accuracy": 0.25139,
+      "mi_bits_per_trial_plugin": 4.764760535326629e-05,
+      "decoded_bits_per_s": 1.1911901338316573e-05,
+      "n": 100000
+    },
+    {
+      "dark_counts_s": 1.0,
+      "bin_s": 1.0,
+      "trial_s": 4.0,
+      "modulation": 0.01,
+      "accuracy": 0.3493,
+      "mi_bits_per_trial_plugin": 0.035283978231599775,
+      "decoded_bits_per_s": 0.008820994557899944,
+      "n": 100000
+    },
+    {
+      "dark_counts_s": 1.0,
+      "bin_s": 1.0,
+      "trial_s": 4.0,
+      "modulation": 0.03,
+      "accuracy": 0.55768,
+      "mi_bits_per_trial_plugin": 0.30865708213679843,
+      "decoded_bits_per_s": 0.07716427053419961,
+      "n": 100000
+    },
+    {
+      "dark_counts_s": 1.0,
+      "bin_s": 1.0,
+      "trial_s": 4.0,
+      "modulation": 0.1,
+      "accuracy": 0.9738,
+      "mi_bits_per_trial_plugin": 1.7835730331858655,
+      "decoded_bits_per_s": 0.44589325829646637,
+      "n": 100000
+    },
+    {
+      "dark_counts_s": 1.0,
+      "bin_s": 1.0,
+      "trial_s": 4.0,
+      "modulation": 0.3,
+      "accuracy": 1.0,
+      "mi_bits_per_trial_plugin": 1.999946413471925,
+      "decoded_bits_per_s": 0.49998660336798123,
+      "n": 100000
+    },
+    {
+      "dark_counts_s": 1.0,
+      "bin_s": 1.0,
+      "trial_s": 4.0,
+      "modulation": 1.0,
+      "accuracy": 1.0,
+      "mi_bits_per_trial_plugin": 1.9999731832248553,
+      "decoded_bits_per_s": 0.4999932958062138,
+      "n": 100000
+    },
+    {
+      "dark_counts_s": 1.0,
+      "bin_s": 10.0,
+      "trial_s": 40.0,
+      "modulation": 0.0,
+      "accuracy": 0.25025,
+      "mi_bits_per_trial_plugin": 1.5646234083765466e-05,
+      "decoded_bits_per_s": 3.9115585209413665e-07,
+      "n": 100000
+    },
+    {
+      "dark_counts_s": 1.0,
+      "bin_s": 10.0,
+      "trial_s": 40.0,
+      "modulation": 0.01,
+      "accuracy": 0.57999,
+      "mi_bits_per_trial_plugin": 0.35288288983632127,
+      "decoded_bits_per_s": 0.008822072245908032,
+      "n": 100000
+    },
+    {
+      "dark_counts_s": 1.0,
+      "bin_s": 10.0,
+      "trial_s": 40.0,
+      "modulation": 0.03,
+      "accuracy": 0.97031,
+      "mi_bits_per_trial_plugin": 1.7601864675678827,
+      "decoded_bits_per_s": 0.04400466168919707,
+      "n": 100000
+    },
+    {
+      "dark_counts_s": 1.0,
+      "bin_s": 10.0,
+      "trial_s": 40.0,
+      "modulation": 0.1,
+      "accuracy": 1.0,
+      "mi_bits_per_trial_plugin": 1.9999631624908334,
+      "decoded_bits_per_s": 0.049999079062270836,
+      "n": 100000
+    },
+    {
+      "dark_counts_s": 1.0,
+      "bin_s": 10.0,
+      "trial_s": 40.0,
+      "modulation": 0.3,
+      "accuracy": 1.0,
+      "mi_bits_per_trial_plugin": 1.9999830650607093,
+      "decoded_bits_per_s": 0.04999957662651773,
+      "n": 100000
+    },
+    {
+      "dark_counts_s": 1.0,
+      "bin_s": 10.0,
+      "trial_s": 40.0,
+      "modulation": 1.0,
+      "accuracy": 1.0,
+      "mi_bits_per_trial_plugin": 1.9999808993538761,
+      "decoded_bits_per_s": 0.049999522483846905,
+      "n": 100000
+    },
+    {
+      "dark_counts_s": 1000.0,
+      "bin_s": 1.0,
+      "trial_s": 4.0,
+      "modulation": 0.0,
+      "accuracy": 0.24889,
+      "mi_bits_per_trial_plugin": 5.0739225134107486e-05,
+      "decoded_bits_per_s": 1.2684806283526872e-05,
+      "n": 100000
+    },
+    {
+      "dark_counts_s": 1000.0,
+      "bin_s": 1.0,
+      "trial_s": 4.0,
+      "modulation": 0.01,
+      "accuracy": 0.26921,
+      "mi_bits_per_trial_plugin": 0.0014251367929143614,
+      "decoded_bits_per_s": 0.00035628419822859034,
+      "n": 100000
+    },
+    {
+      "dark_counts_s": 1000.0,
+      "bin_s": 1.0,
+      "trial_s": 4.0,
+      "modulation": 0.03,
+      "accuracy": 0.32622,
+      "mi_bits_per_trial_plugin": 0.021151142655252662,
+      "decoded_bits_per_s": 0.005287785663813166,
+      "n": 100000
+    },
+    {
+      "dark_counts_s": 1000.0,
+      "bin_s": 1.0,
+      "trial_s": 4.0,
+      "modulation": 0.1,
+      "accuracy": 0.52589,
+      "mi_bits_per_trial_plugin": 0.25054548209792166,
+      "decoded_bits_per_s": 0.06263637052448041,
+      "n": 100000
+    },
+    {
+      "dark_counts_s": 1000.0,
+      "bin_s": 1.0,
+      "trial_s": 4.0,
+      "modulation": 0.3,
+      "accuracy": 0.93216,
+      "mi_bits_per_trial_plugin": 1.5346979102226963,
+      "decoded_bits_per_s": 0.3836744775556741,
+      "n": 100000
+    },
+    {
+      "dark_counts_s": 1000.0,
+      "bin_s": 1.0,
+      "trial_s": 4.0,
+      "modulation": 1.0,
+      "accuracy": 1.0,
+      "mi_bits_per_trial_plugin": 1.9999276900126115,
+      "decoded_bits_per_s": 0.4999819225031529,
+      "n": 100000
+    },
+    {
+      "dark_counts_s": 1000.0,
+      "bin_s": 10.0,
+      "trial_s": 40.0,
+      "modulation": 0.0,
+      "accuracy": 0.24934,
+      "mi_bits_per_trial_plugin": 4.931785570059502e-05,
+      "decoded_bits_per_s": 1.2329463925148756e-06,
+      "n": 100000
+    },
+    {
+      "dark_counts_s": 1000.0,
+      "bin_s": 10.0,
+      "trial_s": 40.0,
+      "modulation": 0.01,
+      "accuracy": 0.3294,
+      "mi_bits_per_trial_plugin": 0.022849770524643556,
+      "decoded_bits_per_s": 0.0005712442631160889,
+      "n": 100000
+    },
+    {
+      "dark_counts_s": 1000.0,
+      "bin_s": 10.0,
+      "trial_s": 40.0,
+      "modulation": 0.03,
+      "accuracy": 0.50849,
+      "mi_bits_per_trial_plugin": 0.22124292975106602,
+      "decoded_bits_per_s": 0.005531073243776651,
+      "n": 100000
+    },
+    {
+      "dark_counts_s": 1000.0,
+      "bin_s": 10.0,
+      "trial_s": 40.0,
+      "modulation": 0.1,
+      "accuracy": 0.94771,
+      "mi_bits_per_trial_plugin": 1.621124108804032,
+      "decoded_bits_per_s": 0.0405281027201008,
+      "n": 100000
+    },
+    {
+      "dark_counts_s": 1000.0,
+      "bin_s": 10.0,
+      "trial_s": 40.0,
+      "modulation": 0.3,
+      "accuracy": 1.0,
+      "mi_bits_per_trial_plugin": 1.9999888026401549,
+      "decoded_bits_per_s": 0.049999720066003873,
+      "n": 100000
+    },
+    {
+      "dark_counts_s": 1000.0,
+      "bin_s": 10.0,
+      "trial_s": 40.0,
+      "modulation": 1.0,
+      "accuracy": 1.0,
+      "mi_bits_per_trial_plugin": 1.9999936107143002,
+      "decoded_bits_per_s": 0.049999840267857504,
+      "n": 100000
+    }
+  ],
+  "habit_attractor": [
+    {
+      "pulses": 0,
+      "mode": "learning",
+      "perturbation": false,
+      "trained_w": 0.6,
+      "post_w": 0.6,
+      "after_40_time_units_mean": 0.0007302644428955024,
+      "retained_fraction_x_gt_.2": 0.0,
+      "n": 3000
+    },
+    {
+      "pulses": 1,
+      "mode": "learning",
+      "perturbation": false,
+      "trained_w": 0.75,
+      "post_w": 0.75,
+      "after_40_time_units_mean": 0.001937489349109639,
+      "retained_fraction_x_gt_.2": 0.0,
+      "n": 3000
+    },
+    {
+      "pulses": 2,
+      "mode": "learning",
+      "perturbation": false,
+      "trained_w": 0.9,
+      "post_w": 0.9,
+      "after_40_time_units_mean": 0.0073696222394917165,
+      "retained_fraction_x_gt_.2": 0.0,
+      "n": 3000
+    },
+    {
+      "pulses": 3,
+      "mode": "learning",
+      "perturbation": false,
+      "trained_w": 1.05,
+      "post_w": 1.05,
+      "after_40_time_units_mean": 0.3641503577873915,
+      "retained_fraction_x_gt_.2": 0.992,
+      "n": 3000
+    },
+    {
+      "pulses": 4,
+      "mode": "learning",
+      "perturbation": false,
+      "trained_w": 1.2,
+      "post_w": 1.2,
+      "after_40_time_units_mean": 0.6560274607156473,
+      "retained_fraction_x_gt_.2": 1.0,
+      "n": 3000
+    },
+    {
+      "pulses": 7,
+      "mode": "learning",
+      "perturbation": false,
+      "trained_w": 1.6,
+      "post_w": 1.6,
+      "after_40_time_units_mean": 0.8894545182802137,
+      "retained_fraction_x_gt_.2": 1.0,
+      "n": 3000
+    },
+    {
+      "pulses": 7,
+      "mode": "no_learning",
+      "perturbation": false,
+      "trained_w": 0.6,
+      "post_w": 0.6,
+      "after_40_time_units_mean": -7.364445240714671e-05,
+      "retained_fraction_x_gt_.2": 0.0,
+      "n": 3000
+    },
+    {
+      "pulses": 7,
+      "mode": "ablate",
+      "perturbation": false,
+      "trained_w": 1.6,
+      "post_w": 0.0,
+      "after_40_time_units_mean": -2.4378922968615418e-05,
+      "retained_fraction_x_gt_.2": 0.0,
+      "n": 3000
+    },
+    {
+      "pulses": 7,
+      "mode": "learning",
+      "perturbation": true,
+      "trained_w": 1.6,
+      "post_w": 1.6,
+      "after_40_time_units_mean": 0.8906096030804359,
+      "retained_fraction_x_gt_.2": 1.0,
+      "n": 3000
+    }
+  ],
+  "wavefront": {
+    "exact_complex_reconstruction_corr": 1.0,
+    "shifted_image_corr": 0.14881037563359978,
+    "shifted_intensity_max_relative_error": 1.63285766070601e-16,
+    "phase_scrambled_mean_corr": -0.017020655386176215,
+    "phase_scrambled_95pct_corr": 0.425315903521018,
+    "energy_max_fractional_error": 6.661338147750939e-16,
+    "n_surrogates": 500
+  },
+  "fractal": {
+    "side_pixels": 243,
+    "occupied_pixels": 32768,
+    "expected_dimension": 1.892789260714372,
+    "fractal_fitted_dimension": 1.892789260714371,
+    "fractal_box_counts": [
+      32768,
+      4096,
+      512,
+      64,
+      8,
+      1
+    ],
+    "shuffled_mean_dimension": 1.9233674136102927,
+    "shuffled_sd": 2.5395808073325586e-05,
+    "note": "Finite-scale slope is not proof of true fractality or consciousness."
+  },
+  "power": [
+    {
+      "p_H1": 0.3,
+      "n_independent_trials": 1179,
+      "critical_correct": 334,
+      "exact_alpha": 0.004997604477075615,
+      "power": 0.900890477991233
+    },
+    {
+      "p_H1": 0.35,
+      "n_independent_trials": 313,
+      "critical_correct": 99,
+      "exact_alpha": 0.004848308444141193,
+      "power": 0.9055989724885155
+    },
+    {
+      "p_H1": 0.4,
+      "n_independent_trials": 146,
+      "critical_correct": 51,
+      "exact_alpha": 0.0047277746437501406,
+      "power": 0.9098364263530295
+    }
+  ],
+  "consciousness_identifiability": {
+    "n": 10000,
+    "log_likelihood_H0": -14147.02975975551,
+    "log_likelihood_H1_same_observables": -14147.02975975551,
+    "log_Bayes_factor": 0.0,
+    "posterior_prior_examples": [
+      {
+        "prior": 0.01,
+        "posterior": 0.01
+      },
+      {
+        "prior": 0.1,
+        "posterior": 0.1
+      },
+      {
+        "prior": 0.5,
+        "posterior": 0.5
+      },
+      {
+        "prior": 0.9,
+        "posterior": 0.9
+      }
+    ]
+  }
+}

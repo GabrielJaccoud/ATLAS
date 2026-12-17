@@ -1,0 +1,173 @@
+{
+  "batch_id": "atlas-ciencia-interna-20261217T134417Z",
+  "producer": "atlas-ciencia-interna",
+  "generated_at": "2026-12-17T13:44:17Z",
+  "report_path": "docs/research/reports/2026-12-17/atlas-ciencia-interna-20261217T134417Z.md",
+  "report": "MFC v0.1: sete hipóteses provisórias da matriz fotoinformacional da consciência. 7 benchmarks computacionais: energia e momento UPE; canal óptico 2,4M transmissões simuladas; fase e forma 500 surrogates; 27 mil trajetórias atrator; fractal vs 500 permutações; poder binomial; identificabilidade bayesiana. 16 checks e replay idêntico. Criação direta de 100g por UPE conhecida incompatível com orçamento calculado; canal e persistência matematicamente viáveis sob premissas impostas, sem evidência de conteúdo mental externo/agência/consciência universal. 538 pacotes do snapshot + 1 novo pacote de Vigilância verificados, referências Casey/Salari já arquivadas; seis fontes novas ao snapshot. Pesquisa civil, nenhum experimento físico, ingestão pausada.",
+  "findings": [
+    {
+      "source_id": "10.1371/journal.pone.0006256",
+      "title": "Imaging of Ultraweak Spontaneous Photon Emission from Human Body Displaying Diurnal Rhythm",
+      "summary": "Imagens de emissão humana, pico facial ~3000 fótons/s/cm² em cinco voluntários; referência de escala para cálculo de 1.08e-13 W em 100 cm² hipotéticos.",
+      "source_url": "https://doi.org/10.1371/journal.pone.0006256",
+      "published_at": "2009-07-16",
+      "source_type": "scientific_paper",
+      "ministry_id": "research_evolution",
+      "hypothesis_ids": [],
+      "tags": [
+        "MFC-01",
+        "MFC-02",
+        "biofotons"
+      ],
+      "confidence": 0.95,
+      "priority": 0.95,
+      "evidence_class": "primary_source",
+      "what_happened": "Imagens de emissão humana, pico facial ~3000 fótons/s/cm² em cinco voluntários; referência de escala para cálculo de 1.08e-13 W em 100 cm² hipotéticos.",
+      "background": "UPE associada a metabolismo e variação diurna.",
+      "why_it_matters": "Quantifica restrição energética e sinal plausível.",
+      "implications": "Calibrar canal óptico sem confundir emissão com mensagem mental.",
+      "glossary": {
+        "UPE": "emissão ultrafraca de fótons",
+        "CCD": "sensor de carga acoplada"
+      },
+      "recommended_action": "Testar detector, fundo e espectro antes de teste cognitivo.",
+      "limits": "Área e comprimento de onda assumidos; não identifica cérebro, pensamento ou comunicação."
+    },
+    {
+      "source_id": "10.1103/PhysRevLett.24.156",
+      "title": "Acceleration and Trapping of Particles by Radiation Pressure",
+      "summary": "Partículas micrométricas preexistentes foram aceleradas/aprisionadas pela pressão de laser; restringe interpretação de organização de matéria.",
+      "source_url": "https://doi.org/10.1103/PhysRevLett.24.156",
+      "published_at": "1970-01-26",
+      "source_type": "scientific_paper",
+      "ministry_id": "research_evolution",
+      "hypothesis_ids": [],
+      "tags": [
+        "MFC-06",
+        "optica"
+      ],
+      "confidence": 0.97,
+      "priority": 0.8,
+      "evidence_class": "primary_source",
+      "what_happened": "Partículas micrométricas preexistentes foram aceleradas/aprisionadas pela pressão de laser; restringe interpretação de organização de matéria.",
+      "background": "Luz possui momento e pode exercer força.",
+      "why_it_matters": "Distingue transporte, arranjo e criação de matéria.",
+      "implications": "Conversão informacional exige atuador e energia externa.",
+      "glossary": {
+        "pressão de radiação": "transferência de momento por luz"
+      },
+      "recommended_action": "Comparar balanços de momento de mecanismos candidatos em modelo civil.",
+      "limits": "Microesferas e aparato óptico, não mente ou criação de matéria."
+    },
+    {
+      "source_id": "10.1103/PhysRevLett.127.052302",
+      "title": "Measurement of e+e− Momentum and Angular Distributions from Linearly Polarized Photon Collisions",
+      "summary": "STAR observou pares elétron-pósitron compatíveis com colisões de fótons de alta energia; limiar de colisão frontal igual 511 keV por fóton no modelo.",
+      "source_url": "https://doi.org/10.1103/PhysRevLett.127.052302",
+      "published_at": "2021-07-30",
+      "source_type": "scientific_paper",
+      "ministry_id": "research_evolution",
+      "hypothesis_ids": [],
+      "tags": [
+        "MFC-06",
+        "quantum"
+      ],
+      "confidence": 0.97,
+      "priority": 0.8,
+      "evidence_class": "primary_source",
+      "what_happened": "STAR observou pares elétron-pósitron compatíveis com colisões de fótons de alta energia; limiar de colisão frontal igual 511 keV por fóton no modelo.",
+      "background": "Breit-Wheeler e conservação de energia/momento.",
+      "why_it_matters": "Restringe criação direta por luz visível de baixíssima potência.",
+      "implications": "Não equiparar organização preexistente à conversão de energia em massa.",
+      "glossary": {
+        "eV": "elétron-volt",
+        "Breit-Wheeler": "produção de par por colisão de fótons"
+      },
+      "recommended_action": "Usar apenas cálculo teórico de restrições de energia e momento.",
+      "limits": "Experimento de física de altas energias; não cria um corpo macroscópico por pensamento."
+    },
+    {
+      "source_id": "10.1371/journal.pcbi.1006633",
+      "title": "Deep image reconstruction from human brain activity",
+      "summary": "Reconstrução algorítmica parcial de conteúdos vistos/imaginados por fMRI e redes neurais em humanos.",
+      "source_url": "https://doi.org/10.1371/journal.pcbi.1006633",
+      "published_at": "2019-01-14",
+      "source_type": "scientific_paper",
+      "ministry_id": "research_evolution",
+      "hypothesis_ids": [],
+      "tags": [
+        "MFC-02",
+        "MFC-03",
+        "neuroinformacao"
+      ],
+      "confidence": 0.94,
+      "priority": 0.88,
+      "evidence_class": "primary_source",
+      "what_happened": "Reconstrução algorítmica parcial de conteúdos vistos/imaginados por fMRI e redes neurais em humanos.",
+      "background": "Conteúdo mental pode ser representado em atividade cerebral.",
+      "why_it_matters": "Baseline convencional para distinguir decodificação de projeção externa.",
+      "implications": "Comparar conteúdo de sensores externos com baseline neural e controles.",
+      "glossary": {
+        "fMRI": "ressonância magnética funcional",
+        "DNN": "rede neural profunda"
+      },
+      "recommended_action": "Estudar dados públicos ds001506 e métricas fora de amostra.",
+      "limits": "Não é emissão do conteúdo como luz externa; dados brutos não reanalisados."
+    },
+    {
+      "source_id": "10.1038/s41586-019-0919-7",
+      "title": "Discrete attractor dynamics underlies persistent activity in the frontal cortex",
+      "summary": "Neurofisiologia e perturbação em camundongos mostraram dinâmica de atratores ligada à memória de curto prazo. ATLAS simulou feedback treinável e ablação em 27 mil trajetórias.",
+      "source_url": "https://doi.org/10.1038/s41586-019-0919-7",
+      "published_at": "2019-02-06",
+      "source_type": "scientific_paper",
+      "ministry_id": "research_evolution",
+      "hypothesis_ids": [],
+      "tags": [
+        "MFC-04",
+        "MFC-05",
+        "worlds_discriminant"
+      ],
+      "confidence": 0.93,
+      "priority": 0.9,
+      "evidence_class": "primary_source",
+      "what_happened": "Neurofisiologia e perturbação em camundongos mostraram dinâmica de atratores ligada à memória de curto prazo. ATLAS simulou feedback treinável e ablação em 27 mil trajetórias.",
+      "background": "Atrator oferece modelo matemático de persistência.",
+      "why_it_matters": "Separa memória e estabilidade de interpretação como agente independente.",
+      "implications": "Investigar estados persistentes e resposta a perturbações em dados autorizados.",
+      "glossary": {
+        "atrator": "estado para o qual a dinâmica converge"
+      },
+      "recommended_action": "Comparar a biblioteca e modelos neurais com o dataset público 10.25378/janelia.7489253.",
+      "limits": "Experimento animal não comprova autonomia mental externa; parâmetros ATLAS sintéticos."
+    },
+    {
+      "source_id": "10.1038/s41586-025-08888-1",
+      "title": "Adversarial testing of global neuronal workspace and integrated information theories of consciousness",
+      "summary": "COGITATE comparou IIT/GNWT em 256 participantes com previsões pré-registradas; observações desafiaram elementos centrais de ambas.",
+      "source_url": "https://doi.org/10.1038/s41586-025-08888-1",
+      "published_at": "2025-04-30",
+      "source_type": "scientific_paper",
+      "ministry_id": "research_evolution",
+      "hypothesis_ids": [],
+      "tags": [
+        "MFC-07",
+        "identifiability",
+        "consciencia"
+      ],
+      "confidence": 0.95,
+      "priority": 0.92,
+      "evidence_class": "primary_source",
+      "what_happened": "COGITATE comparou IIT/GNWT em 256 participantes com previsões pré-registradas; observações desafiaram elementos centrais de ambas.",
+      "background": "Teorias rivais podem produzir previsões discriminantes.",
+      "why_it_matters": "Inspira teste adversarial em vez de promoção por consonância filosófica.",
+      "implications": "Formalizar indicador de consciência adicional que modifique distribuição observável.",
+      "glossary": {
+        "IIT": "teoria da informação integrada",
+        "GNWT": "teoria do espaço de trabalho neuronal global"
+      },
+      "recommended_action": "Definir H0, rivais, previsões quantitativas e dados independentes.",
+      "limits": "Não determina fundamento ontológico de consciência; nenhum dado bruto reanalisado."
+    }
+  ]
+}
