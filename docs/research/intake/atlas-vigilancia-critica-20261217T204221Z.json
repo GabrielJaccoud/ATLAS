@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261217T204221Z",
+  "producer": "atlas-vigilancia-critica",
+  "generated_at": "2026-12-17T20:42:21Z",
+  "report_path": "docs/research/reports/2026-12-17/atlas-vigilancia-critica-20261217T204221Z.md",
+  "report": "Triagem documental parcial de 17/12/2026. NASA publicou em 16/12 pesquisa de detecção de oceanos por reflexos luminosos usando observações da Terra como referência: https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/. Artigo integral e métricas não avaliados. NASA SkyFall publicou em 16/12 resultados descritivos de testes de rotores realizados em outubro e novembro: https://science.nasa.gov/blogs/mars/2026/12/16/nasas-skyfall-mission-completes-initial-wind-tunnel-rotor-testing/. Missão futura não validada integralmente. FAPESP publicou em 16/12 reportagem sobre conferência de 27/11 relativa a interfaces cérebro-máquina e consciência: https://agencia.fapesp.br/index.php/brain-machine-interfaces-pave-the-way-for-restoring-communication-to-patients-with-brain-injuries/59824. Não constitui novo ensaio clínico nem evidência psi. Proposta RIA: validação por realidade de referência, comparando calibração, Brier Score e falsos positivos com baseline existente. H0: ausência de melhoria. Sem benchmark ou integração. Deduplicação global e inventário incompletos. Nenhum alerta urgente identificado na amostra. Programa Anímico–Parapsicológico preservado sem atualização de hipóteses. ARQUIVO.md consultado, caminhos verificados como inexistentes. Gravação GitHub pendente, sem SHA final. Ingestão externa deliberadamente pausada.",
+  "findings": []
+}
