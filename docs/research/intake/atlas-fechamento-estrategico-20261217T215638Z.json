@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-fechamento-estrategico-20261217T215638Z",
+  "producer": "atlas-fechamento-estrategico",
+  "generated_at": "2026-12-17T21:56:38Z",
+  "report_path": "docs/research/reports/2026-12-17/atlas-fechamento-estrategico-20261217T215638Z.md",
+  "report": "Comparação com Radar 10:00 UTC: Reuters atualizou Brent de 87,57 para 89,66 e WTI de 79,71 para 81,51 USD/barril; fechamento +4,04%/+4,05% ante 16/12. https://www.reuters.com/business/energy/oil-prices-rise-middle-east-tanker-attacks-revive-supply-concerns-2026-12-17/ ; republicações não independentes. Relatos marítimos indiretos; sem AIS/SAR ou validação de atribuição. NOAA via espelho, emissão 12:30 UTC: Kp observado máximo 2, previsto 3,67 até 19/12, sem G1; https://www.sflorg.com/p/space-weather.html ; sem sensor bruto. Radar, Ciência, Fronteira e Vigilância presentes em 24 pares no snapshot cad700e7aa4298e7a91d24212386c9ac752f8a96, sem órfãos no dia; cobertura horária não reconciliada com execuções. Sem deduplicação global de conteúdo; findings vazio por prudência. Ingestão pausada.",
+  "findings": []
+}
