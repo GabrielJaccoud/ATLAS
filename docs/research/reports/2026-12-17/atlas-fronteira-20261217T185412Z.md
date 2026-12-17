@@ -1,0 +1,12 @@
+# ATLAS Fronteira — 17/12/2026
+
+Varredura parcial de IA, neurociência e fontes governamentais. Um preprint selecionado; verificação aritmética, sem reprodução. Deduplicação limitada à branch padrão; ingestão pausada.
+
+## Achado
+Conformal Prediction Under Calibration Data Leakage in Language Models — https://arxiv.org/abs/2612.27189 (16/12/2026). Preprint: 48 checkpoints; cobertura de 90% caiu para 59,1% no cenário de exposição de calibração; sem reprodução independente. O resumo relata 81,1% com exposição parcial e 8,2% de conjuntos vazios no cenário exposto. Teste aritmético: 30.9 pontos percentuais de queda; taxa de não cobertura 4.09 vezes maior. Pesquisa computacional, não clínica. Fato: relato público; capacidade demonstrada limitada ao experimento dos autores; nenhum programa classificado ou desinformação demonstrado.
+
+## RIA v0.1
+Reconhecer: auditoria de independência da calibração. Investigar: H0 ausência de diferença de cobertura; controle mesmo modelo e perguntas, variar apenas exposição; dataset com proveniência e divisões congeladas; medir cobertura, tamanho e conjuntos vazios. Aplicar: candidato à extensão existente, não novo módulo; baseline calibrador atual ainda não inspecionado. Meta proposta: cobertura próxima de 90% com tolerância de 2 pontos e sem aumento desproporcional do tamanho. Custo baixo a moderado estimado; offline, sem dados privados; compatibilidade pendente; rollback desativar extensão. Sem promoção.
+
+## Monitoramento
+Nature Communications 10/12: https://www.nature.com/articles/s41467-026-80628-z — EEG de superfície e 1918 contatos intracranianos em 20 pacientes com epilepsia; regressão intrapessoal, desempenho variável. Observação humana, não demonstra leitura irrestrita de pensamentos. H0 sem ganho sobre baseline; controle permutação temporal e validação por paciente; dados brutos não obtidos. Pista metodológica de fusão de sensores, não assimilada. Princeton 04/12: https://engineering.princeton.edu/news/2026/12/04/initiative-develop-brain-computer-interfaces-receives-15-million-federal-funding — financiamento anunciado, não capacidade demonstrada. UAP, psi, propulsão e consciência: sem evidência específica nova qualificada; STAR GATE não prova capacidade. Cobertura de patentes, biotecnologia, laboratórios e documentos classificados incompleta. Sem alertas. ASAS/ZAZA e orquestrador não executados diretamente. Busca de ID na branch padrão sem resultados; backlog global não verificado. ARQUIVO.md consultado; sem backend.
