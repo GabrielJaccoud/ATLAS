@@ -1,0 +1,96 @@
+{
+  "classification": "synthetic_only",
+  "common_driver": [
+    {
+      "kappa": 0.0,
+      "methods": {
+        "adjust_noisy_proxy": {
+          "mean_beta": 0.3342377851000747,
+          "rejection": 1.0
+        },
+        "adjust_true_driver": {
+          "mean_beta": -0.0009948109769501925,
+          "rejection": 0.0505
+        },
+        "naive": {
+          "mean_beta": 0.5012370275428962,
+          "rejection": 1.0
+        }
+      },
+      "n": 300,
+      "reps": 2000
+    },
+    {
+      "kappa": 0.2,
+      "methods": {
+        "adjust_noisy_proxy": {
+          "mean_beta": 0.5330130825464098,
+          "rejection": 1.0
+        },
+        "adjust_true_driver": {
+          "mean_beta": 0.19995686683767858,
+          "rejection": 0.929
+        },
+        "naive": {
+          "mean_beta": 0.6998852658517922,
+          "rejection": 1.0
+        }
+      },
+      "n": 300,
+      "reps": 2000
+    }
+  ],
+  "latent_layers": {
+    "extra_hidden_state_max_delta": 0.0,
+    "latent_dimensions": 4,
+    "observed_channels": 8,
+    "rotation_max_delta": 5.329070518200751e-15,
+    "samples": 2000
+  },
+  "memory": {
+    "alpha": 0.55,
+    "max_training_difference": 0.0,
+    "n": 10000,
+    "scores": {
+      "baseline": {
+        "new_context": 0.8114440055828429,
+        "training": 0.8114440055828429
+      },
+      "context_only": {
+        "new_context": 0.8114440055828429,
+        "training": 0.8114440055828429
+      },
+      "inhibitory_learning": {
+        "new_context": 0.8114440055828429,
+        "training": 0.6855334334855396
+      },
+      "overwrite": {
+        "new_context": 0.6855334334855396,
+        "training": 0.6855334334855396
+      },
+      "retrieval_only": {
+        "new_context": 0.8114440055828429,
+        "training": 0.8114440055828429
+      }
+    },
+    "target": 0.2
+  },
+  "phase": [
+    {
+      "fraction_at_unit": 0.0,
+      "fraction_at_zero": 1.0,
+      "mean_abs": 3.62795143342153e-14,
+      "n": 2000,
+      "r": -1.0
+    },
+    {
+      "fraction_at_unit": 1.0,
+      "fraction_at_zero": 0.0,
+      "mean_abs": 1.0000000000000004,
+      "n": 2000,
+      "r": 1.0
+    }
+  ],
+  "seed": 20261217,
+  "version": "0.3"
+}

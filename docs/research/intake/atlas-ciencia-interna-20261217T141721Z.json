@@ -1,0 +1,149 @@
+{
+  "batch_id": "atlas-ciencia-interna-20261217T141721Z",
+  "producer": "atlas-ciencia-interna",
+  "generated_at": "2026-12-17T14:17:21Z",
+  "report_path": "docs/research/reports/2026-12-17/atlas-ciencia-interna-20261217T141721Z.md",
+  "report": "MFC 0.3: formalização de regimes de organização, corpos/camadas, pineal, memória e comunicação cósmica; revisão crítica de tradições, UPE e fontes científicas. Quatro benchmarks sintéticos: fase 2×2000 converge a 0 ou ±1; 4 latentes rotacionáveis e quinta invisível; 10000 escores contextuais, mudança vs inibição distinguíveis fora do contexto; 4000 réplicas de fonte comum (300 pares cada), falso positivo 100% ingênuo/proxy vs 5,05% ajuste exato, poder 92,9% para κ=.2. 11 testes e replay idêntico. 541 pacotes deduplicados; cinco fontes novas ao inventário, nenhuma nova validação física, peso empírico inalterado. Arquivo sem backend; nenhum dado pessoal, API/Render/site/app não utilizados.",
+  "findings": [
+    {
+      "source_id": "10.1126/science.968480",
+      "title": "Image modulation in corona discharge photography",
+      "summary": "Experimentos com descarga de corona mostram influência da umidade superficial e configuração elétrica nas imagens Kirlian. Não mede aura espiritual.",
+      "source_url": "https://doi.org/10.1126/science.968480",
+      "published_at": "1976-10-15",
+      "source_type": "scientific_paper",
+      "ministry_id": "research_evolution",
+      "hypothesis_ids": [],
+      "tags": [
+        "MFC-12",
+        "MFC-0.3"
+      ],
+      "confidence": 0.97,
+      "priority": 0.91,
+      "evidence_class": "primary_source",
+      "what_happened": "Experimentos com descarga de corona mostram influência da umidade superficial e configuração elétrica nas imagens Kirlian.",
+      "background": "Separar a descarga estimulada da emissão luminosa espontânea.",
+      "why_it_matters": "Permite restringir os modelos concorrentes e selecionar controles independentes.",
+      "implications": "Controlar umidade, fundo, temperatura e circuito; comparar com UPE espontânea.",
+      "glossary": {
+        "MFC": "Matriz Fotoinformacional da Consciência",
+        "H0": "hipótese nula",
+        "UPE": "emissão ultrafraca de fótons"
+      },
+      "recommended_action": "Controlar umidade, fundo, temperatura e circuito; comparar com UPE espontânea.",
+      "limits": "Não mede aura espiritual."
+    },
+    {
+      "source_id": "10.1038/35021052",
+      "title": "Fear memories require protein synthesis in the amygdala for reconsolidation after retrieval",
+      "summary": "Experimento em ratos indica papel da síntese proteica na amígdala após reativação de memória de medo. Não comprova ressignificação clínica nem mudança de frequência física ou memória extraneural.",
+      "source_url": "https://doi.org/10.1038/35021052",
+      "published_at": "2000-08-17",
+      "source_type": "scientific_paper",
+      "ministry_id": "research_evolution",
+      "hypothesis_ids": [],
+      "tags": [
+        "MFC-14",
+        "MFC-0.3"
+      ],
+      "confidence": 0.95,
+      "priority": 0.87,
+      "evidence_class": "primary_source",
+      "what_happened": "Experimento em ratos indica papel da síntese proteica na amígdala após reativação de memória de medo.",
+      "background": "Modelo de memória recuperada e potencialmente atualizada.",
+      "why_it_matters": "Permite restringir os modelos concorrentes e selecionar controles independentes.",
+      "implications": "Testar modelos de atualização vs aprendizagem contextual com dados existentes.",
+      "glossary": {
+        "MFC": "Matriz Fotoinformacional da Consciência",
+        "H0": "hipótese nula",
+        "UPE": "emissão ultrafraca de fótons"
+      },
+      "recommended_action": "Testar modelos de atualização vs aprendizagem contextual com dados existentes.",
+      "limits": "Não comprova ressignificação clínica nem mudança de frequência física ou memória extraneural."
+    },
+    {
+      "source_id": "10.1016/j.cortex.2020.04.017",
+      "title": "No persistent attenuation of fear memories in humans: A registered replication of the reactivation-extinction effect",
+      "summary": "Replicação registrada em humanos não encontrou benefício adicional de reativação-extinção sobre extinção comum para evitar retorno do medo. Não refuta toda reconsolidação; escopo é condicionamento experimental de medo.",
+      "source_url": "https://doi.org/10.1016/j.cortex.2020.04.017",
+      "published_at": "2020-06-18",
+      "source_type": "scientific_paper",
+      "ministry_id": "research_evolution",
+      "hypothesis_ids": [],
+      "tags": [
+        "MFC-14",
+        "MFC-0.3"
+      ],
+      "confidence": 0.95,
+      "priority": 0.94,
+      "evidence_class": "primary_source",
+      "what_happened": "Replicação registrada em humanos não encontrou benefício adicional de reativação-extinção sobre extinção comum para evitar retorno do medo.",
+      "background": "Contrastou resultado anterior de Schiller et al. (2010).",
+      "why_it_matters": "Permite restringir os modelos concorrentes e selecionar controles independentes.",
+      "implications": "Avaliar transferência e retorno da resposta em contexto independente.",
+      "glossary": {
+        "MFC": "Matriz Fotoinformacional da Consciência",
+        "H0": "hipótese nula",
+        "UPE": "emissão ultrafraca de fótons"
+      },
+      "recommended_action": "Avaliar transferência e retorno da resposta em contexto independente.",
+      "limits": "Não refuta toda reconsolidação; escopo é condicionamento experimental de medo."
+    },
+    {
+      "source_id": "10.1111/1468-5922.12544",
+      "title": "A dynamic systems approach to the feeling toned complex",
+      "summary": "Revisão de 2019 aplica sistemas dinâmicos a complexos junguianos e discute estudos de neuroimagem e associação de palavras. Revisão, não novo estudo de participantes ou demonstração de entidade externa; data exata não verificada.",
+      "source_url": "https://doi.org/10.1111/1468-5922.12544",
+      "published_at": "",
+      "source_type": "scientific_paper",
+      "ministry_id": "research_evolution",
+      "hypothesis_ids": [],
+      "tags": [
+        "MFC-14",
+        "MFC-0.3"
+      ],
+      "confidence": 0.88,
+      "priority": 0.9,
+      "evidence_class": "secondary_source",
+      "what_happened": "Revisão de 2019 aplica sistemas dinâmicos a complexos junguianos e discute estudos de neuroimagem e associação de palavras.",
+      "background": "Conecta modelo de complexos afetivos e dinâmica neural.",
+      "why_it_matters": "Permite restringir os modelos concorrentes e selecionar controles independentes.",
+      "implications": "Comparar modelos dinâmicos em dados abertos com partição por sujeito.",
+      "glossary": {
+        "MFC": "Matriz Fotoinformacional da Consciência",
+        "H0": "hipótese nula",
+        "UPE": "emissão ultrafraca de fótons"
+      },
+      "recommended_action": "Comparar modelos dinâmicos em dados abertos com partição por sujeito.",
+      "limits": "Revisão, não novo estudo de participantes ou demonstração de entidade externa; data exata não verificada."
+    },
+    {
+      "source_id": "10.1016/j.nlm.2004.06.005",
+      "title": "Memory systems of the brain: a brief history and current perspective",
+      "summary": "Revisão de 2004 descreve evidência convergente de vários sistemas de memória, incluindo hipocampo, amígdala, neoestriado e cerebelo. Revisão de estudos humanos e animais; não teste direto da pineal; data exata não verificada.",
+      "source_url": "https://doi.org/10.1016/j.nlm.2004.06.005",
+      "published_at": "",
+      "source_type": "scientific_paper",
+      "ministry_id": "research_evolution",
+      "hypothesis_ids": [],
+      "tags": [
+        "MFC-13",
+        "MFC-0.3"
+      ],
+      "confidence": 0.96,
+      "priority": 0.82,
+      "evidence_class": "secondary_source",
+      "what_happened": "Revisão de 2004 descreve evidência convergente de vários sistemas de memória, incluindo hipocampo, amígdala, neoestriado e cerebelo.",
+      "background": "Baseline neurocientífico frente à hipótese de memória localizada na pineal.",
+      "why_it_matters": "Permite restringir os modelos concorrentes e selecionar controles independentes.",
+      "implications": "Usar redes distribuídas como comparador e avaliar variáveis de sono e ritmo.",
+      "glossary": {
+        "MFC": "Matriz Fotoinformacional da Consciência",
+        "H0": "hipótese nula",
+        "UPE": "emissão ultrafraca de fótons"
+      },
+      "recommended_action": "Usar redes distribuídas como comparador e avaliar variáveis de sono e ritmo.",
+      "limits": "Revisão de estudos humanos e animais; não teste direto da pineal; data exata não verificada."
+    }
+  ]
+}
