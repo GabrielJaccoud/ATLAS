@@ -1,0 +1,93 @@
+{
+  "batch_id": "atlas-ciencia-interna-20261217T135639Z",
+  "producer": "atlas-ciencia-interna",
+  "generated_at": "2026-12-17T13:56:39Z",
+  "report_path": "docs/research/reports/2026-12-17/atlas-ciencia-interna-20261217T135639Z.md",
+  "report": "MFC 0.2 corrige objeto sutil vs material físico e formaliza consciência fundamental, instinto-aprendizagem e acoplamento ectoplasmático candidato sem assumir comprovação. E8 60.000 estudos sintéticos: bloqueio ideal separa vazamento e g imposto, aberto não distingue, pequeno efeito com baixa potência. E9 20.000 estudos sintéticos: viés de detector causa 80.6% falsos positivos, correção reduz a 2.2%; deriva imita energia extra. E10 16.000 trajetórias: aprendizagem 94.57% escolha ótima final vs memória congelada 5.70%, não consciência. 16 asserts e replay idêntico. Mitocôndrias humanas consomem O2, produzem ATP; UPE em mitocôndrias isoladas de planta documentada, não ectoplasma. 540 intake revisados. Sem dados físicos novos nem ingestão em produção.",
+  "findings": [
+    {
+      "source_id": "10.1016/0005-2728(91)90005-9",
+      "title": "Spontaneous ultraweak light emission from respiring spinach leaf mitochondria",
+      "summary": "Estudo ex vivo de organelas vegetais isoladas detectou emissão ultrafraca associada à respiração e oxidação lipídica.",
+      "source_url": "https://doi.org/10.1016/0005-2728(91)90005-9",
+      "published_at": "1991-12-03",
+      "source_type": "scientific_paper",
+      "ministry_id": "research_evolution",
+      "hypothesis_ids": [],
+      "tags": [
+        "MFC-09",
+        "mitocondria",
+        "biofotons"
+      ],
+      "confidence": 0.92,
+      "priority": 0.95,
+      "evidence_class": "primary_source",
+      "what_happened": "Estudo ex vivo de organelas vegetais isoladas detectou emissão ultrafraca associada à respiração e oxidação lipídica.",
+      "background": "A respiração mitocondrial pode gerar espécies excitadas/reações oxidativas.",
+      "why_it_matters": "Baseline convencional específico para testar alegação adicional de interface vital.",
+      "implications": "Medir UPE, dinâmica metabólica e balanços antes de atribuir resíduo a outro mecanismo.",
+      "glossary": {
+        "UPE": "emissão ultrafraca de fótons",
+        "ROS": "espécies reativas de oxigênio"
+      },
+      "recommended_action": "Obter dados quantitativos públicos e replicáveis, sem intervenção nesta edição.",
+      "limits": "Resumo de estudo vegetal, não medição de ectoplasma ou consciência; séries não reanalisadas."
+    },
+    {
+      "source_id": "10.1016/j.redox.2020.101674",
+      "title": "Mitochondrial electron transport chain: Oxidative phosphorylation, oxidant production, and methods of measurement",
+      "summary": "Revisão de cadeia respiratória, ATP, oxidantes e métodos de medição; delimita variáveis conhecidas do orçamento bioenergético.",
+      "source_url": "https://doi.org/10.1016/j.redox.2020.101674",
+      "published_at": "2020-08-06",
+      "source_type": "scientific_paper",
+      "ministry_id": "research_evolution",
+      "hypothesis_ids": [],
+      "tags": [
+        "MFC-09",
+        "metabolismo",
+        "instrument_calibration"
+      ],
+      "confidence": 0.96,
+      "priority": 0.9,
+      "evidence_class": "secondary_source",
+      "what_happened": "Revisão de cadeia respiratória, ATP, oxidantes e métodos de medição; delimita variáveis conhecidas do orçamento bioenergético.",
+      "background": "Fosforilação oxidativa usa transferência de elétrons e gradiente de prótons.",
+      "why_it_matters": "Permite construir H0 metabólica e separar energia de informação.",
+      "implications": "Medir consumo de oxigênio, ATP, calor e ROS conjuntamente quando houver dados públicos.",
+      "glossary": {
+        "ATP": "adenosina trifosfato",
+        "ROS": "espécies reativas de oxigênio"
+      },
+      "recommended_action": "Comparar modelos e controles de resíduo, sem manipulação biológica.",
+      "limits": "Revisão não demonstra fluido vital ou contribuição energética desconhecida."
+    },
+    {
+      "source_id": "10.1016/j.bbabio.2004.09.004",
+      "title": "P/O ratios of mitochondrial oxidative phosphorylation",
+      "summary": "Revisão de valores e erros sistemáticos de razão P/O, ~2.5 NADH e ~1.5 succinato, com alternativas de estequiometria.",
+      "source_url": "https://doi.org/10.1016/j.bbabio.2004.09.004",
+      "published_at": "2005-01-07",
+      "source_type": "scientific_paper",
+      "ministry_id": "research_evolution",
+      "hypothesis_ids": [],
+      "tags": [
+        "MFC-09",
+        "metrologia",
+        "identifiability"
+      ],
+      "confidence": 0.94,
+      "priority": 0.85,
+      "evidence_class": "secondary_source",
+      "what_happened": "Revisão de valores e erros sistemáticos de razão P/O, ~2.5 NADH e ~1.5 succinato, com alternativas de estequiometria.",
+      "background": "Rendimento depende de acoplamento, substrato e condições.",
+      "why_it_matters": "Variação do rendimento não deve ser automaticamente chamada de energia adicional.",
+      "implications": "Usar balanços e incerteza de forma explícita.",
+      "glossary": {
+        "P/O": "ATP por átomo de oxigênio reduzido",
+        "NADH": "forma reduzida de nicotinamida adenina dinucleotídeo"
+      },
+      "recommended_action": "Obter dados públicos de rendimento e calibração para testar alternativas.",
+      "limits": "Revisão de condições específicas; não constantes universais nem prova de ectoplasma."
+    }
+  ]
+}
