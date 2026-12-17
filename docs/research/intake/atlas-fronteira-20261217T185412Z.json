@@ -1,0 +1,37 @@
+{
+  "batch_id": "atlas-fronteira-20261217T185412Z",
+  "producer": "ATLAS Fronteira do Conhecimento",
+  "generated_at": "2026-12-17T18:54:12Z",
+  "report_path": "docs/research/reports/2026-12-17/atlas-fronteira-20261217T185412Z.md",
+  "report": "Varredura parcial de IA, neurociência e fontes governamentais. Um preprint selecionado; verificação aritmética, sem reprodução. Deduplicação limitada à branch padrão; ingestão pausada.",
+  "findings": [
+    {
+      "source_id": "arXiv:2612.27189",
+      "title": "Conformal Prediction Under Calibration Data Leakage in Language Models",
+      "summary": "Preprint: 48 checkpoints; cobertura de 90% caiu para 59,1% no cenário de exposição de calibração; sem reprodução independente.",
+      "source_url": "https://arxiv.org/abs/2612.27189",
+      "published_at": "2026-12-16",
+      "source_type": "scientific_paper",
+      "ministry_id": "research_evolution",
+      "hypothesis_ids": [],
+      "tags": [
+        "calibration",
+        "provenance",
+        "preprint"
+      ],
+      "confidence": 0.8,
+      "priority": 0.9,
+      "evidence_class": "primary_source",
+      "what_happened": "Comparação controlada de conjuntos de calibração expostos e reservados.",
+      "background": "Separação temporal não garante independência do treinamento.",
+      "why_it_matters": "Intervalos aparentemente confiáveis podem ter cobertura insuficiente.",
+      "implications": "Estender auditoria de proveniência existente.",
+      "glossary": {
+        "cobertura": "Fração de resultados contidos no conjunto previsto",
+        "H0": "Hipótese nula"
+      },
+      "recommended_action": "Benchmark offline com conjuntos reservados e expostos, mesmas perguntas e modelo; medir cobertura e tamanho dos conjuntos.",
+      "limits": "Resumo primário, sem dados brutos; novidade global e compatibilidade não confirmadas; escores heurísticos."
+    }
+  ]
+}
