@@ -1,0 +1,154 @@
+{
+  "batch_id": "atlas-ciencia-interna-20261217T143055Z",
+  "producer": "atlas-ciencia-interna",
+  "generated_at": "2026-12-17T14:30:55Z",
+  "report_path": "docs/research/reports/2026-12-17/atlas-ciencia-interna-20261217T143055Z.md",
+  "report": "MFC 0.4: Princípio de Recorrência Multiescalar, hipóteses de geometria, função, redes, observador e domínios, consciência. Três benchmarks sintéticos: 2187 pontos recursivos vs uniformes (D 1.585 vs 1.972, saturação em escalas finas); difusão em três escalas com amplitude normalizada .372693 e erro analítico 1.48e−5; 57 arestas idênticas, alteração do peso da ponte produz tempos 11.24 vs 462.52. Oito testes e replay idêntico. Cinco fontes novas ao inventário de 542 pacotes, inclusive contraevidência de homogeneidade cósmica e variabilidade alométrica; não se demonstra consciência fundamental nem domínio adicional. Sem dados físicos novos; pesos empíricos inalterados; arquivo sem backend.",
+  "findings": [
+    {
+      "source_id": "10.1126/science.276.5309.122",
+      "title": "A general model for the origin of allometric scaling laws in biology",
+      "summary": "Modelo teórico de redes de distribuição ramificadas e metabolismo, confrontado com fisiologia de mamíferos. Não comprova expoente universal nem mecanismo cósmico.",
+      "source_url": "https://doi.org/10.1126/science.276.5309.122",
+      "published_at": "1997-04-04",
+      "source_type": "scientific_paper",
+      "ministry_id": "research_evolution",
+      "hypothesis_ids": [],
+      "tags": [
+        "MFC-18",
+        "MFC-0.4",
+        "PRM"
+      ],
+      "confidence": 0.95,
+      "priority": 0.92,
+      "evidence_class": "primary_source",
+      "what_happened": "Modelo teórico de redes de distribuição ramificadas e metabolismo, confrontado com fisiologia de mamíferos.",
+      "background": "Assume restrições geométricas e energéticas.",
+      "why_it_matters": "Permite distinguir recorrência geométrica, dinâmica e mecanismos explicativos entre escalas.",
+      "implications": "Comparar redes reais e leis de escala com parâmetros fixados e dados independentes.",
+      "glossary": {
+        "PRM": "Princípio da Recorrência Multiescalar",
+        "MFC": "Matriz Fotoinformacional da Consciência",
+        "H0": "hipótese nula"
+      },
+      "recommended_action": "Comparar redes reais e leis de escala com parâmetros fixados e dados independentes.",
+      "limits": "Não comprova expoente universal nem mecanismo cósmico."
+    },
+    {
+      "source_id": "10.1017/S1464793105006834",
+      "title": "Beyond the 3/4-power law: variation in the intra- and interspecific scaling of metabolic rate in animals",
+      "summary": "Revisão publicada em 2005 aponta variações alométricas entre e dentro de espécies. Síntese de literatura, não replicação autônoma dos dados; dia exato não confirmado.",
+      "source_url": "https://doi.org/10.1017/S1464793105006834",
+      "published_at": "",
+      "source_type": "scientific_paper",
+      "ministry_id": "research_evolution",
+      "hypothesis_ids": [],
+      "tags": [
+        "MFC-18",
+        "MFC-0.4",
+        "PRM"
+      ],
+      "confidence": 0.93,
+      "priority": 0.89,
+      "evidence_class": "secondary_source",
+      "what_happened": "Revisão publicada em 2005 aponta variações alométricas entre e dentro de espécies.",
+      "background": "Contraevidência à universalidade irrestrita de 3/4.",
+      "why_it_matters": "Permite distinguir recorrência geométrica, dinâmica e mecanismos explicativos entre escalas.",
+      "implications": "Comparar modelos específicos e de escala compartilhada.",
+      "glossary": {
+        "PRM": "Princípio da Recorrência Multiescalar",
+        "MFC": "Matriz Fotoinformacional da Consciência",
+        "H0": "hipótese nula"
+      },
+      "recommended_action": "Comparar modelos específicos e de escala compartilhada.",
+      "limits": "Síntese de literatura, não replicação autônoma dos dados; dia exato não confirmado."
+    },
+    {
+      "source_id": "10.3389/fphy.2020.525731",
+      "title": "The Quantitative Comparison Between the Neuronal Network and the Cosmic Web",
+      "summary": "Comparou cortes histológicos humanos ex vivo e simulações cosmológicas por espectro e conectividade espacial. Alinhamento de escalas a posteriori; redes reconstruídas por distância, intensidade óptica proxy; não prova identidade funcional nem consciência cósmica.",
+      "source_url": "https://doi.org/10.3389/fphy.2020.525731",
+      "published_at": "2020-11-16",
+      "source_type": "scientific_paper",
+      "ministry_id": "research_evolution",
+      "hypothesis_ids": [],
+      "tags": [
+        "MFC-19",
+        "MFC-0.4",
+        "PRM"
+      ],
+      "confidence": 0.93,
+      "priority": 0.96,
+      "evidence_class": "primary_source",
+      "what_happened": "Comparou cortes histológicos humanos ex vivo e simulações cosmológicas por espectro e conectividade espacial.",
+      "background": "Semelhanças quantitativas entre sistemas com mecanismos físicos distintos.",
+      "why_it_matters": "Permite distinguir recorrência geométrica, dinâmica e mecanismos explicativos entre escalas.",
+      "implications": "Reanalisar dados indicados no artigo com escalas pré-fixadas e surrogates.",
+      "glossary": {
+        "PRM": "Princípio da Recorrência Multiescalar",
+        "MFC": "Matriz Fotoinformacional da Consciência",
+        "H0": "hipótese nula"
+      },
+      "recommended_action": "Reanalisar dados indicados no artigo com escalas pré-fixadas e surrogates.",
+      "limits": "Alinhamento de escalas a posteriori; redes reconstruídas por distância, intensidade óptica proxy; não prova identidade funcional nem consciência cósmica."
+    },
+    {
+      "source_id": "10.1111/j.1365-2966.2012.21402.x",
+      "title": "The WiggleZ Dark Energy Survey: the transition to large-scale cosmic homogeneity",
+      "summary": "Levantamento observacional de mais de 200 mil galáxias indica transição à homogeneidade em grandes escalas, contra dimensão de correlação menor que 2,97 no intervalo ~80 a 300 h⁻¹ Mpc. Restrito a amostra, métrica e intervalos; não testa consciência ou todos os domínios.",
+      "source_url": "https://doi.org/10.1111/j.1365-2966.2012.21402.x",
+      "published_at": "2012-09-01",
+      "source_type": "scientific_paper",
+      "ministry_id": "research_evolution",
+      "hypothesis_ids": [],
+      "tags": [
+        "MFC-17",
+        "MFC-0.4",
+        "PRM"
+      ],
+      "confidence": 0.95,
+      "priority": 0.94,
+      "evidence_class": "primary_source",
+      "what_happened": "Levantamento observacional de mais de 200 mil galáxias indica transição à homogeneidade em grandes escalas, contra dimensão de correlação menor que 2,97 no intervalo ~80 a 300 h⁻¹ Mpc.",
+      "background": "Compara fractalidade forte com homogeneidade estatística.",
+      "why_it_matters": "Permite distinguir recorrência geométrica, dinâmica e mecanismos explicativos entre escalas.",
+      "implications": "Reproduzir métrica e testar escalas finitas, não extrapolar recursão infinita.",
+      "glossary": {
+        "PRM": "Princípio da Recorrência Multiescalar",
+        "MFC": "Matriz Fotoinformacional da Consciência",
+        "H0": "hipótese nula"
+      },
+      "recommended_action": "Reproduzir métrica e testar escalas finitas, não extrapolar recursão infinita.",
+      "limits": "Restrito a amostra, métrica e intervalos; não testa consciência ou todos os domínios."
+    },
+    {
+      "source_id": "10.1002/bem.20403",
+      "title": "Electrical properties of acupuncture points and meridians: a systematic review",
+      "summary": "Revisão de 2008 incluiu 18 estudos humanos sobre propriedades elétricas; achados preliminares não conclusivos. Estudos pequenos com confundidores; não prova meridianos autônomos nem benefício clínico; dia não verificado.",
+      "source_url": "https://doi.org/10.1002/bem.20403",
+      "published_at": "",
+      "source_type": "scientific_paper",
+      "ministry_id": "research_evolution",
+      "hypothesis_ids": [],
+      "tags": [
+        "MFC-19",
+        "MFC-0.4",
+        "PRM"
+      ],
+      "confidence": 0.91,
+      "priority": 0.82,
+      "evidence_class": "secondary_source",
+      "what_happened": "Revisão de 2008 incluiu 18 estudos humanos sobre propriedades elétricas; achados preliminares não conclusivos.",
+      "background": "Hipótese de rede funcional distinta exige controle metrológico.",
+      "why_it_matters": "Permite distinguir recorrência geométrica, dinâmica e mecanismos explicativos entre escalas.",
+      "implications": "Comparar mapas existentes com controles de pele, tecido e medição.",
+      "glossary": {
+        "PRM": "Princípio da Recorrência Multiescalar",
+        "MFC": "Matriz Fotoinformacional da Consciência",
+        "H0": "hipótese nula"
+      },
+      "recommended_action": "Comparar mapas existentes com controles de pele, tecido e medição.",
+      "limits": "Estudos pequenos com confundidores; não prova meridianos autônomos nem benefício clínico; dia não verificado."
+    }
+  ]
+}
