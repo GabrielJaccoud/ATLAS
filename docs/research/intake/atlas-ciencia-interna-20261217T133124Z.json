@@ -1,0 +1,97 @@
+{
+  "batch_id": "atlas-ciencia-interna-20261217T133124Z",
+  "producer": "atlas-ciencia-interna",
+  "generated_at": "2026-12-17T13:31:24Z",
+  "report_path": "docs/research/reports/2026-12-17/atlas-ciencia-interna-20261217T133124Z.md",
+  "report": "Cinco experimentos: 33.000 simulações controladas (11 cenários, n=500); IV válido FPR 4,53%, inválido 91,17%, fraco instável; réplica independente recupera efeito .5 (OLS .250, corrigido .503), erros correlacionados causam viés. Reanálise de médias UPE reais in vitro: +9,51% e +37,66% nas duas configurações de PMT, sem diagnóstico ou causalidade. EEG UCI real 14.980 amostras, 54 janelas, quatro modelos, BA bloqueada 40–48,75%; negativo/inconclusivo. Referência NBS 35 comprimentos retidos, interpolação linear erro médio .5215%, sem calibração nova. 13 asserts e replay idêntico. Dataset Casey Zenodo 403; dados brutos UPE não obtidos. Três candidatos RIA vinculados ao backlog. Snapshot 537 pacotes verificado; sem peso científico atualizado. Arquivo apenas; ingestão deliberadamente pausada.",
+  "findings": [
+    {
+      "source_id": "10.3390/cancers12041001",
+      "title": "Ultraweak Photon Emissions as a Non-Invasive, Early-Malignancy Detection Tool: An In Vitro and In Vivo Study",
+      "summary": "Reanálise ATLAS das médias publicadas de linhagens in vitro: PMT1 +9,51%; PMT2 +37,66% para grupo maligno, AUC descritiva .833 e .625. Mesma publicação, dependência, não diagnóstico.",
+      "source_url": "https://doi.org/10.3390/cancers12041001",
+      "published_at": "2020-04-18",
+      "source_type": "scientific_paper",
+      "ministry_id": "research_evolution",
+      "hypothesis_ids": [],
+      "tags": [
+        "biofotons",
+        "in-vitro",
+        "benchmark-historico",
+        "instrument_calibration"
+      ],
+      "confidence": 0.88,
+      "priority": 0.85,
+      "evidence_class": "primary_source",
+      "what_happened": "Reanálise ATLAS das médias publicadas de linhagens in vitro: PMT1 +9,51%; PMT2 +37,66% para grupo maligno, AUC descritiva .833 e .625. Mesma publicação, dependência, não diagnóstico.",
+      "background": "Emissão ultrafraca tem mecanismos fotoquímicos/metabólicos candidatos; comparação por detector.",
+      "why_it_matters": "Variação instrumental e sobreposição de linhagens exigem controles.",
+      "implications": "Priorizar medição de fundo e registros temporais, não inferir comunicação ou consciência.",
+      "glossary": {
+        "UPE": "emissão ultrafraca de fótons",
+        "PMT": "tubo fotomultiplicador",
+        "AUC": "área sob curva ROC"
+      },
+      "recommended_action": "Obter séries brutas e metadados, pré-registrar H0 e alternativas.",
+      "limits": "Médias agregadas sem n individuais; não independência entre detectores nem validação clínica."
+    },
+    {
+      "source_id": "10.24432/C57G7J",
+      "title": "EEG Eye State",
+      "summary": "Dataset público de EEG real: 14.980 amostras; 54 janelas úteis. Modelos amplitude, espectro, entropia/rede e combinado com BA bloqueada .425/.471/.400/.488.",
+      "source_url": "https://doi.org/10.24432/C57G7J",
+      "published_at": "2013-06-09",
+      "source_type": "other",
+      "ministry_id": "research_evolution",
+      "hypothesis_ids": [],
+      "tags": [
+        "dataset",
+        "neuroinformacao",
+        "resultado-negativo",
+        "multimodal_fusion"
+      ],
+      "confidence": 0.95,
+      "priority": 0.85,
+      "evidence_class": "primary_source",
+      "what_happened": "Dataset público de EEG real: 14.980 amostras; 54 janelas úteis. Modelos amplitude, espectro, entropia/rede e combinado com BA bloqueada .425/.471/.400/.488.",
+      "background": "Uma sessão de 117 s com 14 canais e rótulo de olhos via vídeo.",
+      "why_it_matters": "Separação temporal reduz vazamento de informação.",
+      "implications": "Não há ganho consistente dos modelos; resultado negativo deve permanecer.",
+      "glossary": {
+        "EEG": "eletroencefalograma",
+        "BA": "acurácia balanceada"
+      },
+      "recommended_action": "Validar por sujeito e sessão em dataset maior, sem copiar sinais pessoais.",
+      "limits": "Uma sessão, último bloco com classe única, teste futuro apenas 3 janelas olhos fechados; não mede consciência."
+    },
+    {
+      "source_id": "NBS-SP-250-17",
+      "title": "The NBS Photodetector Spectral Response Calibration Transfer Program",
+      "summary": "Referência metrológica março 1988: 72 pontos de responsividade de fotodiodo entre 250–960 nm; 35 retidos, linear erro absoluto relativo médio .5215%, PCHIP .6178%.",
+      "source_url": "https://www.nist.gov/system/files/documents/calibrations/sp250-17.pdf",
+      "published_at": "",
+      "source_type": "technical_report",
+      "ministry_id": "research_evolution",
+      "hypothesis_ids": [],
+      "tags": [
+        "metrologia",
+        "optica",
+        "benchmark-historico",
+        "instrument_calibration"
+      ],
+      "confidence": 0.97,
+      "priority": 0.9,
+      "evidence_class": "primary_source",
+      "what_happened": "Referência metrológica março 1988: 72 pontos de responsividade de fotodiodo entre 250–960 nm; 35 retidos, linear erro absoluto relativo médio .5215%, PCHIP .6178%.",
+      "background": "Calibração de radiômetro de silício por comprimento de onda, tabelas 1–2.",
+      "why_it_matters": "Correção espectral é essencial para comparação entre instrumentos.",
+      "implications": "Candidato a benchmark histórico de interpolação, não calibração do ATLAS.",
+      "glossary": {
+        "NBS": "National Bureau of Standards",
+        "PCHIP": "interpolação cúbica monotônica por partes"
+      },
+      "recommended_action": "Testar múltiplos certificados de referência e, futuramente, laboratório qualificado.",
+      "limits": "Curva típica publicada, dados arredondados; não representa sensor UPE nem validação física. Publicação março de 1988 sem dia verificado."
+    }
+  ]
+}
