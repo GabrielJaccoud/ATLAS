@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261218T164226Z",
+  "producer": "atlas-vigilancia-critica",
+  "generated_at": "2026-12-18T16:42:26Z",
+  "report_path": "docs/research/reports/2026-12-18/atlas-vigilancia-critica-20261218T164226Z.md",
+  "report": "Triagem pública parcial em 18/12/2026: SLAC (15/12) relata refletividade ressonante de raios X para investigar camadas enterradas em qubits; Quantum Insider (18/12) relata preprint de controle de spin em proteína em células humanas vivas, sem validação clínica ou comprovação psi. DARPA e notícias AARO/IARPA consultadas, sem alerta urgente qualificado. Deduplicação global não confirmada; sinais mantidos em triagem, findings vazio. Backend pausado.",
+  "findings": []
+}
