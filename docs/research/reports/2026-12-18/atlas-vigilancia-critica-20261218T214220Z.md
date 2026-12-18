@@ -1,0 +1,7 @@
+# ATLAS — Vigilância Crítica — 18/12/2026
+
+Triagem pública parcial: contrato DRYNET anunciado pela BAE Systems em 15/12/2026, repercutido em 18/12. US$ 1,8 milhão para pesquisa de sensoriamento quântico; colaboração anterior de 2025. Fonte primária empresarial, notícias derivadas não independentes. Não há demonstração de desempenho operacional. Sem alerta urgente ou promoção de hipótese. Busca no código padrão sem resultados; deduplicação global na branch de pesquisa não confirmada. Sem teste RIA ou alteração operacional. Programa Anímico–Parapsicológico sem alteração nesta rodada. Ingestão deliberadamente pausada conforme ARQUIVO.md e workflow.
+
+Fontes: https://www.baesystems.com/en-us/article/bae-systems-awarded-quantum-sensing-research-contract-from-air-force-research-laboratory (15/12); https://www.militaryaerospace.com/rf-analog/article/55426014/bae-systems-develops-distributed-quantum-rf-sensing-testbed-for-afrl (18/12).
+
+AFRL: laboratório de pesquisa da Força Aérea dos EUA. DRYNET: plataforma experimental de sensoriamento quântico distribuído. Ação: acompanhar resultados públicos de metrologia civil, sem engenharia operacional de defesa. H0: nenhum ganho demonstrado sobre sensores convencionais. Não há dados comparativos. Cobertura das demais áreas incompleta. O sinal fica apenas no relatório por ausência de deduplicação global e de confirmação do tipo de fonte aceito pelo esquema.
