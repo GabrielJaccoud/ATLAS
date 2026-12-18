@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261218T004221Z",
+  "producer": "atlas-vigilancia-critica",
+  "generated_at": "2026-12-18T00:42:21Z",
+  "report_path": "docs/research/reports/2026-12-18/atlas-vigilancia-critica-20261218T004221Z.md",
+  "report": "Triagem parcial de 17/12/2026: BAE anunciou contrato de US$ 1,8 milhão para pesquisa em sensoriamento quântico DRYNET (15/12, republicado 17/12): https://www.baesystems.com/en-us/article/bae-systems-awarded-quantum-sensing-research-contract-from-air-force-research-laboratory . Anúncio empresarial, não demonstração de desempenho; republicação não independente. DARPA Altered B: chamada de 15/12 para pesquisa em altermagnetismo, fonte secundária https://bidoppsai.com/notices/department-of-defense/darpapa2704 . QBI: atualização de 16/12 sobre avaliação de computação quântica, fonte secundária https://federalbidalerts.com/bid/quantum-benchmarking-initiative-qbi-2026-announcement-ec565fba . Sem resultados experimentais novos qualificados ou alertas urgentes na amostra. Deduplicação global não concluída; findings vazio por prudência. Ingestão pausada por configuração verificada.",
+  "findings": []
+}
