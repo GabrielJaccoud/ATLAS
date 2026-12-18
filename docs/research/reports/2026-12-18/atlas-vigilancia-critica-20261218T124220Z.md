@@ -1,0 +1,11 @@
+# Vigilância Crítica — 18/12/2026 12:42 UTC
+
+Triagem pública: Antonello et al., Nature Neuroscience, 16/12/2026, DOI 10.1038/s41593-026-02526-3: teste causal generativo em três humanos, 41/51 voxels com resposta aumentada a estímulos dirigidos. Proposta de avaliação de hipóteses geradas por IA, sem teste ATLAS. DRYNET e magnetometria já tratados; buscas institucionais parciais sem alerta urgente. Deduplicação global não confirmada; findings vazio por prudência. Backend pausado.
+
+Fonte primária: https://www.nature.com/articles/s41593-026-02526-3 . Modelos de linguagem geraram explicações e estímulos novos; ressonância magnética funcional mediu respostas em experimento humano não clínico. Amostra pequena, seleção de voxels, ausência de cegamento e explicações não exclusivas limitam generalização. Não demonstra consciência extracerebral. Código e dados: https://github.com/microsoft/automated-brain-explanations e https://openneuro.org/datasets/ds003020 .
+
+RIA: proposta, não validada. Comparar geração de hipóteses com baseline de seleção convencional em dados históricos separados temporalmente; H0 sem ganho; medir Brier, taxa de falsas descobertas e custo; controlar vazamento e dependência de modelos; custo baixo a moderado, compatibilidade a verificar, rollback por desativação. Nenhum código integrado. Programa Anímico–Parapsicológico sem mudança de evidência.
+
+Outras fontes: https://www.nature.com/nature/volumes/660/issues/8145 (17/12, mapeamento cerebral animal, pendente de análise primária); https://www.darpa.mil/work-with-us/opportunities/darpa-pa-27-03 (03/12, chamada pública, não demonstra capacidade); https://www.baesystems.com/en/article/bae-systems-awarded-quantum-sensing-research-contract-from-air-force-research-laboratory (já tratado). Cobertura textual parcial; UAP, psi, biotecnologia e programas classificados sem conclusão abrangente. Sem alerta qualificado.
+
+Glossário: GCT = teste causal generativo; voxel = unidade volumétrica de imagem; Brier = erro quadrático de probabilidades; H0 = hipótese nula. Busca DOI no ramo padrão sem resultados; ramo de pesquisa não pesquisável globalmente pelo conector. ARQUIVO.md consultado; caminhos inexistentes antes da escrita. Dois commits necessários porque metadados do HEAD não expõem árvore. Ingestão deliberadamente pausada.
