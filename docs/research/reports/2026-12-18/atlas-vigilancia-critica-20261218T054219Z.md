@@ -1,0 +1,11 @@
+# ATLAS Vigilância Crítica — 18/12/2026 05:42:19 UTC
+
+Triagem pública em 18/12/2026: NASA/NIH QuSAFE, comunicado de sensoriamento quântico BAE e retrospectiva Berkeley Lab. Nenhum alerta urgente qualificado. Novidade global por fonte não confirmada; sinais mantidos para revisão, sem promoção. Ingestão suspensa por configuração verificada.
+
+## Sinais documentais
+- NASA/NIH QuSAFE: inscrições abertas em 15/12/2026, anúncio de 29/10/2026. Desafio civil de sensores quânticos para avaliação pré-clínica in vitro, incluindo organoides; não é resultado experimental. https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/center-of-excellence-for-collaborative-innovation-coeci/nih-nasa-qusafe-challenge/
+- BAE: comunicado de 15/12, republicado em 17/12, sobre contrato de pesquisa em sensoriamento quântico. Republicações têm origem comum; não comprovam desempenho nem capacidade classificada. https://www.baesystems.com/en-us/article/bae-systems-awarded-quantum-sensing-research-contract-from-air-force-research-laboratory
+- Berkeley Lab: retrospectiva de 17/12, não descoberta independente. https://newscenter.lbl.gov/2026/12/17/berkeley-labs-big-science-stories-of-2026/
+
+## Avaliação
+QuSAFE interessa à metrologia civil: distinguir sinal fraco de ruído. Proposta de avaliação, não candidato validado: comparar estimadores com e sem correção de ruído em dados públicos com referência conhecida; H0: ausência de ganho; métricas: erro e calibração; custo baixo, rollback por retorno ao baseline. Não houve teste ou integração. UAP, psi, propulsão e programas classificados não receberam cobertura suficiente para conclusão; Programa Anímico–Parapsicológico sem alteração. Glossário: NIH = Institutos Nacionais de Saúde dos EUA; NASA = agência espacial dos EUA; organoide = modelo celular tridimensional; H0 = hipótese nula. Inventário de caminhos consultado, sem colisão; deduplicação global de conteúdo pendente. Nenhum dado pessoal ou detalhe operacional sensível incluído. Workflow lido: ingestão desativada.
