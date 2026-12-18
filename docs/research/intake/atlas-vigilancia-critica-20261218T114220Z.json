@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261218T114220Z",
+  "producer": "atlas-vigilancia-critica",
+  "generated_at": "2026-12-18T11:42:20Z",
+  "report_path": "docs/research/reports/2026-12-18/atlas-vigilancia-critica-20261218T114220Z.md",
+  "report": "Triagem pública de 18/12/2026: Kucyi et al., Nature Communications, DOI 10.1038/s41467-026-81133-z, publicado hoje, estudo observacional humano com EEG e fMRI simultâneos, sessões repetidas e tarefas. Redes funcionalmente próximas apresentaram assinaturas eletrofisiológicas distintas; separação não demonstrada para rede de atenção dorsal. https://www.nature.com/articles/s41467-026-81133-z . Magnetometria e EEG intracraniano já tratados em edições anteriores. Busca institucional ampla sem novo alerta qualificado; cobertura de UAP, psi, biotecnologia e programas classificados insuficiente. Busca DOI no ramo padrão sem resultados, deduplicação global não confirmada. Preservar sinal para consolidação, findings vazio por prudência. Ingestão pausada conforme workflow.",
+  "findings": []
+}
