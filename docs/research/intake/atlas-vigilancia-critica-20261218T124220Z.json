@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261218T124220Z",
+  "producer": "atlas-vigilancia-critica",
+  "generated_at": "2026-12-18T12:42:20Z",
+  "report_path": "docs/research/reports/2026-12-18/atlas-vigilancia-critica-20261218T124220Z.md",
+  "report": "Triagem pública: Antonello et al., Nature Neuroscience, 16/12/2026, DOI 10.1038/s41593-026-02526-3: teste causal generativo em três humanos, 41/51 voxels com resposta aumentada a estímulos dirigidos. Proposta de avaliação de hipóteses geradas por IA, sem teste ATLAS. DRYNET e magnetometria já tratados; buscas institucionais parciais sem alerta urgente. Deduplicação global não confirmada; findings vazio por prudência. Backend pausado.",
+  "findings": []
+}
