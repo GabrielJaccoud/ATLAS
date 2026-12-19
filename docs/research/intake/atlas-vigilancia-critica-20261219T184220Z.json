@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261219T184220Z",
+  "producer": "atlas-vigilancia-critica",
+  "generated_at": "2026-12-19T18:42:20Z",
+  "report_path": "docs/research/reports/2026-12-19/atlas-vigilancia-critica-20261219T184220Z.md",
+  "report": "Triagem pública: artigo revisado por pares de 18/12/2026, DOI 10.1038/s43856-026-01848-4, modelagem cerebral Inception com dados humanos de ressonância funcional (13 controles, 11 minimamente conscientes, 10 vigília não responsiva). Simulações sugerem transições para padrões mais próximos dos controles; não demonstram recuperação clínica. https://www.nature.com/articles/s43856-026-01848-4. Registro universitário deriva do mesmo estudo. Proposta RIA: simulação de transições de estado, controle sem intervenção, avaliação fora da amostra por Brier e calibração, custo baixo a moderado, rollback por desativação; nenhum teste executado. DRYNET e interfaces já relatados não repetidos. QuSAFE NASA/NIH, inscrições abertas 15/12, é chamada de pesquisa, não resultado experimental: https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/center-of-excellence-for-collaborative-innovation-coeci/nih-nasa-qusafe-challenge/. Deduplicação global e cobertura UAP, psi, patentes e propulsão incompletas; sem promoção de hipóteses ou alerta urgente identificado na amostra. Programa Anímico preservado. Ingestão externa suspensa.",
+  "findings": []
+}
