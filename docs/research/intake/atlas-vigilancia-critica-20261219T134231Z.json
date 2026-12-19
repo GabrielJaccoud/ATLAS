@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261219T134231Z",
+  "producer": "atlas-vigilancia-critica",
+  "generated_at": "2026-12-19T13:42:31Z",
+  "report_path": "docs/research/reports/2026-12-19/atlas-vigilancia-critica-20261219T134231Z.md",
+  "report": "Triagem pública de 19/12/2026. MIT Lincoln Laboratory divulgou em 18/12 transferência industrial de sensor magnético quântico para navegação alternativa (https://news.mit.edu/2026/quantum-magnetic-sensor-enables-navigation-in-gps-denied-environments-1218). Protótipo em integração e testes, sem validação independente de desempenho nesta edição. Aplicação civil conceitual: redundância de observações e calibração; nenhum detalhe operacional militar. Artigo sobre modelagem de transtornos de consciência DOI 10.1038/s43856-026-01848-4 já consta do commit 2f39885d95282bd0abf3a82bac1ca1508f7a6fbd. Organoides, DRYNET e NASA repetem sinais anteriores. Sem alerta urgente identificado na busca limitada. Deduplicação global não confirmada; nenhum achado promovido. Programa Anímico preservado. RIA: proposta de avaliar fusão de observações independentes contra baseline de fonte única, H0 sem ganho, controles de deriva e correlação, métricas Brier e erro fora da amostra, custo baixo estimado, rollback por desativação; sem teste ou integração. Cobertura de UAP, psi, CIA, IARPA, DOE e patentes incompleta. ARQUIVO.md consultado; ingestão suspensa, nenhum envio externo.",
+  "findings": []
+}
