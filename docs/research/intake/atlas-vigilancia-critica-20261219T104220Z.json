@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261219T104220Z",
+  "producer": "atlas-vigilancia-critica",
+  "generated_at": "2026-12-19T10:42:20Z",
+  "report_path": "docs/research/reports/2026-12-19/atlas-vigilancia-critica-20261219T104220Z.md",
+  "report": "Triagem pública de 19/12/2026: artigo aceito em Communications Medicine de 18/12, DOI 10.1038/s43856-026-01848-4, modela perturbações cerebrais em silico para investigar efeitos persistentes em transtornos de consciência. Fonte https://www.nature.com/articles/s43856-026-01848-4; texto integral inacessível, resumo primário consultado. Não demonstra eficácia clínica nem consciência extracerebral. RIA: avaliar modelos de transição de estados latentes contra baseline temporal, com dados públicos separados por indivíduo, erro fora da amostra e calibração; H0 sem ganho, custo baixo a médio estimado, rollback por desativação; proposta sem teste ou integração. NASA anunciou 11 projetos de fase II em 18/12 (https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/), financiamento de pesquisa não demonstra capacidade operacional. DARPA, IARPA, DOE e AARO pesquisados; sem alerta urgente novo identificado. Comunicação quântica NASA e DRYNET repetem sinais anteriores. Cobertura psi, biotecnologia, CIA e patentes incompleta. Busca DOI na branch padrão sem resultado; deduplicação global não confirmada, findings vazio por prudência. Programa Anímico preservado sem alteração de confiança. ARQUIVO.md consultado; workflow com condição falsa, ingestão pausada. Nenhum envio externo.",
+  "findings": []
+}
