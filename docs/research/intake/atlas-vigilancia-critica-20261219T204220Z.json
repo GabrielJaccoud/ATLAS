@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261219T204220Z",
+  "producer": "atlas-vigilancia-critica",
+  "generated_at": "2026-12-19T20:42:20Z",
+  "report_path": "docs/research/reports/2026-12-19/atlas-vigilancia-critica-20261219T204220Z.md",
+  "report": "Triagem de 19/12/2026: artigo Neuron publicado online em 14/12, DOI 10.1016/j.neuron.2026.11.012 (https://doi.org/10.1016/j.neuron.2026.11.012), comunicado universitário de 18/12 (https://www.newswise.com/articles/lab-grown-brain-cells-reveal-new-clue-to-genetic-epilepsy). Organoides de células humanas produziram interneurônios inibitórios e revelaram associação entre migração prejudicada e hiperexcitabilidade em modelo de SLC6A1. Resultado in vitro, não ensaio clínico. Preprint anterior https://pubmed.ncbi.nlm.nih.gov/40631166/ indica continuidade, não replicação independente. Artigo consultado parcialmente; busca DOI no branch padrão sem resultados, inventário global não verificado; findings vazio por precaução. Proposta RIA: comparar modelos computacionais de redes com e sem variável de conectividade, H0 ausência de ganho, controle modelo atual, métricas erro fora da amostra e calibração, custo baixo estimado, rollback por desativação; compatibilidade pendente, nenhum teste. NASA e DRYNET repetidos, não contabilizados. Busca pública de AARO e DARPA sem novo sinal qualificado na amostra; cobertura de psi, patentes, propulsão e demais agências incompleta. Nenhum alerta urgente identificado, nenhuma hipótese promovida; Programa Anímico preservado. ARQUIVO.md confirma pausa de ingestão externa. Sem backend ou integração. Dois commits sequenciais por ausência de SHA da árvore base no retorno do conector.",
+  "findings": []
+}
