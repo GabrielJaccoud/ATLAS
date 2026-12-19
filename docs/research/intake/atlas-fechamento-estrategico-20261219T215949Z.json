@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-fechamento-estrategico-20261219T215949Z",
+  "producer": "atlas-fechamento-estrategico",
+  "generated_at": "2026-12-19T21:59:49Z",
+  "report_path": "docs/research/reports/2026-12-19/atlas-fechamento-estrategico-20261219T215949Z.md",
+  "report": "Apuração documental parcial: ONU confirma resolução 2844 de 18/12, retirada UNIFIL já prevista em 2790 (2025), funções transitórias e decisão sobre apoio futuro até 31/03/2027. https://peacekeeping.un.org/en/news/lebanon-warns-of-vacuum-we-must-avoid-as-un-peacekeepers-prepare-to-leave ; https://peacekeeping.un.org/en/node/130538 . Anadolu de 19/12 corrobora relato, não constitui observação física independente: https://aa.com.tr/en/world/morning-briefing-dec-19-2026/4164362 . Reuters 18/12 aponta risco monetário e inflação PCE prevista, não realizada: https://www.reuters.com/business/take-five/global-markets-themes-2026-12-18/ . Radar matinal indisponível no inventário de 19/12; novidade global não verificada, findings vazio por precaução. Sem atualização probabilística calibrada. Inventário completo retornado no head 448125293a67bf23106495843f3963da958c05fc: 12 pares de vigilância, nenhum par Radar, Ciência Interna ou Fronteira datado de 19/12; lacunas de arquivo, não prova de não execução. Sem backend; ingestão pausada. Sem validação instrumental ou alteração operacional.",
+  "findings": []
+}
