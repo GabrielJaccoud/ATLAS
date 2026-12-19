@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261219T214220Z",
+  "producer": "atlas-vigilancia-critica",
+  "generated_at": "2026-12-19T21:42:20Z",
+  "report_path": "docs/research/reports/2026-12-19/atlas-vigilancia-critica-20261219T214220Z.md",
+  "report": "Triagem pública de 19/12/2026: Nature de 16/12 (https://doi.org/10.1038/s41586-026-11381-y; https://www.cshl.edu/scientists-unveil-comprehensive-brain-circuit-architecture/) descreve mapa de conectividade de cérebros de camundongos, com reconstruções neuronais e rastreamento anatômico; não demonstra consciência nem causalidade funcional humana. Potencial RIA: avaliar grafos multiescala contra grafo atual, H0 ausência de ganho, controle mesma base e divisão temporal, métricas Brier e custo computacional, custo baixo estimado, rollback por desativação; proposta sem teste ou compatibilidade verificada. NASA e DRYNET já registrados na edição anterior, excluídos. QuSAFE abriu inscrições em 15/12 (https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/center-of-excellence-for-collaborative-innovation-coeci/nih-nasa-qusafe-challenge/), chamada de pesquisa, não resultado experimental. Novidade global do mapa e da chamada não verificada; findings vazio por precaução. Cobertura de UAP, psi, patentes e demais agências incompleta; nenhum alerta urgente identificado na amostra, nenhuma hipótese promovida. Programa Anímico preservado. Workflow de ingestão explicitamente desativado; sem backend. Dois commits sequenciais porque o conector não retornou SHA da árvore base.",
+  "findings": []
+}
