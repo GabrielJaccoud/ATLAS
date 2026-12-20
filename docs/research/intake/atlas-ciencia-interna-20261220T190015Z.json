@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-ciencia-interna-20261220T190015Z",
+  "producer": "atlas-ciencia-interna",
+  "generated_at": "2026-12-20T19:00:15Z",
+  "report_path": "docs/research/reports/2026-12-20/atlas-ciencia-interna-20261220T190015Z.md",
+  "report": "MFC 0.8: benchmark sintético de não estacionariedade em contagens fotônicas. 2000 réplicas por condição, 1000 janelas, NumPy seed 42. Fano médio 0,999 estacionário e 2,000 alternante; rejeições 4,65% e 100%; ajuste pela taxa conhecida 5,7%. Nenhuma validação física; deduplicação global incompleta, findings vazio. Ingestão pausada.",
+  "findings": []
+}
