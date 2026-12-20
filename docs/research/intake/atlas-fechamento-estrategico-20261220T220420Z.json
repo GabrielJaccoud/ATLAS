@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-fechamento-estrategico-20261220T220420Z",
+  "producer": "atlas-fechamento-estrategico",
+  "generated_at": "2026-12-20T22:04:20Z",
+  "report_path": "docs/research/reports/2026-12-20/atlas-fechamento-estrategico-20261220T220420Z.md",
+  "report": "20/12/2026: NOAA alerta G1 para 20–21/12 (baixa confiança); Kp observado até 18 UTC de 20/12 máximo 1,67, abaixo de 5; NASA previsão de 18/12 diverge para dia 20. https://www.spaceweather.gov/news/g1-watch-20-21-december-utc-days ; https://services.swpc.noaa.gov/products/noaa-planetary-k-index.json ; https://www.nasa.gov/wp-content/uploads/2026/12/12-18-26-weather-risk-report.pdf . Reuters relata incidente marítimo no Iraque em 20/12, identidade e relação entre relatos não resolvidas; https://www.reuters.com/world/middle-east/two-oil-tankers-struck-by-drone-iraqs-basra-ports-say-sources-2026-12-20/ ; https://haberintelifi.aa.com.tr/en/middle-east/tanker-struck-by-unknown-projectile-off-iraq-s-basra-uk-maritime-agency/4165305 . Aviso UKMTO de 16/12 é antecedente, não confirmação do dia 20. Radar e Fronteira sem pares no inventário UTC de 20/12; Ciência Interna 1 e Vigilância 12 pares no snapshot 25660738ec04a8a661e33b54f03449820b7ce166. Ciência Interna reporta benchmark sintético Fano 0,999 vs 2,000, sem validação física. Sem deduplicação global ou baseline matinal; nenhum achado admitido, probabilidades não recalibradas. Ingestão pausada.",
+  "findings": []
+}
