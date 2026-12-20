@@ -1,0 +1,11 @@
+# ATLAS Vigilância Crítica — 20/12/2026 11:42 BRT
+
+Triagem pública parcial. NASA/NIH QuSAFE abriu inscrições em 15/12/2026 para pesquisa de sensores quânticos em modelos in vitro; programa anunciado, não demonstração. BAE anunciou contrato de pesquisa em sensoriamento quântico em 15/12; cobertura secundária deriva do anúncio, sem capacidade operacional comprovada. Resumo primário Inception de 18/12 esclarece estudo já sinalizado: modelos de 34 pessoas, efeitos simulados, não eficácia clínica. Nenhum achado novo globalmente deduplicado, alerta urgente ou hipótese promovida. Sem testes ou integração; ingestão externa pausada.
+
+## Fontes e limites
+- [NASA QuSAFE](https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/center-of-excellence-for-collaborative-innovation-coeci/nih-nasa-qusafe-challenge/): anúncio de 29/10, inscrições 15/12/2026 a 27/07/2027, até US$ 7,1 milhões. NIH = Institutos Nacionais de Saúde dos EUA; NASA = agência espacial dos EUA. Modelos celulares e organoides são alvos do desafio, não resultados experimentais.
+- [BAE](https://www.baesystems.com/en/article/bae-systems-awarded-quantum-sensing-research-contract-from-air-force-research-laboratory): contrato anunciado pelo fornecedor, não validação independente; cobertura de 18/12 não é confirmação independente. Sem detalhes operacionais.
+- [Inception](https://doi.org/10.1038/s43856-026-01848-4): resumo primário de artigo aceito, 13 controles, 11 pacientes minimamente conscientes, 10 em vigília não responsiva; simulação baseada em dados humanos de ressonância funcional. Não é ensaio de eficácia. Mesmo DOI da edição anterior.
+
+## RIA e pendências
+Avaliar documentalmente métricas de sensibilidade, ruído e validação independente dos sensores civis. H0: sem ganho sobre referência convencional; controle: mesma amostra e condições; métricas: erro e falsos positivos. Proposta, custo baixo para revisão, compatibilidade não verificada, rollback por descarte da proposta. Sem benchmark. Deduplicação global e inventário de módulos não concluídos. Cobertura insuficiente de UAP, propulsão, programas classificados e psi. Programa Anímico–Parapsicológico sem mudança justificada. ARQUIVO.md consultado; ingestão externa pausada. Nenhum alerta urgente na cobertura parcial.
