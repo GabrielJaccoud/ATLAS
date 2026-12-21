@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261221T184221Z",
+  "producer": "atlas-vigilancia-critica",
+  "generated_at": "2026-12-21T18:42:21Z",
+  "report_path": "docs/research/reports/2026-12-21/atlas-vigilancia-critica-20261221T184221Z.md",
+  "report": "Triagem pública parcial de 21/12/2026. Nature Communications, 13/12/2026, DOI 10.1038/s41467-026-79931-6, relata sensoriamento quântico plasmônico multipartículas e redução superior a duas ordens de magnitude no tempo de detecção de hidrogênio em laboratório. Fonte primária revisada por pares em versão antecipada, sem replicação independente verificada. URL: https://doi.org/10.1038/s41467-026-79931-6. Referência complementar de 21/12 sobre decodificação neural paralela para correção de erros quânticos identificada em https://www.nature.com/subjects/quantum-physics/emi, sem auditoria integral. RIA: avaliar detecção de sinais sob ruído contra baseline convencional, H0 ausência de ganho, controles negativos, métricas de sensibilidade, especificidade, latência e falsos positivos. Custo documental baixo, rollback ao baseline, nenhum teste próprio. Busca do DOI no branch padrão sem correspondência; deduplicação global incompleta. Nenhum alerta urgente na cobertura parcial. Programa Anímico preservado. ARQUIVO.md consultado e caminhos verificados. Arquivamento desta edição pendente, ingestão externa deliberadamente pausada.",
+  "findings": []
+}

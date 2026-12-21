@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261221T204220Z",
+  "producer": "atlas-vigilancia-critica",
+  "generated_at": "2026-12-21T20:42:20Z",
+  "report_path": "docs/research/reports/2026-12-21/atlas-vigilancia-critica-20261221T204220Z.md",
+  "report": "Triagem pública parcial em 21/12/2026. Divulgação do MIT sobre modelagem quantitativa da incerteza perceptiva auditiva: https://medicalxpress.com/news/2026-12-brain-gauges.html. Divulgação da Universidade de Cambridge sobre adaptação a extensão robótica Third Thumb: https://techxplore.com/news/2026-12-brain-robotic-thumb-instantly.html. Ambas permanecem em triagem, sem auditoria integral dos artigos primários, amostras e deduplicação global. Propostas RIA provisórias: RIA-METACAL, avaliação de calibração metacognitiva com Brier Score e dados temporalmente independentes; RIA-MODREG, avaliação de regressões durante assimilação modular. Nenhum benchmark próprio ou integração executada. Calculadora demonstrativa de Brier Score apresentada, sem homologação operacional. Busca complementar recuperou referências quânticas anteriores e anúncios públicos DARPA/NASA. Cobertura institucional e psi incompleta. Nenhum alerta urgente identificado na cobertura parcial. Nenhuma hipótese promovida. Programa Anímico preservado. Ferramentas GitHub identificadas, mas leitura e gravação não concluídas. Arquivamento pendente. Ingestão externa deliberadamente pausada.",
+  "findings": []
+}
