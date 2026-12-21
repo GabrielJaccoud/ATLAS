@@ -1,0 +1,6 @@
+# ATLAS — Vigilância Crítica
+
+Triagem pública parcial em 20/12/2026 (Brasília): republicações da comunicação quântica NASA de 18/12, mesma origem, sem evidência independente adicional; https://www.neoteo.com/en/nasa-reports-individual-photons-sent-from-aircraft-to-ground. Estudo circadiano de 19/12 já discutido: https://www.nature.com/articles/s44323-026-00124-x. Sinal para avaliação documental: metrologia quântica em microscopia eletrônica, artigo aceito de 17/12, https://doi.org/10.1038/s41534-026-01430-9; resumo insuficiente para homologar ganho instrumental. Inventário global não auditado. Cobertura DARPA, AARO, psi, patentes e biotecnologia inconclusiva. Nenhum alerta urgente na cobertura parcial, nenhuma hipótese promovida, nenhum teste ou integração. Programa Anímico preservado. Ingestão externa pausada conforme ARQUIVO.md.
+
+## RIA
+Proposta: comparar incerteza de medição com baseline clássico sob igual orçamento de observações; H0: ausência de ganho. Métrica: erro e cobertura dos intervalos. Custo documental baixo; teste físico não autorizado nem executado. Rollback: manter baseline. Glossário: metrologia = ciência da medição; H0 = hipótese nula; DOI = identificador digital. Nenhum achado homologado.
