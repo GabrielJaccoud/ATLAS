@@ -1,0 +1,8 @@
+# ATLAS Vigilância Crítica — 21/12/2026 09:42 BRT
+
+Triagem pública parcial em 21/12/2026: NSF anunciou em 07/12 intenção de selecionar sete equipes X-Labs, incluindo Lucid Matter (sensores cerebrais não invasivos) e ISSPI (imagem de fótons individuais), https://www.nsf.gov/news/nsf-announces-inaugural-x-labs-selections-focused-advancing. Comunicado da empresa https://q-cat.io/news/lucid-matter-nsf-x-labs-phase-0-award confirma intenção, não desempenho nem ensaio humano. BAE anunciou contrato de pesquisa em sensoriamento quântico em 15/12, https://www.baesystems.com/en/article/bae-systems-awarded-quantum-sensing-research-contract-from-air-force-research-laboratory; cobertura de 18/12 deriva do anúncio, não validação independente. NASA comunicação quântica já registrada. Nenhum alerta urgente na cobertura parcial; UAP, psi, biotecnologia e demais áreas não auditadas integralmente. RIA: acompanhar metrologia civil de sinais fracos, comparar sensibilidade, especificidade e estabilidade contra referência com controles negativos; H0 ausência de ganho, custo baixo para revisão documental, rollback ao baseline; nenhum teste ou módulo novo. Deduplicação global pendente, nenhum achado homologado. Programa Anímico preservado. Ingestão externa pausada.
+
+## Glossário
+NSF: Fundação Nacional de Ciência dos EUA. H0: hipótese nula. Metrologia: ciência das medições. RIA: avaliação de assimilação de capacidades.
+
+ARQUIVO.md consultado; caminhos inexistentes antes da gravação.
