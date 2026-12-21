@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261221T214220Z",
+  "producer": "atlas-vigilancia-critica",
+  "generated_at": "2026-12-21T21:42:20Z",
+  "report_path": "docs/research/reports/2026-12-21/atlas-vigilancia-critica-20261221T214220Z.md",
+  "report": "Triagem pública parcial: Antonello et al., Nature Neuroscience, 16/12/2026, https://doi.org/10.1038/s41593-026-02526-3. Teste causal generativo em três participantes saudáveis, com estímulos linguísticos gerados por modelos e ressonância funcional; 41 de 51 voxels selecionados tiveram resposta aumentada. Amostra pequena, seleção de voxels, ausência de cegamento e explicações não exclusivas limitam generalização. RIA: avaliar hipóteses concorrentes em simulações civis com verdade conhecida, baseline de análise correlacional, H0 ausência de ganho, controles negativos e dados separados; métricas de recuperação causal, falsos positivos e custo. Proposta não testada, compatibilidade pendente, rollback ao baseline. Busca DOI no branch padrão sem resultados; deduplicação global pendente, portanto referência em triagem. NASA anunciou 11 projetos conceituais em 18/12 (https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/), não demonstração de capacidade. DARPA portal recuperou anúncios anteriores; FDA propôs reforma de ensaios em 18/12 (https://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer). Metrologia e memória quântica repetidas. Cobertura UAP, IARPA, DOE, psi e propulsão incompleta. Nenhum alerta urgente na cobertura parcial; nenhuma hipótese promovida. Programa Anímico preservado. Ingestão externa pausada.",
+  "findings": []
+}
