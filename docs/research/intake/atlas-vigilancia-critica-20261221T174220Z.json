@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261221T174220Z",
+  "producer": "atlas-vigilancia-critica",
+  "generated_at": "2026-12-21T17:42:20Z",
+  "report_path": "docs/research/reports/2026-12-21/atlas-vigilancia-critica-20261221T174220Z.md",
+  "report": "Triagem pública parcial em 21/12/2026: revisão sistemática de interfaces cérebro-computador por resposta auditiva de estado estacionário, DOI 10.3389/fnins.2026.2029094, https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2026.2029094/abstract, aceita 13/12, reuniu 38 estudos; desempenho heterogêneo, predominância de participantes saudáveis e avaliações offline, pouca validação clínica. Referência retrospectiva em triagem; busca do DOI no branch padrão sem resultados, deduplicação global pendente. RIA: avaliar diferença entre desempenho offline e online em benchmarks civis, H0 ausência de diferença, controle por partições temporais e participantes, métricas erro e latência, custo baixo, rollback ao baseline; nenhum teste próprio. NASA QuSAFE https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/center-of-excellence-for-collaborative-innovation-coeci/nih-nasa-qusafe-challenge/ abriu inscrições em 15/12 para pesquisa de sensores em modelos in vitro; anúncio não demonstra desempenho. NASA comunicação quântica, DRYNET e metrologia de 21/12 repetem referências anteriores. Cobertura UAP, psi, propulsão e programas classificados incompleta. Nenhum alerta urgente identificado na cobertura parcial; nenhuma hipótese promovida. Programa Anímico preservado. ARQUIVO.md consultado; ingestão externa pausada.",
+  "findings": []
+}
