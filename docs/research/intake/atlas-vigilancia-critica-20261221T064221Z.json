@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261221T064221Z",
+  "producer": "atlas-vigilancia-critica",
+  "generated_at": "2026-12-21T06:42:21Z",
+  "report_path": "docs/research/reports/2026-12-21/atlas-vigilancia-critica-20261221T064221Z.md",
+  "report": "Triagem parcial em 21/12/2026: preprint Fast Weight External Memory (https://arxiv.org/pdf/2612.27029), indexado em 18/12, relata benchmarks computacionais de memória externa com janela fixa e recuperação de informação descartada. Resultados dos autores, sem replicação independente ou auditoria integral; novidade global não confirmada. Proposta RIA: comparar recuperação documental convencional com memória externa em corpus civil, medir precisão de recuperação, erros de atribuição, latência e memória, H0 ausência de ganho, custo baixo a médio, rollback ao método atual. NASA comunicação quântica republicada, mesma origem de 18/12. Panorama quântico de 20/12 (https://quantum.world/daily/2026-12-20) secundário, sem auditoria primária. Cobertura UAP, programas classificados, psi, biotecnologia e patentes incompleta. Nenhum alerta urgente identificado na cobertura parcial. Programa Anímico preservado; nenhuma hipótese promovida. Sem testes próprios; inventário global não auditado. Ingestão externa pausada conforme ARQUIVO.md.",
+  "findings": []
+}
