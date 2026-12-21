@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261221T054220Z",
+  "producer": "atlas-vigilancia-critica",
+  "generated_at": "2026-12-21T05:42:20Z",
+  "report_path": "docs/research/reports/2026-12-21/atlas-vigilancia-critica-20261221T054220Z.md",
+  "report": "Triagem parcial: preprint de 16/12/2026 https://arxiv.org/abs/2612.27438 relata 2420 redes neuronais simuladas e dependência da complexidade Lempel-Ziv da ordem dos neurônios; tendências topológicas perderam significância após renumeração aleatória. Não é estudo humano nem prova sobre consciência. RIA: testar invariância à permutação de rótulos em métricas de grafos civis, H0 invariância, controle com grafos idênticos renumerados, medir variação e falsos positivos; custo baixo, rollback ao método anterior, baseline real não auditado, sem teste. Nature Neuroscience 16/12 https://doi.org/10.1038/s41593-026-02526-3 confirma fonte primária do teste causal generativo já sinalizado; NASA comunicação quântica republicada, mesma origem. DARPA QBI https://www.darpa.mil/research/programs/quantum-benchmarking-initiative lista estágio de avaliação, não capacidade comprovada. Busca do identificador arXiv no ramo padrão sem resultados; deduplicação global não confirmada. Cobertura UAP, psi, biotecnologia, patentes e demais órgãos incompleta. Nenhum alerta urgente identificado na cobertura parcial. Programa Anímico preservado; nenhuma hipótese promovida. Ingestão externa pausada.",
+  "findings": []
+}
