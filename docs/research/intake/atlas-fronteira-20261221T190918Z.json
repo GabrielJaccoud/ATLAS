@@ -1,0 +1,122 @@
+{
+  "batch_id": "atlas-fronteira-20261221T190918Z",
+  "producer": "atlas-fronteira",
+  "generated_at": "2026-12-21T19:09:18Z",
+  "report_path": "docs/research/reports/2026-12-21/atlas-fronteira-20261221T190918Z.md",
+  "report": "Pesquisa documental parcial sobre incerteza decisoria, exploracao adaptativa, validacao metodologica, neuroinformatica e tecnologias governamentais. Modelo experimental de valor esperado da informacao apresentado e verificado analiticamente. Deduplicacao global e arquivamento pendentes. Ingestao externa deliberadamente pausada.",
+  "findings": [
+    {
+      "source_id": "10.1038/s42256-026-01340-7",
+      "title": "Interpretable attribution of decision-relevant uncertainty in AI",
+      "summary": "Metodo computacional para identificar componentes da incerteza relevantes para decisoes.",
+      "source_url": "https://doi.org/10.1038/s42256-026-01340-7",
+      "published_at": "2026-12-02",
+      "source_type": "scientific_paper",
+      "ministry_id": "research_evolution",
+      "hypothesis_ids": [],
+      "tags": [
+        "uncertainty",
+        "decision_theory",
+        "research_orchestrator"
+      ],
+      "confidence": 0.85,
+      "priority": 0.98,
+      "evidence_class": "primary_source",
+      "what_happened": "Publicacao de metodo de atribuicao de incerteza decisoria.",
+      "background": "Quantificar incerteza total nao identifica necessariamente suas causas relevantes.",
+      "why_it_matters": "Permite priorizar lacunas que influenciam decisoes.",
+      "implications": "Candidato a mecanismo adaptativo de selecao de pesquisas.",
+      "glossary": {
+        "decision_relevant_uncertainty": "Incerteza que influencia uma decisao"
+      },
+      "recommended_action": "Comparar selecao de pesquisas por valor informacional contra baseline convencional.",
+      "limits": "Sem reproducao independente ou validacao no ATLAS."
+    },
+    {
+      "source_id": "arXiv:2612.18362",
+      "title": "Language Models Monitor but Avoid Epistemic Uncertainty Mediated by Instruction",
+      "summary": "Experimentos computacionais investigam comportamento exploratorio de modelos de linguagem diante de incertezas.",
+      "source_url": "https://arxiv.org/abs/2612.18362",
+      "published_at": "2026-12-11",
+      "source_type": "scientific_paper",
+      "ministry_id": "research_evolution",
+      "hypothesis_ids": [],
+      "tags": [
+        "epistemic_uncertainty",
+        "active_learning",
+        "exploration",
+        "preprint"
+      ],
+      "confidence": 0.75,
+      "priority": 0.95,
+      "evidence_class": "primary_source",
+      "what_happened": "Investigacao da tendencia de modelos de linguagem a evitar incertezas.",
+      "background": "Exploracao ativa pode melhorar aprendizagem e adaptacao.",
+      "why_it_matters": "Agentes podem deixar de investigar lacunas relevantes.",
+      "implications": "Avaliar politicas de exploracao adaptativa.",
+      "glossary": {
+        "epistemic_uncertainty": "Incerteza por conhecimento insuficiente"
+      },
+      "recommended_action": "Comparar estrategias exploratorias com politicas convencionais em ambientes sinteticos controlados.",
+      "limits": "Preprint; resultados restritos aos modelos e tarefas avaliados."
+    },
+    {
+      "source_id": "arXiv:2612.23737",
+      "title": "DeCaF: Decoder-Calibrated Flow Matching Preserves Stimulus Information in Synthetic Visual EEG",
+      "summary": "Geracao computacional de sinais EEG sinteticos orientada pela preservacao de informacao sobre estimulos.",
+      "source_url": "https://arxiv.org/abs/2612.23737",
+      "published_at": "2026-12-15",
+      "source_type": "scientific_paper",
+      "ministry_id": "research_evolution",
+      "hypothesis_ids": [],
+      "tags": [
+        "neuroscience",
+        "eeg",
+        "synthetic_data",
+        "information_preservation",
+        "preprint"
+      ],
+      "confidence": 0.76,
+      "priority": 0.89,
+      "evidence_class": "primary_source",
+      "what_happened": "Proposta de geracao sintetica calibrada por decodificacao.",
+      "background": "Semelhanca estatistica nao garante preservacao de informacao funcional.",
+      "why_it_matters": "Melhora criterios de avaliacao de simuladores.",
+      "implications": "Avaliar dados sinteticos pela informacao recuperavel.",
+      "glossary": {
+        "EEG": "Eletroencefalografia",
+        "DeCaF": "Decoder-Calibrated Flow Matching"
+      },
+      "recommended_action": "Comparar desempenho em dados reais apos treinamento com dados sinteticos.",
+      "limits": "Registros humanos preexistentes e experimentos computacionais; sem validacao clinica nesta edicao."
+    },
+    {
+      "source_id": "arXiv:2612.12111",
+      "title": "Uncertainty or Learned Correlation? Training-Specific Feature Associations Shape Predicted Uncertainty",
+      "summary": "Investigacao de associacoes aprendidas que podem distorcer estimativas de incerteza.",
+      "source_url": "https://arxiv.org/abs/2612.12111",
+      "published_at": "2026-12-07",
+      "source_type": "scientific_paper",
+      "ministry_id": "research_evolution",
+      "hypothesis_ids": [],
+      "tags": [
+        "uncertainty_calibration",
+        "metrology",
+        "generalization",
+        "preprint"
+      ],
+      "confidence": 0.77,
+      "priority": 0.93,
+      "evidence_class": "primary_source",
+      "what_happened": "Estudo sobre dependencia das estimativas de incerteza em relacao aos dados de treinamento.",
+      "background": "Modelos podem aprender correlacoes que nao generalizam.",
+      "why_it_matters": "Confianca artificial pode ser confundida com evidencia real.",
+      "implications": "Candidato a auditoria de calibracao e robustez.",
+      "glossary": {
+        "calibration": "Correspondencia entre probabilidades previstas e frequencias observadas"
+      },
+      "recommended_action": "Testar calibracao sob mudancas controladas de distribuicao.",
+      "limits": "Preprint; sem benchmark operacional no ATLAS."
+    }
+  ]
+}

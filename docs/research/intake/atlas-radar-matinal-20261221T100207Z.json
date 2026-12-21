@@ -1,0 +1,44 @@
+{
+  "batch_id": "atlas-radar-matinal-20261221T100207Z",
+  "producer": "ATLAS Radar Matinal",
+  "generated_at": "2026-12-21T10:02:07Z",
+  "report_path": "docs/research/reports/2026-12-21/atlas-radar-matinal-20261221T100207Z.md",
+  "report": "Radar Matinal de 21/12/2026. Atualização do risco energético no Oriente Médio e projeções de emissão mundial de títulos para 2027. Fontes: https://www.reuters.com/business/energy/oil-prices-rise-supply-worries-stoked-by-middle-east-attacks-2026-12-21/ e https://www.reuters.com/business/finance/another-record-wave-borrowing-could-shake-global-markets-2027-2026-12-21/. Monitoramento geomagnético G1 sem confirmação instrumental da janela completa. Fonte: https://www.spaceweather.gov/news/g1-watch-20-21-december-utc-days. Recuperado artigo científico primário sobre rigidez e geometria de organoides humanos. Protocolo RIA-GEOMETRY-ORGANIZATION-01 aprofundado, sem execução experimental por falta de dados brutos. Proposta RIA-EVIDENCE-DEPENDENCE-01 com calculadora conceitual de quantidade efetiva de observações: N/(1+(N-1)*rho). Verificação analítica de casos-limite, sem benchmark histórico ou validação operacional. Conector GitHub respondeu à leitura de docs/research/ARQUIVO.md. SHA do blob consultado: 1278e2f241e166e531ef36773d7cf01848db666d. Caminhos previstos para o relatório e JSON desta edição retornaram 404 na consulta prévia. Gravação não concluída. Deduplicação global pendente. Ingestão externa deliberadamente suspensa. Nenhuma alteração em Render, API, site, aplicativo ou permissões.",
+  "findings": [
+    {
+      "source_id": "10.1038/s41467-026-80074-x",
+      "title": "Stiffness and geometry couple elongation and patterning in human neuroepithelial organoids",
+      "summary": "Estudo experimental em organoides neuroepiteliais derivados de células-tronco pluripotentes humanas. O resumo relata que maior rigidez do substrato intensifica a resposta à sinalização Wnt, favorecendo identidade progenitora neuromesodérmica e alongamento dos organoides. Dados brutos não analisados. Não constitui demonstração de causalidade universal entre escalas.",
+      "source_url": "https://www.nature.com/articles/s41467-026-80074-x",
+      "published_at": "2026-12-16",
+      "source_type": "scientific_paper",
+      "ministry_id": "research_evolution",
+      "hypothesis_ids": [],
+      "tags": [
+        "neuroscience",
+        "organoids",
+        "mechanobiology",
+        "geometry",
+        "Wnt",
+        "morphogenesis",
+        "multiscale",
+        "deduplication_pending"
+      ],
+      "confidence": 0.85,
+      "priority": 0.9,
+      "evidence_class": "primary_source",
+      "what_happened": "Recuperação do artigo primário revisado por pares, publicado antecipadamente em Nature Communications.",
+      "background": "A influência de propriedades físicas sobre a diferenciação celular já é estudada pela mecanobiologia. A edição anterior havia identificado divulgação secundária sem recuperar o artigo primário.",
+      "why_it_matters": "Permite formular testes sobre o valor preditivo de propriedades geométricas e mecânicas em sistemas biológicos.",
+      "implications": "Candidato a fundamentar modelos computacionais que integrem geometria, condições físicas e sinalização bioquímica, sem generalização automática para outros domínios.",
+      "glossary": {
+        "Wnt": "Família de vias de sinalização celular envolvidas no desenvolvimento.",
+        "organoide": "Modelo tridimensional de tecido cultivado em laboratório.",
+        "mecanobiologia": "Estudo da influência de propriedades e forças físicas na biologia.",
+        "neuroepitélio": "Tecido precursor de estruturas do sistema nervoso."
+      },
+      "recommended_action": "Recuperar dados suplementares e medições individuais de rigidez, geometria, atividade Wnt, identidade celular, alongamento e lotes. Avaliar ganho preditivo incremental com validação cruzada por lote. Verificar DOI contra o inventário global antes da assimilação.",
+      "limits": "Experimento in vitro. Não é ensaio clínico. A análise desta edição baseia-se no resumo primário recuperado. Métodos completos e dados brutos ainda não foram avaliados. Motor ASAS/ZAZA não executado. Confiança e prioridade são avaliações heurísticas."
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-ciencia-interna-20261221T184450Z",
+  "producer": "atlas-ciencia-interna",
+  "generated_at": "2026-12-21T18:44:50Z",
+  "report_path": "docs/research/reports/2026-12-21/atlas-ciencia-interna-20261221T184450Z.md",
+  "report": "MFC 0.9: formalização da proveniência óptica, identificação de fontes, atenuação, variáveis latentes e comunicação funcional. Três referências científicas consultadas. Modelo analítico exploratório desenvolvido. Dois candidatos RIA: identificação de proveniência e correlação fotônica. Benchmark completo, deduplicação global e arquivamento pendentes. Nenhuma validação instrumental. Pesos ontológicos inalterados. Ingestão operacional pausada.",
+  "findings": []
+}
