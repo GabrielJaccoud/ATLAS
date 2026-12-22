@@ -1,0 +1,5 @@
+# ATLAS — Vigilância Crítica
+
+Triagem pública parcial de 22/12/2026: preprint medRxiv publicado em 21/12, DOI 10.64898/2026.12.18.26370833, propõe interface cerebral com geração de código e confirmação separada. Avaliação de decodificadores separadamente: registros humanos existentes de um participante para imaginação motora e sinais simulados para fala imaginada. Sistema completo não validado em usuários. https://doi.org/10.64898/2026.12.18.26370833. Pesquisa de fronteira, sem revisão por pares. NASA e sinais quânticos já relatados, não repetidos. Deduplicação global incompleta; nenhum achado promovido. Proposta RIA: comparar aprovação explícita separada da geração contra fluxo atual, com taxa de ações indevidas e latência, em simulação isolada; H0 ausência de ganho, rollback retorno ao fluxo anterior. Nenhum teste executado. Demais áreas com cobertura incompleta; Programa Anímico preservado. Ingestão externa pausada conforme ARQUIVO.md.
+
+Glossário: interface cérebro-computador: tradução de sinais neurais em comandos; preprint: artigo anterior à revisão por pares; H0: hipótese nula.
