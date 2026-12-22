@@ -1,0 +1,38 @@
+{
+  "batch_id": "atlas-fronteira-20261222T184143Z",
+  "producer": "atlas-fronteira",
+  "generated_at": "2026-12-22T18:41:43Z",
+  "report_path": "docs/research/reports/2026-12-22/atlas-fronteira-20261222T184143Z.md",
+  "report": "Triagem parcial de fontes públicas. Preprint Agent-Agnostic Inference verificado; MIT reporta estudo humano de confiança auditiva em 21/12; NASA reporta testes iniciais de propulsão convencional em 21/12. Monitoramento UAP sem nova capacidade extraordinária demonstrada. Backlog consultado; deduplicação global incompleta. Ingestão pausada.",
+  "findings": [
+    {
+      "source_id": "arXiv:2612.30056",
+      "title": "Agent-Agnostic Inference",
+      "summary": "Preprint propõe repetir a investigação inteira sob atribuições aleatórias compatíveis com o desenho experimental; relata 10,6% de p-valores nominais abaixo de 0,05 em experimento nulo com dados de ensaio de 6.030 pacientes.",
+      "source_url": "https://arxiv.org/abs/2612.30056",
+      "published_at": "2026-12-18",
+      "source_type": "scientific_paper",
+      "ministry_id": "research_evolution",
+      "hypothesis_ids": [],
+      "tags": [
+        "randomization",
+        "knowledge_gate",
+        "bias_power",
+        "preprint"
+      ],
+      "confidence": 0.85,
+      "priority": 0.95,
+      "evidence_class": "primary_source",
+      "what_happened": "Método de inferência robusta à seleção adaptativa de análises por agentes.",
+      "background": "Testar várias análises e escolher a mais favorável infla falsos positivos.",
+      "why_it_matters": "Permite avaliar a investigação inteira, não apenas o teste final.",
+      "implications": "Extensão candidata de knowledge_gate e bias_power, sem novo módulo.",
+      "glossary": {
+        "H0": "hipótese nula",
+        "p-valor": "probabilidade de resultado tão extremo sob H0 e desenho especificado"
+      },
+      "recommended_action": "Benchmark offline com permutações válidas, escore pré-especificado e dados reservados.",
+      "limits": "Preprint; análise secundária de dados de ensaio humano, não intervenção nova. Garantia condicionada ao desenho e hipótese; novidade global não verificada."
+    }
+  ]
+}
