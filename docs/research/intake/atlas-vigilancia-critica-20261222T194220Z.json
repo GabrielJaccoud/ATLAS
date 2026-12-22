@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261222T194220Z",
+  "producer": "atlas-vigilancia-critica",
+  "generated_at": "2026-12-22T19:42:20Z",
+  "report_path": "docs/research/reports/2026-12-22/atlas-vigilancia-critica-20261222T194220Z.md",
+  "report": "Consulta pública parcial sobre computação quântica e avaliação tecnológica. Programa QBI da DARPA revisitado: https://www.darpa.mil/research/programs/quantum-benchmarking-initiative/. Consulta de 08/12/2026 sobre aplicações quânticas com prazo em 08/02/2027. Projeção corporativa da IBM de 10/12/2026 sobre potencial anual de receita de US$ 30 bilhões em uma década: https://newsroom.ibm.com/2026-12-10-ibm-showcases-scale-of-its-quantum-business-projects-annual-revenue-potential-of-30-billion-within-a-decade. Projeção não equivale a capacidade demonstrada. Proposta conceitual de avaliação de utilidade líquida, sem benchmark ou integração. Nenhuma hipótese promovida. Programa Anímico preservado. Cobertura temática parcial e deduplicação global incompleta. Ferramentas GitHub identificadas, mas leitura e gravação não concluídas. Nenhum SHA confirmado. Ingestão externa deliberadamente suspensa.",
+  "findings": []
+}

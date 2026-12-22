@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261222T184220Z",
+  "producer": "atlas-vigilancia-critica",
+  "generated_at": "2026-12-22T18:42:20Z",
+  "report_path": "docs/research/reports/2026-12-22/atlas-vigilancia-critica-20261222T184220Z.md",
+  "report": "Triagem pública parcial de 22/12/2026. Três sinais selecionados a partir de divulgações científicas: decodificação paralela de erros quânticos, https://doi.org/10.1038/s42256-026-01337-2; diferenciação óptica de aminoácidos individuais, https://doi.org/10.1038/s41565-026-02364-1; reconciliação de discrepâncias de medições astronômicas por variações de temperatura, https://doi.org/10.3847/1538-4357/aebb20. Publicações datadas de 21/12/2026. Auditoria primária integral pendente. Propostas metodológicas de consistência paralela e reconciliação causal, sem testes ou ganhos demonstrados. Nenhum alerta urgente qualificado. Nenhuma hipótese promovida. Programa Anímico preservado. Deduplicação global incompleta. Arquivamento GitHub não concluído. Nenhum SHA confirmado. Ingestão externa deliberadamente suspensa.",
+  "findings": []
+}
