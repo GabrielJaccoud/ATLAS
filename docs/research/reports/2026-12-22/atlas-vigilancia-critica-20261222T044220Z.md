@@ -1,0 +1,5 @@
+# ATLAS Vigilância Crítica — 22/12/2026
+
+Triagem pública parcial: divulgação do MIT de 21/12/2026 (https://medicalxpress.com/news/2026-12-brain-gauges.html), DOI 10.1038/s41562-026-02624-z, descreve comparação de modelos probabilísticos com voluntários humanos em tarefas auditivas. Artigo primário inacessível; tamanho amostral, controles e métricas não auditados. Candidato apenas à avaliação RIA: comparar calibração probabilística atual com previsão distributiva em dados históricos separados temporalmente, usando Brier e log loss; H0: ausência de ganho; custo baixo estimado, rollback por desativação do módulo; nenhum teste realizado. NASA e metrologia quântica já sinalizadas anteriormente. Busca DARPA e neurociência sem outro sinal urgente qualificado; cobertura institucional e deduplicação global incompletas. Programa Anímico preservado sem promoção. Ingestão deliberadamente pausada, conforme workflow consultado.
+
+Glossário: MIT — Massachusetts Institute of Technology; DOI — identificador digital de objeto; H0 — hipótese nula; Brier — erro quadrático de probabilidades; log loss — perda logarítmica. Nenhuma hipótese promovida. Arquivamento sem backend.
