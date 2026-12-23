@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261223T124221Z",
+  "producer": "atlas-vigilancia-critica",
+  "generated_at": "2026-12-23T12:42:21Z",
+  "report_path": "docs/research/reports/2026-12-23/atlas-vigilancia-critica-20261223T124221Z.md",
+  "report": "Triagem pública parcial em 23/12/2026. Programa Firefox DARPA-PS-26-137: registro óptico não invasivo de sinais neurais humanos reportado institucionalmente, com metas posteriores de desenvolvimento. Fonte documental: https://www.govchime.com/opportunities/darpa-ps-26-137-firefox. Dados experimentais completos e replicação independente não examinados. Programa Altered B: apresentação em 16/12/2026 sobre altermagnetismo e aplicações computacionais, fonte https://nationalsecurity.wisc.edu/event/darpa-altered-b-proposers-day/. Pesquisa de fronteira, sem superioridade operacional demonstrada nesta triagem. QBI revisitada, com linha de verificação independente em https://www.darpa.mil/research/opportunities/hr001124S0028. Proposta RIA-INDEPENDENT-VALIDATION-001: avaliação independente de capacidades, controle vigente, hipótese nula sem ganho, métricas de calibração, falsos positivos e replicabilidade, rollback por desativação. Nenhum teste executado. Nenhum alerta urgente qualificado ou hipótese promovida. Programa Anímico preservado. Cobertura complementar insuficiente. Deduplicação global pendente. Conector GitHub identificado, mas leitura do ARQUIVO.md, gravação e verificação remota não concluídas. Ingestão externa deliberadamente pausada.",
+  "findings": []
+}

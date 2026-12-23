@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261223T034222Z",
+  "producer": "atlas-vigilancia-critica",
+  "generated_at": "2026-12-23T03:42:22Z",
+  "report_path": "docs/research/reports/2026-12-23/atlas-vigilancia-critica-20261223T034222Z.md",
+  "report": "Nova triagem pública parcial realizada. Reconfirmados registros anteriores sobre aquisição da Rydberg Technologies pela Infleqtion e demonstração de comunicação quântica da NASA. Documentação oficial DARPA QBI confirma prazo de 30/12/2026 para DARPA-SN-27-14, anúncio original de 28/10/2026, disponível em https://www.darpa.mil/research/programs/quantum-benchmarking-initiative. Nenhum novo achado científico qualificado ou alerta urgente. Deduplicação local por comparação com edições anteriores; deduplicação global pendente. Programa Anímico preservado. Cobertura científica parcial. Nenhuma hipótese promovida, nenhum teste ou integração realizados. Operações necessárias do conector GitHub não localizadas nesta tentativa. Arquivamento pendente, sem SHA verificado. Ingestão externa deliberadamente pausada.",
+  "findings": []
+}

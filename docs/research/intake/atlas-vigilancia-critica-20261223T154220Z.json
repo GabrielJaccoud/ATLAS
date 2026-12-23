@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261223T154220Z",
+  "producer": "atlas-vigilancia-critica",
+  "generated_at": "2026-12-23T15:42:20Z",
+  "report_path": "docs/research/reports/2026-12-23/atlas-vigilancia-critica-20261223T154220Z.md",
+  "report": "Triagem pública parcial em 23/12/2026. Science Tokyo divulgou pesquisa sobre sensores quânticos de diamante para atividade cerebral em 18/12: https://www.isct.ac.jp/en/news/bkc933reb42s. Artigo experimental original pendente. Nature Communications publicou em 10/12 estudo de inferência intracraniana por EEG superficial, com 20 pacientes e 1918 contatos intracranianos: https://doi.org/10.1038/s41467-026-80628-z. Science Advances publicou em 16/12 estudo sobre padrões associados ao locus coeruleus durante sono, anestesia e vigília, com experimentação animal e observação humana: https://doi.org/10.1126/sciadv.aef8321. Google anunciou em 15/12 sete projetos REPLIQA: https://blog.google/innovation-and-ai/models-and-research/quantum-computing/first-research-projects-selected-repliqa/. Nenhuma dessas evidências demonstra consciência não local ou comunicação cognitiva por biofótons. RIA-LATENT-STATE-001: proposta de inferência de estados latentes, controle vigente, hipótese nula sem ganho, benchmark histórico fora da amostra, métricas Brier e calibração, custo baixo estimado e rollback por desativação. Simulador bayesiano conceitual apresentado, sem validação operacional. Nenhum alerta urgente qualificado ou hipótese promovida. Programa Anímico preservado. Cobertura complementar insuficiente. Deduplicação global pendente. Ferramentas GitHub identificadas, mas leitura do ARQUIVO.md, gravação, SHA e workflow não concluídos. Ingestão externa deliberadamente pausada.",
+  "findings": []
+}

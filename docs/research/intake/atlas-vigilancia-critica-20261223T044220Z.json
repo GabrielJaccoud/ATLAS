@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261223T044220Z",
+  "producer": "atlas-vigilancia-critica",
+  "generated_at": "2026-12-23T04:42:20Z",
+  "report_path": "docs/research/reports/2026-12-23/atlas-vigilancia-critica-20261223T044220Z.md",
+  "report": "Triagem pública parcial com três sinais documentais primários. ARPA-H COSMOS, 10/12/2026: seleção de equipes para investigar efeitos da microgravidade no envelhecimento de tecidos humanos, sem resultados clínicos demonstrados. Fonte: https://arpa-h.gov/news-and-events/arpa-h-cosmos-initiative-launches-single-largest-human-tissue-experiment-outer. NASA Dragonfly, 18/12/2026: divulgação da integração do espectrômetro DraGNS realizada em novembro, sem descoberta de vida extraterrestre. Fonte: https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/. NASA GDC, 08/12/2026: seleção de fornecedores para missão de monitoramento da meteorologia espacial. Fonte: https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/. Proposta RIA: avaliar modelagem causal ambiental mediante benchmark histórico, controle vigente, calibração e falsos alertas, com rollback por desativação. Nenhum ganho demonstrado. Nenhum alerta urgente ou hipótese promovida. Programa Anímico preservado. GitHub acessível e ARQUIVO.md efetivamente consultado. Deduplicação global e gravação dos arquivos não concluídas. Ingestão externa deliberadamente pausada.",
+  "findings": []
+}

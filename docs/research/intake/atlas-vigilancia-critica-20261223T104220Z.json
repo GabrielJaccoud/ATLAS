@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261223T104220Z",
+  "producer": "atlas-vigilancia-critica",
+  "generated_at": "2026-12-23T10:42:20Z",
+  "report_path": "docs/research/reports/2026-12-23/atlas-vigilancia-critica-20261223T104220Z.md",
+  "report": "Triagem pública parcial em 23/12/2026. Comunicação quântica aérea da NASA divulgada em 21/12 por fonte secundária: https://www.executivegov.com/articles/nasa-first-quantum-communications-flight-test. Transmissão de fótons individuais reportada; distribuição de emaranhamento prevista para etapa posterior. Fonte primária ainda não examinada. DARPA QBI revisitada em https://www.darpa.mil/research/programs/quantum-benchmarking-initiative/; programa conhecido, com consulta sobre aplicações comerciais publicada em 08/12/2026. Aquisição proposta da Rydberg Technologies pela Infleqtion, anunciada em 22/12, tratada como duplicata: https://infleqtion.com/newsroom/announcements/infleqtion-to-acquire-rydberg-technologies/. RIA: proposta conceitual de avaliação de valor tecnológico líquido, considerando benefício, custo e risco; controle vigente, hipótese nula sem ganho, benchmark histórico recomendado, rollback por desativação. Nenhum teste executado. Nenhum alerta urgente qualificado ou hipótese promovida. Programa Anímico preservado. Cobertura complementar insuficiente. GitHub acessível e ARQUIVO.md consultado efetivamente; gravação, deduplicação global e verificação do workflow pendentes. Ingestão externa deliberadamente pausada.",
+  "findings": []
+}

@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261223T014221Z",
+  "producer": "atlas-vigilancia-critica",
+  "generated_at": "2026-12-23T01:42:21Z",
+  "report_path": "docs/research/reports/2026-12-23/atlas-vigilancia-critica-20261223T014221Z.md",
+  "report": "Triagem documental parcial da Quantum Benchmarking Initiative da DARPA. Fonte institucional: https://www.darpa.mil/research/programs/quantum-benchmarking-initiative/. Apresentação metodológica de 08/10/2026: https://www.youtube.com/watch?v=Q3Up6FgIhqg. O programa investiga a viabilidade industrial e econômica da computação quântica até 2033, sem demonstrar que o objetivo foi alcançado. Proposta RIA conceitual: avaliar utilidade operacional liquida U=B-C-R, mediante benchmark histórico, controle vigente, calibração e análise de custos e riscos. Simulador ilustrativo v0.1, sem validação experimental. Nenhum alerta urgente qualificado ou hipótese promovida. Programa Anímico preservado. Cobertura científica parcial. Deduplicação global, consulta ao ARQUIVO.md e arquivamento GitHub pendentes. Nenhuma ingestão externa ou integração operacional realizada.",
+  "findings": []
+}

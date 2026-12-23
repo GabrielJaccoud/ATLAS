@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261223T114220Z",
+  "producer": "atlas-vigilancia-critica",
+  "generated_at": "2026-12-23T11:42:20Z",
+  "report_path": "docs/research/reports/2026-12-23/atlas-vigilancia-critica-20261223T114220Z.md",
+  "report": "Triagem pública parcial em 23/12/2026. Requalificação documental do programa QUARC mediante consulta à publicação primária da NASA de 18/12/2026: https://www.nasa.gov/aeronautics/quantum-communications-first/. Primeira campanha concluída em dezembro, com transmissão de fótons individuais entre aeronave e estação terrestre. Distribuição de emaranhamento e interconexão de redes permanecem objetivos futuros. Divulgação secundária de 21/12 deriva da mesma origem experimental. RIA-EVIDENCE-DEPENDENCY-001: proposta de avaliação da dependência entre evidências, com benchmark histórico e sintético, controle vigente, hipótese nula sem ganho, métricas Brier Score e calibração, rollback por desativação. Modelo ilustrativo de tamanho efetivo N/(1+(N-1)*rho), não validado para o ATLAS. Nenhum alerta urgente qualificado ou hipótese promovida. Programa Anímico preservado. Cobertura complementar insuficiente. ARQUIVO.md consultado com sucesso. Deduplicação global, gravação remota e verificação do workflow pendentes. Ingestão externa deliberadamente pausada.",
+  "findings": []
+}

@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261223T064220Z",
+  "producer": "atlas-vigilancia-critica",
+  "generated_at": "2026-12-23T06:42:20Z",
+  "report_path": "docs/research/reports/2026-12-23/atlas-vigilancia-critica-20261223T064220Z.md",
+  "report": "Triagem pública parcial. DARPA AMCOM-DI, identificador DPA27BZ02-DV002, oportunidade aberta em 02/12/2026, encerramento previsto em 06/01/2027. Pesquisa proposta em inteligência artificial metacognitiva, rastreabilidade e inferência causal, sem desempenho experimental demonstrado. Fontes: https://www.darpa.mil/research/programs/mad-bias e https://www.sbir.gov/topics/13078. Dois sinais preliminares de computação quântica identificados em fonte secundária de 22/12/2026, sem apuração dos artigos originais. Portfólio institucional IARPA consultado em https://www.iarpa.gov/research-programs e https://www.iarpa.gov/engage-with-us/open-r-d-opportunities. Proposta RIA-METACOG-001: avaliar calibração metacognitiva em aplicações civis mediante benchmark histórico, Brier Score e controle vigente. Proposta não testada. Nenhum alerta urgente qualificado ou hipótese promovida. Programa Anímico preservado. GitHub acessível, ARQUIVO.md consultado, commit anterior confirmado e caminhos atuais verificados como inexistentes. Gravação desta edição e deduplicação global pendentes. Ingestão externa deliberadamente pausada.",
+  "findings": []
+}

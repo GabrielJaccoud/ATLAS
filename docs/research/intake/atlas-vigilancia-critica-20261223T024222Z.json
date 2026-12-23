@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261223T024222Z",
+  "producer": "atlas-vigilancia-critica",
+  "generated_at": "2026-12-23T02:42:22Z",
+  "report_path": "docs/research/reports/2026-12-23/atlas-vigilancia-critica-20261223T024222Z.md",
+  "report": "Triagem pública parcial. Comunicação quântica NASA: demonstração instrumental reportada em 18/12/2026 e cobertura em 21/12/2026, envolvendo transmissão de fótons individuais entre aeronave e estação terrestre. Fonte: https://www.executivegov.com/articles/nasa-first-quantum-communications-flight-test. Documento institucional original ainda não validado diretamente. Sensoriamento quântico: localizado comunicado corporativo primário de 22/12/2026 em https://infleqtion.com/newsroom/announcements/infleqtion-to-acquire-rydberg-technologies/, complementando registro anterior sem constituir nova descoberta ou validação independente de desempenho. QBI reencontrada sem mudança material. Proposta RIA: avaliar robustez informacional diante de ruído e dados ausentes, com controle vigente, métricas de calibração e erro, custo baixo estimado e rollback por desativação. Proposta não testada. Nenhum alerta urgente qualificado, nenhuma hipótese promovida. Programa Anímico preservado. Cobertura parcial. Deduplicação global, consulta ao ARQUIVO.md e arquivamento GitHub pendentes. Ingestão externa deliberadamente pausada.",
+  "findings": []
+}
