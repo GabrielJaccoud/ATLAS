@@ -231,6 +231,9 @@ class IntegratedOrganism:
         self.estimators = {mode: FusionMemory(mode, self.reliability, config.regime) for mode in MODES}
         self.trace = []
 
+    def _control_posterior(self, forecasts, observations):
+        return forecasts["embodied"]
+
     def step(self):
         if len(self.trace) >= self.c.steps:
             raise RuntimeError("Configured experiment already complete")
@@ -256,7 +259,7 @@ class IntegratedOrganism:
         gate = clamp(.8 + .35*(previous.get("energy", .4)-.3)
                      + .25*previous.get("attention_access", 0), .6, 1.)
         forecasts = {name: model.update(observations, gate) for name, model in self.estimators.items()}
-        p = forecasts["embodied"]
+        p = self._control_posterior(forecasts, observations)
         confidence = 2*abs(p-.5)
         # No score/ground truth reaches the biological or latent subsystem.
         self.aggregate.organism.c = replace(self.aggregate.organism.c,
