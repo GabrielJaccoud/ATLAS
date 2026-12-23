@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ATLAS NEXUS — Laboratório de hipóteses</title>
+<style>
+:root{color-scheme:dark;--bg:#0b121c;--panel:#141f2c;--line:#2c3b4c;--muted:#a6b6c7;--gold:#e3bd80;--teal:#63dfc5;--ink:#eef5ff;--warn:#f5c779}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,sans-serif}main{max-width:1260px;margin:auto;padding:26px 24px 60px}header{border-bottom:1px solid var(--line);padding:23px 0 26px;display:flex;justify-content:space-between;gap:20px;align-items:flex-end;flex-wrap:wrap}.brand{letter-spacing:.26em;color:var(--gold);font-size:12px;font-weight:800}h1{font-size:clamp(34px,6vw,64px);line-height:1.04;margin:8px 0 10px;letter-spacing:-.04em;font-weight:650}h2{font-size:22px;line-height:1.25;margin:0 0 10px;letter-spacing:-.02em}h3{font-size:16px;margin:0 0 8px}p{margin:4px 0 12px;color:var(--muted)}small,.muted{color:var(--muted)}.pill{padding:5px 10px;border:1px solid var(--line);border-radius:20px;color:var(--teal);font-size:12px;white-space:nowrap}.toolbar{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0}button,select,input,textarea{font:inherit;color:var(--ink);border:1px solid var(--line);background:#0b141e;border-radius:7px;padding:9px 11px}button{cursor:pointer;font-weight:650}button.primary{background:var(--gold);color:#14202d;border-color:var(--gold)}button:hover{border-color:var(--teal)}button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--teal);outline-offset:2px}button:disabled{opacity:.5;cursor:not-allowed}input[type=range]{width:100%;accent-color:var(--teal)}input[type=checkbox]{accent-color:var(--teal)}input[type=number]{width:95px;max-width:100%}input[type=text],textarea{width:100%}label{display:block;color:var(--muted);font-size:13px;font-weight:600}label input,label select,label textarea{display:block;width:100%;margin-top:5px}textarea{min-height:80px;resize:vertical}.panel{min-width:0;background:var(--panel);border:1px solid var(--line);padding:21px;border-radius:14px;margin:15px 0}.cols{display:grid;grid-template-columns:1.15fr .85fr;gap:16px;align-items:start}.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.metric{background:#0d1722;border:1px solid var(--line);border-radius:10px;padding:13px 14px}.metric b{display:block;font-size:26px;font-weight:650;color:var(--teal);font-variant-numeric:tabular-nums}.scroll{overflow:auto;max-width:100%}table{border-collapse:collapse;width:100%;font-size:13px}th,td{padding:9px 7px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}th{color:var(--muted);font-weight:600}td input[type=text]{min-width:126px}td input[type=number]{width:82px}td textarea{min-width:155px;height:55px;min-height:55px}td button{padding:6px 9px}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.danger{color:#ffd0a5}.banner{border:1px solid #756345;border-radius:10px;padding:13px 15px;background:#302820;color:#f3d6a7;margin:14px 0}.good{color:var(--teal)}.bar{background:#344151;border-radius:5px;height:11px;overflow:hidden;margin:4px 0}.bar span{display:block;height:100%;background:var(--teal)}.bar.prior span{background:#8b98aa}.pair{border-bottom:1px solid var(--line);padding:10px 0}.right{text-align:right}.row{display:flex;justify-content:space-between;align-items:center;gap:8px}.hide{display:none!important}footer{margin-top:24px;color:var(--muted);font-size:13px}a{color:var(--teal)}details summary{cursor:pointer;color:var(--gold);font-weight:600}#error{white-space:pre-wrap}#obsList{max-height:340px;overflow:auto}.mono{font-family:monospace;font-size:12px;word-break:break-word}
+@media(max-width:850px){.cols{grid-template-columns:1fr}.grid3{grid-template-columns:1fr 1fr}main{padding:15px}.panel{padding:15px}.cards{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:450px){.grid2,.grid3{grid-template-columns:1fr}.metric b{font-size:21px}.cards{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body><main>
+<header><div><div class="brand">ATLAS / CIÊNCIA INTERNA</div><h1>NEXUS</h1><p>Hipóteses concorrentes, medição e limites da inferência.</p></div><div class="pill">v0.1 · laboratório local</div></header>
+<div class="banner"><strong>O que esta ferramenta não mede:</strong> experiência subjetiva, consciência não local, psi ou qualia. Pesos são condicionados ao conjunto de hipóteses e às premissas informadas. Nenhum teste biológico, médico ou em pessoas é executado.</div>
+<div class="toolbar"><button class="primary" id="reset">Carregar caso demonstrativo</button><button id="export">Exportar protocolo + análise</button><button id="import">Importar protocolo JSON</button><input type="file" id="file" accept=".json,application/json" class="hide"><button id="benchmark">Executar benchmark sintético</button></div>
+<div id="error" role="alert" class="banner hide"></div>
+<section class="panel"><h2>1. Protocolo de investigação</h2><div class="grid2"><label>Questão a investigar<input id="question" type="text"></label><label>Classe dos dados<select id="mode"><option value="synthetic">Simulação / exemplo</option><option value="documentary">Observação documental (não verificada pelo software)</option></select></label></div><p id="modeNote"></p><p>Defina uma hipótese de controle (H0) e alternativas mutuamente exclusivas no modelo. Os pesos iniciais são normalizados; não são frequências empíricas.</p><div class="scroll"><table id="models"><thead><tr><th>Modelo</th><th>Peso</th><th>Premissa de ligação à consciência (texto, não pontuação)</th><th></th></tr></thead><tbody></tbody></table></div><button id="addModel">+ Hipótese</button></section>
+<section class="panel"><h2>2. Previsões e instrumento</h2><p>P(+|H) é a previsão do fenômeno binário antes do erro de medição. Sensibilidade e especificidade modelam falsos negativos e positivos. O teste não prova causalidade por si só.</p><div class="scroll"><table id="tests"><thead></thead><tbody></tbody></table></div><button id="addTest">+ Teste</button><div class="grid2" style="margin-top:14px"><label>Estresse de calibração (± pontos percentuais)<input type="number" id="stress" min="0" max="100" step="1"></label><label>Limiar de separação prática (diferença de probabilidades)<input type="number" id="threshold" min="0" max="1" step=".05"></label></div><p><small>O estresse examina cenários discretos de sensibilidade/especificidade; não é intervalo de confiança nem prova de robustez em todos os casos.</small></p></section>
+<div class="cols">
+<section class="panel"><h2>3. Evidências</h2><p>Registre a origem experimental comum (não o veículo de publicação). Cópias da mesma origem contam uma vez; conflitos, dependência não esclarecida ou dados fora da classe selecionada ficam retidos. A independência é declarada pelo pesquisador, não verificada automaticamente.</p><div class="grid2"><label>Teste<select id="obsTest"></select></label><label>Resultado<select id="obsResult"><option value="positive">Positivo</option><option value="negative">Negativo</option></select></label><label>ID da origem experimental<input id="obsOrigin" type="text" placeholder="ex.: experimento-único-001"></label><label>Fonte / ID do registro<input id="obsSource" type="text" placeholder="DOI, URL ou identificador"></label></div><label style="margin:12px 0"><input type="checkbox" id="obsIndependent" style="display:inline;width:auto"> Origem distinta e dependência revisada (declaração manual)</label><button id="addObs" class="primary">Registrar resultado</button><div id="obsList"></div></section>
+<section class="panel"><h2>4. Inferência condicionada</h2><div class="cards"><div class="metric"><small>Origens aceitas</small><b id="accepted">—</b></div><div class="metric"><small>Registros retidos</small><b id="held">—</b></div><div class="metric"><small>Entropia atual</small><b id="entropy">—</b></div></div><div id="posterior" style="margin:16px 0"></div><div id="limit" class="banner"></div></section>
+</div>
+<div class="cols">
+<section class="panel"><h2>5. Próximos testes computacionais</h2><p>Ganho esperado de informação (bits), corrigido por medição, dividido pelo custo. Nenhum experimento é disparado.</p><div class="scroll"><table><thead><tr><th>Teste</th><th>Bits</th><th>Bits/custo</th><th>P(+)</th></tr></thead><tbody id="ranking"></tbody></table></div></section>
+<section class="panel"><h2>6. Auditoria de identificabilidade</h2><p>Se dois modelos apresentam previsões iguais, dados desses testes não podem distingui-los. Se a diferença for pequena, o teste pode ter pouco poder informativo.</p><div id="pairs"></div></section>
+</div>
+<section class="panel"><h2>7. Laboratório causal — confusão por causa comum</h2><p>Modelo estrutural binário sintético. U afeta X e Y; X também pode afetar Y. Compare observar X com intervir sobre X <em>dentro do simulador</em>. Não extrapole a estimativa para dados reais sem identificar pressupostos.</p><div class="grid2"><label>Efeito causal direto X → Y: <span id="causalLabel"></span><input id="effect" type="range" min="0" max=".5" step=".01" value="0"></label><label>Influência de U sobre Y: <span id="confLabel"></span><input id="conf" type="range" min="0" max=".4" step=".01" value=".4"></label></div><div class="cards"><div class="metric"><small>Diferença observacional</small><b id="assoc"></b></div><div class="metric"><small>Efeito de intervenção virtual</small><b id="interv"></b></div><div class="metric"><small>Viés por confusão</small><b id="bias"></b></div></div><small>Premissas explícitas: P(U=1)=0,5; P(X=1|U=1)=0,8; P(X=1|U=0)=0,2; P(Y=1|X,U)=0,1 + efeito·X + confusão·U.</small></section>
+<section class="panel"><h2>8. Validação computacional</h2><p>Benchmark reproduzível: compara inferência ingênua (conta cópias como independentes) com auditoria de origem sob um gerador sintético conhecido. Não é benchmark clínico, físico, histórico ou comparação experimental com o Link Program.</p><div id="benchResult" aria-live="polite">Execute o benchmark para obter as métricas.</div></section>
+<footer>Referência: Hayashi &amp; Sato (2026), <a href="https://doi.org/10.3389/fnmol.2026.2031019" target="_blank" rel="noopener">Link Program</a>. Extensão civil experimental do ATLAS; reutiliza o conceito de mundos possíveis, sem alterar a API ou acionar ações externas. O conteúdo permanece em memória até que você exporte o protocolo. Exporte o desenho antes de registrar dados reais; reanálises posteriores são exploratórias. Não insira dados pessoais.</footer>
+</main>
+<script id="nexus-core">
+(function(root){
+'use strict';
+const VERSION='0.1.0', EPS=1e-12;
+const validNumber=(x,min,max)=>typeof x==='number'&&Number.isFinite(x)&&x>=min&&x<=max;
+const id=x=>typeof x==='string'&&x.trim().length>0&&x.length<=250;
+const title=x=>typeof x==='string'&&x.trim().length>0&&x.length<=1000;
+const normOrigin=x=>x.trim().toLowerCase().replace(/\s+/g,' ');
+function sourceKey(v){
+ const t=v.trim();const d=t.replace(/^(?:doi:\s*|https?:\/\/(?:dx\.)?doi\.org\/)/i,'');
+ if(/^10\.\d{4,9}\/\S+$/i.test(d))return 'doi:'+d.toLowerCase();
+ try{const u=new URL(t);if(['http:','https:'].includes(u.protocol)&&!u.username&&!u.password){for(const k of [...u.searchParams.keys()])if(/^utm_/i.test(k)||['fbclid','gclid'].includes(k.toLowerCase()))u.searchParams.delete(k);return 'url:'+u.href;}}catch{}
+ return 'id:'+t.toLowerCase();
+}
+// A reproducible change detector, not a cryptographic timestamp or preregistration service.
+function designId(p){
+ const key=JSON.stringify([p.question,p.mode,p.models.map(m=>[m.id,m.label,m.prior,m.bridge]),p.tests.map(t=>[t.id,t.label,t.sensitivity,t.specificity,t.cost,p.models.map(m=>t.predictions[m.id])])]);
+ let h=2166136261;for(let i=0;i<key.length;i++)h=Math.imul(h^key.charCodeAt(i),16777619);
+ return 'design-'+(h>>>0).toString(16).padStart(8,'0');
+}
+const normalize=arr=>{const s=arr.reduce((a,b)=>a+b,0);if(!(s>0))throw Error('Massa de probabilidade impossível; revise o modelo, sem inventar evidência.');return arr.map(v=>v/s)};
+const entropy=arr=>-arr.reduce((s,p)=>s+(p>0?p*Math.log2(p):0),0);
+const observed=(p,s,c)=>p*s+(1-p)*(1-c);
+const clamp=x=>Math.max(0,Math.min(1,x));
+function validate(p){
+ if(!p||p.version!==VERSION||!title(p.question)||!['synthetic','documentary'].includes(p.mode))throw Error('Protocolo inválido ou versão incompatível.');
+ if(!Array.isArray(p.models)||p.models.length<2||p.models.length>12||!Array.isArray(p.tests)||p.tests.length<1||p.tests.length>24||!Array.isArray(p.observations)||p.observations.length>1000)throw Error('Limites: 2–12 hipóteses, 1–24 testes, até 1000 observações.');
+ if(!validNumber(p.stress,0,1)||!validNumber(p.threshold,0,1))throw Error('Parâmetros de estresse/limiar inválidos.');
+ const unique=(a)=>new Set(a.map(x=>x.id)).size===a.length;
+ if(!unique(p.models)||!unique(p.tests)||!unique(p.observations))throw Error('IDs duplicados.');
+ for(const m of p.models)if(!m||!id(m.id)||!title(m.label)||!validNumber(m.prior,0.000001,1000000)||typeof m.bridge!=='string'||m.bridge.length>3000)throw Error('Hipótese inválida.');
+ for(const t of p.tests){if(!t||!id(t.id)||!title(t.label)||!validNumber(t.sensitivity,0,1)||!validNumber(t.specificity,0,1)||!validNumber(t.cost,.01,1000000)||!t.predictions||Object.keys(t.predictions).length!==p.models.length||p.models.some(m=>!Object.hasOwn(t.predictions,m.id)||!validNumber(t.predictions[m.id],0,1)))throw Error('Teste ou matriz de previsões inválidos.');}
+ for(const o of p.observations)if(!o||!id(o.id)||!id(o.origin)||!id(o.source)||!p.tests.some(t=>t.id===o.testId)||!['positive','negative'].includes(o.outcome)||typeof o.independent!=='boolean'||!['synthetic','documentary'].includes(o.kind))throw Error('Observação inválida.');
+ return p;
+}
+function audit(p){
+ const groups=new Map(),held=[],accepted=[],sourceOrigins=new Map(),current=designId(p);
+ for(const o of p.observations){if(o.kind!==p.mode)continue;const k=sourceKey(o.source);if(!sourceOrigins.has(k))sourceOrigins.set(k,new Set());sourceOrigins.get(k).add(normOrigin(o.origin));}
+ for(const o of p.observations){if(o.kind!==p.mode){held.push({id:o.id,reason:'classe diferente'});continue;}
+ if(sourceOrigins.get(sourceKey(o.source)).size>1){held.push({id:o.id,reason:'mesmo ID de fonte com origens divergentes'});continue;}
+ if(p.mode==='documentary'&&o.design_id!==current){held.push({id:o.id,reason:'protocolo documental alterado ou não registrado'});continue;}
+ const key=normOrigin(o.origin);if(!groups.has(key))groups.set(key,[]);groups.get(key).push(o);}
+ for(const group of groups.values()){
+  if(group.some(o=>!o.independent)){held.push(...group.map(o=>({id:o.id,reason:'dependência não revisada'})));continue;}
+  if(new Set(group.map(o=>o.testId+'|'+o.outcome)).size>1){held.push(...group.map(o=>({id:o.id,reason:'origem compartilhada com conflito ou teste diferente'})));continue;}
+  accepted.push(group[0]);held.push(...group.slice(1).map(o=>({id:o.id,reason:'cópia de origem comum'})));
+ }
+ return {accepted,held};
+}
+function likelihood(t,m,ds=0,dc=0){return observed(t.predictions[m.id],clamp(t.sensitivity+ds),clamp(t.specificity+dc))}
+function update(p,obs,weights,ds=0,dc=0){
+ let log=normalize(weights).map(Math.log);
+ for(const o of obs){const t=p.tests.find(t=>t.id===o.testId);log=log.map((v,i)=>{const q=likelihood(t,p.models[i],ds,dc);const l=o.outcome==='positive'?q:1-q;return l===0?-Infinity:v+Math.log(l)});}
+ const max=Math.max(...log);if(!Number.isFinite(max))throw Error('Todos os modelos atribuem probabilidade zero aos dados; protocolo incompatível. Inclua alternativa ou revise calibração.');
+ return normalize(log.map(v=>Math.exp(v-max)));
+}
+function rank(p,posterior){
+ const h=entropy(posterior);
+ return p.tests.map(t=>{
+  const q=p.models.map(m=>likelihood(t,m)),mix=q.reduce((s,x,i)=>s+posterior[i]*x,0);
+  const expected=entropy([mix,1-mix])-q.reduce((s,x,i)=>s+posterior[i]*entropy([x,1-x]),0);
+  const gain=Math.max(0,expected);
+  return {id:t.id,label:t.label,gain,efficiency:gain/t.cost,positive:mix,priorEntropy:h};
+ }).sort((a,b)=>b.efficiency-a.efficiency||b.gain-a.gain||a.id.localeCompare(b.id));
+}
+function pairs(p){
+ const arr=[];
+ for(let i=0;i<p.models.length;i++)for(let j=i+1;j<p.models.length;j++){
+ const differences=p.tests.map(t=>Math.abs(likelihood(t,p.models[i])-likelihood(t,p.models[j])));
+ const max=Math.max(...differences),differentBridge=p.models[i].bridge.trim()!==p.models[j].bridge.trim();
+ arr.push({a:p.models[i].id,b:p.models[j].id,max,differentBridge,bestTest:p.tests[differences.indexOf(max)].id,
+ status:max<EPS?'equivalent':max<p.threshold?'weak':'separable'});
+ }return arr;
+}
+function analyze(p){
+ validate(p);const a=audit(p),priors=normalize(p.models.map(m=>m.prior)),posterior=update(p,a.accepted,priors);
+ const cases=[posterior],unusable=[];
+ for(const ds of [...new Set([-p.stress,0,p.stress])])for(const dc of [...new Set([-p.stress,0,p.stress])]){try{cases.push(update(p,a.accepted,priors,ds,dc))}catch(e){unusable.push({ds,dc,error:e.message})}}
+ // One-at-a-time prior stress; finite scenarios, not uncertainty bounds.
+ for(let i=0;i<priors.length;i++)for(const factor of [.5,2]){const w=priors.map((x,j)=>x*(i===j?factor:1));cases.push(update(p,a.accepted,w));}
+ return {version:VERSION,mode:p.mode,design_id:designId(p),priors,posterior,entropy:entropy(posterior),accepted:a.accepted.map(o=>o.id),held:a.held,ranking:rank(p,posterior),pairs:pairs(p),sensitivity:posterior.map((_,i)=>({min:Math.min(...cases.map(x=>x[i])),max:Math.max(...cases.map(x=>x[i]))})),stressScenarios:cases.length,unusableStressScenarios:unusable,consciousnessAssessment:'not_identifiable_from_this_tool',promotion:false};
+}
+function causal(effect,conf){
+ if(!validNumber(effect,0,.5)||!validNumber(conf,0,.4))throw Error('Parâmetros causais inválidos.');
+ const y=(x,u)=>.1+effect*x+conf*u;
+ const obs1=.8*y(1,1)+.2*y(1,0),obs0=.2*y(0,1)+.8*y(0,0);
+ const do1=.5*y(1,1)+.5*y(1,0),do0=.5*y(0,1)+.5*y(0,0);
+ return {association:obs1-obs0,intervention:do1-do0,bias:(obs1-obs0)-(do1-do0)};
+}
+function demo(){
+ const models=[
+ {id:'h0',label:'H0 · sinal convencional / controle',prior:35,bridge:'Nenhuma conclusão sobre experiência subjetiva.'},
+ {id:'h1',label:'H1 · dinâmica recorrente local',prior:25,bridge:'Recorrência seria suficiente (premissa hipotética).'},
+ {id:'h2',label:'H2 · mesma dinâmica + condição adicional',prior:15,bridge:'Recorrência não seria suficiente; exige condição adicional não observada.'},
+ {id:'h3',label:'H3 · integração multiescala/ambiente',prior:15,bridge:'Integração contextual seria necessária; ligação não validada.'},
+ {id:'h4',label:'H4 · modelo residual',prior:10,bridge:'Mecanismo ainda não especificado; referência de incerteza.'}];
+ const mk=(id,label,sensitivity,specificity,cost,vals)=>({id,label,sensitivity,specificity,cost,predictions:Object.fromEntries(models.map((m,i)=>[m.id,vals[i]]))});
+ return {version:VERSION,question:'Quais modelos explicam padrões de dinâmica informacional sob controles?',mode:'synthetic',stress:.10,threshold:.20,models,tests:[
+ mk('t1','Persistência após entrada simulada',.9,.9,1,[.2,.8,.8,.65,.5]),
+ mk('t2','Resposta em redes virtuais sob perturbação contextual',.85,.9,2,[.2,.4,.4,.85,.5]),
+ mk('t3','Resíduo após controle instrumental simulado',.95,.95,1.5,[.1,.65,.65,.7,.5])],observations:[
+ {id:'o1',testId:'t1',outcome:'positive',origin:'simulação-a',source:'demo-original',independent:true,kind:'synthetic'},
+ {id:'o2',testId:'t1',outcome:'positive',origin:'simulação-a',source:'demo-cópia',independent:true,kind:'synthetic'}]};
+}
+function benchmark(n=2000,seed=73424){
+ if(!Number.isInteger(n)||n<1||n>100000||!Number.isInteger(seed))throw Error('Parâmetros inválidos.');
+ let x=seed>>>0;const rnd=()=>{x=(Math.imul(x,1664525)+1013904223)>>>0;return x/4294967296};
+ const p=demo();p.observations=[];const priors=normalize(p.models.map(m=>m.prior)),metrics={audited:{brier:0,logloss:0,accuracy:0},naive:{brier:0,logloss:0,accuracy:0}};
+ const add=(m,qs,i)=>{m.brier+=qs.reduce((s,q,j)=>s+(q-(i===j?1:0))**2,0);m.logloss-=Math.log(Math.max(qs[i],EPS));m.accuracy+=qs.indexOf(Math.max(...qs))===i?1:0};
+ for(let k=0;k<n;k++){let u=rnd(),i=0;while(i<priors.length-1&&u>priors[i]){u-=priors[i++];}
+ const obs=p.tests.flatMap((t,j)=>{let outcome=rnd()<likelihood(t,p.models[i])?'positive':'negative';let copies=j===0?5:1;return Array.from({length:copies},(_,c)=>({id:'r'+j+'-'+c,testId:t.id,outcome,origin:'g'+j,source:'s'+j+'-'+c,independent:true,kind:'synthetic'}))});
+ p.observations=obs;add(metrics.audited,update(p,audit(p).accepted,priors),i);add(metrics.naive,update(p,obs,priors),i);
+ }
+ for(const m of Object.values(metrics))for(const k of Object.keys(m))m[k]/=n;
+ return {version:VERSION,n,seed,data:'synthetic_known_generator',metrics,limits:'Gerador coincide com as premissas; não testa generalização real.'};
+}
+root.Nexus={VERSION,validate,analyze,causal,demo,benchmark,observed,entropy,designId};
+})(globalThis);
+</script>
+<script id="nexus-ui">
+'use strict';
+const $=id=>document.getElementById(id), core=globalThis.Nexus;
+let protocol=core.demo(),result=null,bench=null;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pct=n=>Number.isFinite(n)?(n*100).toFixed(1)+'%':'—';
+const nextId=prefix=>prefix+'-'+(globalThis.crypto?.randomUUID?.()||Date.now().toString(36)+'-'+Math.random().toString(36).slice(2));
+function error(msg=''){$('error').textContent=msg;$('error').classList.toggle('hide',!msg)}
+function renderEditors(){
+ $('question').value=protocol.question;$('mode').value=protocol.mode;$('stress').value=Math.round(protocol.stress*100);$('threshold').value=protocol.threshold;
+ $('models').tBodies[0].innerHTML=protocol.models.map(m=>`<tr><td><input aria-label="Nome da hipótese" data-model="${esc(m.id)}" data-field="label" type="text" value="${esc(m.label)}"></td><td><input aria-label="Peso inicial" data-model="${esc(m.id)}" data-field="prior" type="number" min=".000001" max="1000000" step="any" value="${m.prior}"></td><td><textarea aria-label="Premissa de ligação" data-model="${esc(m.id)}" data-field="bridge">${esc(m.bridge)}</textarea></td><td><button data-del-model="${esc(m.id)}" aria-label="Excluir hipótese" ${protocol.models.length<=2?'disabled':''}>×</button></td></tr>`).join('');
+ $('tests').tHead.innerHTML='<tr><th>Teste</th><th>Sens.</th><th>Esp.</th><th>Custo</th>'+protocol.models.map(m=>'<th title="'+esc(m.label)+'">'+esc(m.label.slice(0,20))+'</th>').join('')+'<th></th></tr>';
+ $('tests').tBodies[0].innerHTML=protocol.tests.map(t=>`<tr><td><input aria-label="Nome do teste" data-test="${esc(t.id)}" data-field="label" type="text" value="${esc(t.label)}"></td>${['sensitivity','specificity','cost'].map(k=>`<td><input aria-label="${k}" data-test="${esc(t.id)}" data-field="${k}" type="number" min="${k==='cost'?'.01':'0'}" max="${k==='cost'?'1000000':'1'}" step="any" value="${t[k]}"></td>`).join('')}${protocol.models.map(m=>`<td><input aria-label="Previsão ${esc(m.label)}" data-test="${esc(t.id)}" data-pred="${esc(m.id)}" type="number" min="0" max="1" step="any" value="${t.predictions[m.id]}"></td>`).join('')}<td><button aria-label="Excluir teste" data-del-test="${esc(t.id)}" ${protocol.tests.length<=1||protocol.observations.some(o=>o.testId===t.id)?'disabled':''}>×</button></td></tr>`).join('');
+ const selected=$('obsTest').value;$('obsTest').innerHTML=protocol.tests.map(t=>`<option value="${esc(t.id)}">${esc(t.label)}</option>`).join('');if(protocol.tests.some(t=>t.id===selected))$('obsTest').value=selected;
+}
+function renderResults(){
+ $('modeNote').textContent=protocol.mode==='synthetic'?'Modo demonstração: valores e observações fictícios.':'Modo documental: exporte as previsões antes da coleta. Mudanças no desenho retêm observações anteriores; o identificador detecta alterações, mas não comprova pré-registro externo. Fontes e calibração são declarações manuais.';
+ $('obsList').innerHTML=protocol.observations.length?'<div class="scroll"><table><thead><tr><th>Origem / fonte</th><th>Resultado</th><th>Status</th><th></th></tr></thead><tbody>'+protocol.observations.map(o=>`<tr><td><strong>${esc(o.origin)}</strong><br><small>${esc(o.source)} · ${esc(o.kind)}</small></td><td>${esc(protocol.tests.find(t=>t.id===o.testId)?.label||'Teste')} · ${o.outcome==='positive'?'+':'−'}</td><td>${esc(result?.accepted.includes(o.id)?'Aceito':result?.held.find(x=>x.id===o.id)?.reason||'Não analisado')}</td><td><button aria-label="Remover observação" data-del-obs="${esc(o.id)}">×</button></td></tr>`).join('')+'</tbody></table></div>':'<p>Ainda não há observações.</p>';
+ if(result)$('modeNote').textContent+=' · '+result.design_id;
+ if(!result){for(const k of ['accepted','held','entropy'])$(k).textContent='—';for(const k of ['posterior','ranking','pairs'])$(k).innerHTML='';$('limit').textContent='Inferência bloqueada: corrija o protocolo.';return;}
+ $('accepted').textContent=result.accepted.length;$('held').textContent=result.held.length;$('entropy').textContent=result.entropy.toFixed(2)+' b';
+ $('posterior').innerHTML=protocol.models.map((m,i)=>`<div style="margin:12px 0"><div class="row"><strong>${esc(m.label)}</strong><strong class="good">${pct(result.posterior[i])}</strong></div><div class="bar prior" title="Peso inicial"><span style="width:${result.priors[i]*100}%"></span></div><div class="bar" title="Peso posterior"><span style="width:${result.posterior[i]*100}%"></span></div><small>Inicial ${pct(result.priors[i])} · faixa em cenários testados ${pct(result.sensitivity[i].min)}–${pct(result.sensitivity[i].max)}</small></div>`).join('');
+ const eq=result.pairs.filter(p=>p.status==='equivalent'&&p.differentBridge).length;
+ $('limit').textContent=eq?`Há ${eq} par(es) indistinguível(is) com premissas de consciência diferentes. Nenhum dado deste desenho resolve a ligação à experiência subjetiva.`:'Mesmo quando as previsões diferem, a experiência subjetiva não é medida. Sem validação independente da ligação, não emitir diagnóstico de consciência.';
+ if(result.unusableStressScenarios.length)$('limit').textContent+=' Alguns cenários de calibração tornam as observações incompatíveis com todos os modelos.';
+ $('ranking').innerHTML=result.ranking.map((t,i)=>`<tr><td>${i===0&&t.gain>1e-12?'<strong class="good">Prioridade · </strong>':''}${esc(t.label)}</td><td>${t.gain.toFixed(3)}</td><td>${t.efficiency.toFixed(3)}</td><td>${pct(t.positive)}</td></tr>`).join('');
+ $('pairs').innerHTML=result.pairs.map(p=>{const m=id=>protocol.models.find(x=>x.id===id).label;return `<div class="pair"><b>${esc(m(p.a))} × ${esc(m(p.b))}</b><br><small>${p.status==='equivalent'?'Previsões iguais':p.status==='weak'?'Separação fraca':'Separação possível'} · Δ máx. ${pct(p.max)} ${p.differentBridge?'· premissas de ligação distintas':''}</small></div>`}).join('');
+}
+function run(){try{result=core.analyze(protocol);error();}catch(e){result=null;error(e.message)}renderResults();}
+function full(){renderEditors();run();}
+function updateField(e){const d=e.target.dataset;const val=e.target.type==='number'?(e.target.value===''?null:Number(e.target.value)):e.target.value;if(d.model){protocol.models.find(x=>x.id===d.model)[d.field]=val;run()}else if(d.test){let t=protocol.tests.find(x=>x.id===d.test);if(d.pred)t.predictions[d.pred]=val;else t[d.field]=val;run()}}
+$('models').addEventListener('input',updateField);$('tests').addEventListener('input',updateField);
+$('models').addEventListener('change',()=>{if(result)renderEditors()});$('tests').addEventListener('change',()=>{if(result)renderEditors()});
+$('question').oninput=e=>{protocol.question=e.target.value;run()};$('mode').onchange=e=>{protocol.mode=e.target.value;run()};$('stress').oninput=e=>{protocol.stress=e.target.value===''?null:Number(e.target.value)/100;run()};$('threshold').oninput=e=>{protocol.threshold=e.target.value===''?null:Number(e.target.value);run()};
+$('addModel').onclick=()=>{if(protocol.models.length>=12)return error('Máximo de 12 hipóteses.');const id=nextId('h');protocol.models.push({id,label:'Hipótese adicional',prior:10,bridge:''});protocol.tests.forEach(t=>t.predictions[id]=.5);full()};
+$('addTest').onclick=()=>{if(protocol.tests.length>=24)return error('Máximo de 24 testes.');protocol.tests.push({id:nextId('t'),label:'Teste computacional',sensitivity:.9,specificity:.9,cost:1,predictions:Object.fromEntries(protocol.models.map(m=>[m.id,.5]))});full()};
+document.addEventListener('click',e=>{const d=e.target.dataset;if(d.delModel&&protocol.models.length>2){protocol.models=protocol.models.filter(m=>m.id!==d.delModel);protocol.tests.forEach(t=>delete t.predictions[d.delModel]);full()}if(d.delTest&&protocol.tests.length>1&&!protocol.observations.some(o=>o.testId===d.delTest)){protocol.tests=protocol.tests.filter(t=>t.id!==d.delTest);full()}if(d.delObs){protocol.observations=protocol.observations.filter(o=>o.id!==d.delObs);full()}});
+$('addObs').onclick=()=>{const origin=$('obsOrigin').value.trim(),source=$('obsSource').value.trim();if(!origin||!source||origin.length>250||source.length>250||protocol.observations.length>=1000)return error('Preencha origem e fonte (até 250 caracteres); limite 1000 registros.');protocol.observations.push({id:nextId('o'),testId:$('obsTest').value,outcome:$('obsResult').value,origin,source,independent:$('obsIndependent').checked,kind:protocol.mode,design_id:core.designId(protocol)});$('obsOrigin').value='';$('obsSource').value='';$('obsIndependent').checked=false;full()};
+$('reset').onclick=()=>{if(confirm('Substituir o protocolo atual pelo caso demonstrativo? Exporte antes se quiser preservá-lo.')){protocol=core.demo();bench=null;$('benchResult').textContent='Execute o benchmark para obter as métricas.';full()}};
+$('export').onclick=()=>{if(!result)return error('Corrija o protocolo antes de exportar.');const payload={format:'atlas-nexus-protocol',version:core.VERSION,generated_at:new Date().toISOString(),protocol,analysis:result,causal_example:core.causal(Number($('effect').value),Number($('conf').value)),benchmark:bench};const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='atlas-nexus-protocolo.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);};
+$('import').onclick=()=>$('file').click();$('file').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{if(f.size>2e6)throw Error('Arquivo excede 2 MB.');const parsed=JSON.parse(await f.text()),p=parsed.protocol||parsed;core.analyze(p);protocol=p;bench=null;$('benchResult').textContent='Execute o benchmark para obter as métricas.';full()}catch(err){error('Importação rejeitada: '+err.message)}finally{e.target.value=''}};
+function causalView(){const a=Number($('effect').value),b=Number($('conf').value),c=core.causal(a,b);$('causalLabel').textContent=pct(a);$('confLabel').textContent=pct(b);$('assoc').textContent=pct(c.association);$('interv').textContent=pct(c.intervention);$('bias').textContent=pct(c.bias)}
+$('effect').oninput=causalView;$('conf').oninput=causalView;
+$('benchmark').onclick=()=>{bench=core.benchmark();const {audited:a,naive:b}=bench.metrics;$('benchResult').innerHTML='<div class="row"><strong>'+bench.n+' cenários · seed '+bench.seed+'</strong><span class="pill">Sintético</span></div><table><thead><tr><th>Métrica</th><th>Origem auditada</th><th>Baseline ingênuo</th></tr></thead><tbody><tr><td>Brier multiclasse (↓)</td><td>'+a.brier.toFixed(4)+'</td><td>'+b.brier.toFixed(4)+'</td></tr><tr><td>Log loss (↓)</td><td>'+a.logloss.toFixed(4)+'</td><td>'+b.logloss.toFixed(4)+'</td></tr><tr><td>Acurácia (↑)</td><td>'+pct(a.accuracy)+'</td><td>'+pct(b.accuracy)+'</td></tr></tbody></table><p>Resultado condicionado ao gerador e dependência conhecidos. Não comprova ganho sobre todo o ATLAS nem sobre dados reais.</p>';$('benchResult').scrollIntoView({behavior:'smooth',block:'center'})};
+full();causalView();
+</script>
+</body></html>

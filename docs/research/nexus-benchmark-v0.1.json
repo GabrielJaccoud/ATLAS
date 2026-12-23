@@ -1,0 +1,19 @@
+{
+  "version": "0.1.0",
+  "n": 2000,
+  "seed": 73424,
+  "data": "synthetic_known_generator",
+  "metrics": {
+    "audited": {
+      "brier": 0.6367392195511482,
+      "logloss": 1.2679998933683685,
+      "accuracy": 0.474
+    },
+    "naive": {
+      "brier": 0.7943204079578218,
+      "logloss": 1.9458012821712394,
+      "accuracy": 0.4365
+    }
+  },
+  "limits": "Gerador coincide com as premissas; não testa generalização real."
+}
