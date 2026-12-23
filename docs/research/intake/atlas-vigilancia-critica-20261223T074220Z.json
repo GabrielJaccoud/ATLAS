@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261223T074220Z",
+  "producer": "atlas-vigilancia-critica",
+  "generated_at": "2026-12-23T07:42:20Z",
+  "report_path": "docs/research/reports/2026-12-23/atlas-vigilancia-critica-20261223T074220Z.md",
+  "report": "Triagem pública parcial em 23/12/2026. Pré-publicação de 08/12, arXiv:2612.13663 (https://arxiv.org/abs/2612.13663), analisa 36 trilhas sonoras de 186 registros UAP; pelo menos quatro apresentam descontinuidades periódicas reproduzidas em exportações de apresentação. Trata-se de análise documental e teste computacional, não de experimento biológico. Não demonstra fraude intencional nem origem extraordinária. Divulgação secundária de 22/12 (https://newspaceeconomy.ca/2026/12/22/uap-video-soundtrack-dataset-aircraft-comparisons/) retoma o mesmo estudo, sem independência experimental. RIA: avaliar integridade e proveniência de arquivos civis com controles originais e recodificados, medir falsos positivos e sensibilidade, hipótese nula sem ganho sobre baseline, custo baixo estimado, rollback por desativação; proposta não testada. Busca pelo ID no código da branch padrão sem resultados; deduplicação global da branch de pesquisa não confirmada, portanto findings vazio. DARPA AMCOM-DI reconfirmado como duplicata; demais áreas com cobertura insuficiente. Nenhum alerta urgente qualificado ou hipótese promovida. Programa Anímico preservado sem alteração. ARQUIVO.md consultado; ingestão externa pausada. Nenhuma alteração operacional.",
+  "findings": []
+}
