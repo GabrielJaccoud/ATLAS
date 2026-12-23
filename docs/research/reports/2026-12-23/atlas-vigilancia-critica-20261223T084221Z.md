@@ -1,0 +1,9 @@
+# ATLAS — Vigilância Crítica
+
+23/12/2026, 08:42:21 UTC. Modo arquivo sem backend.
+
+Triagem pública parcial em 23/12/2026. NASA/JPL publicou em 22/12 um marco do coronógrafo Roman, com imagens de supressão da luz estelar: https://www.jpl.nasa.gov/news/nasas-roman-coronagraph-achieves-key-goal/ . Evidência institucional de instrumentação óptica, não detecção de origem extraordinária. NASA também anunciou recuperação de dados científicos da Voyager 1 em 22/12, comando em 17/12 e recepção em 19/12: https://science.nasa.gov/blogs/voyager/2026/12/22/nasas-voyager-1-returns-science-data-to-earth-again/ . RIA: proposta de benchmark civil de supressão de fundo e recuperação de sinais, com dados sintéticos, controle sem filtro, H0 sem ganho sobre baseline, métricas de sensibilidade, falsos positivos e erro de amplitude, custo baixo estimado, rollback por desativação; não testado, inventário pendente. DARPA QBI revisitado, sem novo resultado experimental: https://www.darpa.mil/research/programs/quantum-benchmarking-initiative/ . DOE e buscas UAP e consciência consultados parcialmente; cobertura insuficiente para concluir ausência de novidades. Nenhum alerta urgente qualificado; nenhuma hipótese promovida; Programa Anímico preservado. Deduplicação global não confirmada; sinais documentados sem promoção ao intake. ARQUIVO.md consultado; ingestão externa pausada; nenhuma alteração operacional.
+
+## Limites e glossário
+
+Coronógrafo: instrumento que reduz luz de uma fonte brilhante para observar sinais próximos. RIA: avaliação para assimilação tecnológica. QBI: Quantum Benchmarking Initiative. H0: hipótese nula. Os comunicados NASA são fontes primárias institucionais, não replicações independentes. Modalidade: instrumentação física espacial, não ensaio biológico. A proposta RIA é apenas conceitual. Não houve validação ASAS/ZAZA operacional, nem apuração multimodal independente. Biotecnologia, programas classificados e psi sem cobertura suficiente.
