@@ -1,0 +1,9 @@
+# ATLAS — Vigilância Crítica
+
+23/12/2026 09:42:27 UTC. Modo arquivo sem backend.
+
+Triagem pública parcial em 23/12/2026. Artigo aceito publicado em 22/12, DOI 10.1140/epjqt/s40507-026-00620-w, https://link.springer.com/article/10.1140/epjqt/s40507-026-00620-w: modelo computacional de degradação cumulativa de revestimentos de células de vapor atômico, comparado com parâmetros experimentais de quatro revestimentos. Não demonstra durabilidade em campo. Divulgação secundária https://quantumzeitgeist.com/beihang-university-evaluates-anti-relaxation-coatings/ deriva do mesmo estudo. RIA: proposta de avaliar degradação temporal da confiabilidade de sensores civis, controle com peso fixo, H0 sem ganho, métricas Brier e erro de calibração, custo baixo estimado, rollback por desativação; sem teste ou inventário confirmado. DARPA AMCOM-DI revisitado, sem novidade; IARPA sem oportunidades específicas abertas nas páginas https://www.darpa.mil/research/programs/mad-bias e https://www.iarpa.gov/engage-with-us/open-r-d-opportunities. UAP: https://www.disclosuretimes.com/ relata ausência de nova divulgação oficial em 21–22/12, sem confirmação primária nesta rodada. Demais áreas, incluindo neurotecnologia, biotecnologia e psi, cobertura insuficiente. Nenhum alerta urgente qualificado, nenhuma hipótese promovida. Programa Anímico preservado. Deduplicação global não confirmada; findings vazio por precaução. ARQUIVO.md consultado; ingestão externa pausada.
+
+## Limites e glossário
+
+Modalidade: simulação de materiais, não ensaio biológico. RIA: avaliação para assimilação tecnológica; H0: hipótese nula; Brier: erro quadrático de probabilidades; relaxação: perda de alinhamento dos estados atômicos. A analogia com confiabilidade informacional não é prova de mecanismo comum. Sem validação operacional ASAS/ZAZA ou apuração multimodal independente.
