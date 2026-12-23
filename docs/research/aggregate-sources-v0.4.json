@@ -1,0 +1,187 @@
+{
+  "version": "0.4.0",
+  "reviewed_date": "2026-12-23",
+  "scope": "initial verified sources, not exhaustive systematic review",
+  "sources": [
+    {
+      "id": "THEO-01",
+      "authors": "Helena P. Blavatsky",
+      "title": "The Key to Theosophy (1889), seção VI",
+      "url": "https://www.theosophy.org/Blavatsky/Key%20to%20Theosophy/aKEY.htm",
+      "source_type": "primary_historical_text",
+      "contribution": "Sete princípios; distingue aspectos e estados de consciência de entidades separadas.",
+      "application_and_limit": "AGG-01, AGG-10; interpretação histórica, não medida anatômica."
+    },
+    {
+      "id": "THEO-02",
+      "authors": "Helena P. Blavatsky",
+      "title": "The Secret Doctrine, vol. I (1888)",
+      "url": "https://www.theosociety.org/pasadena/sd/sd1-1-08.htm",
+      "source_type": "primary_historical_text",
+      "contribution": "Cosmologia setenária e planos de manifestação.",
+      "application_and_limit": "STRUCT-01 a 04; sem inferência de dimensões físicas."
+    },
+    {
+      "id": "THEO-03",
+      "authors": "Theosophical Society / G. de Purucker (ed.)",
+      "title": "Encyclopedic Theosophical Glossary",
+      "url": "https://www.theosociety.org/pasadena/etgloss/encyclopedic_theosophical_glossary.pdf",
+      "source_type": "historical_secondary",
+      "contribution": "Setenários subordinados em classificação posterior; fonte distinta de Blavatsky.",
+      "application_and_limit": "Modelo 7×7×7 configurável, não atribuição literal a toda obra de HPB."
+    },
+    {
+      "id": "AGG-REF-01",
+      "authors": "Grupo Universalista de Regeneração, Iluminação e Amor",
+      "title": "Corpos sutis e agregado humano",
+      "url": "https://apometriacampinas.com.br/apometria--corpos-sutis.html",
+      "source_type": "tradition_institutional",
+      "contribution": "Sete componentes da apometria, incluindo físico, duplo etérico, astral e dois mentais.",
+      "application_and_limit": "Perfil apometria; sem validar intervenção terapêutica."
+    },
+    {
+      "id": "PINEAL-01",
+      "authors": "Sérgio Felipe de Oliveira, ICB-USP",
+      "title": "Dissertação de mestrado, 03/06/1998",
+      "url": "https://doi.org/10.11606/D.42.1998.tde-21062013-093730",
+      "source_type": "primary_thesis",
+      "contribution": "Microscopia, espectrometria e difração de raios X da estrutura pineal humana; estruturas calcáreas.",
+      "application_and_limit": "AGG-07 e OPT-05/06; não estudo de transmissão de informação por biofótons."
+    },
+    {
+      "id": "PINEAL-02",
+      "authors": "Baconnier et al. (2002)",
+      "title": "Calcite microcrystals in the pineal gland of the human brain",
+      "url": "https://doi.org/10.1002/bem.10053",
+      "source_type": "primary_experimental",
+      "contribution": "Microcristais de calcita menores que 20 μm, distintos de concreções de hidroxiapatita; discussão de possível propriedade óptica/piezoelétrica.",
+      "application_and_limit": "OPT-05/06 controle físico ideal; nenhum coeficiente pineal medido foi apropriado."
+    },
+    {
+      "id": "OPT-REF-01",
+      "authors": "Popp et al. (1988), Technology Center Kaiserslautern, Alemanha",
+      "title": "Physical aspects of biophotons",
+      "url": "https://doi.org/10.1007/BF01953305",
+      "source_type": "historical_review",
+      "contribution": "Interpretação de emissão e luminescência retardada por campo coerente.",
+      "application_and_limit": "OPT-09 estatística de contagem; não medida direta de fase."
+    },
+    {
+      "id": "OPT-REF-02",
+      "authors": "Fritz-Albert Popp (2003), International Institute of Biophysics, Neuss, Alemanha",
+      "title": "Properties of biophotons and their theoretical implications",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15244259/",
+      "source_type": "theoretical_review",
+      "contribution": "Discussão das propriedades, coerência e comunicação; interpretações do autor.",
+      "application_and_limit": "OPT-01/03/07/09; não tomar afirmações de coerência como confirmação."
+    },
+    {
+      "id": "OPT-REF-03",
+      "authors": "Cifra & Pospíšil (2014), instituições checas",
+      "title": "Ultra-weak photon emission from biological samples",
+      "url": "https://doi.org/10.1016/j.jphotobiol.2014.02.009",
+      "source_type": "scientific_review",
+      "contribution": "Emissão ultrafraca, mecanismos oxidativos, espectro e detectores.",
+      "application_and_limit": "OPT-01 a 09; dados instrumentais para futura calibração."
+    },
+    {
+      "id": "OPT-REF-04",
+      "authors": "Kobayashi, Kikuchi & Okamura (2009), Tohoku, Kyoto e Kobe, Japão",
+      "title": "Imaging of ultraweak spontaneous photon emission from human body displaying diurnal rhythm",
+      "url": "https://doi.org/10.1371/journal.pone.0006256",
+      "source_type": "primary_experimental",
+      "contribution": "Emissão superficial humana em cinco voluntários, variação diurna; bochecha ~3000 fótons/cm²/s às 16h, cerca do dobro das 10h.",
+      "application_and_limit": "Auditoria de lacuna publicada, não comparação anatômica calibrada."
+    },
+    {
+      "id": "OPT-REF-05",
+      "authors": "Daniel Fels (2009)",
+      "title": "Cellular communication through light",
+      "url": "https://doi.org/10.1371/journal.pone.0005086",
+      "source_type": "primary_experimental",
+      "contribution": "Efeitos entre culturas de Paramecium separadas por barreira física; interpretação de mecanismo não molecular.",
+      "application_and_limit": "OPT-01/02/03/07; transferência de informação necessita discriminar fatores alternativos."
+    },
+    {
+      "id": "OPT-REF-06",
+      "authors": "Tang & Dai (2014), South-Central University for Nationalities, China",
+      "title": "Spatiotemporal imaging of glutamate-induced biophotonic activities and transmission in neural circuits",
+      "url": "https://doi.org/10.1371/journal.pone.0085643",
+      "source_type": "primary_experimental",
+      "contribution": "Emissão em fatias de cérebro de camundongo após glutamato; resposta temporal de dezenas de minutos e interpretação dos autores.",
+      "application_and_limit": "AGG-08 e OPT-01/02; não calibrado ao tempo neural de 6 s."
+    },
+    {
+      "id": "OPT-REF-07",
+      "authors": "University of Calgary / National Research Council Canada (2025)",
+      "title": "Imaging ultraweak photon emission from living and dead mice and from plants under stress",
+      "url": "https://doi.org/10.1021/acs.jpclett.4c03546",
+      "source_type": "primary_experimental",
+      "contribution": "Emissão óptica em animais vivos/mortos e plantas sob estresse.",
+      "application_and_limit": "Separar metabolismo, estresse e óptica; nenhuma inferência sobre sobrevivência de consciência."
+    },
+    {
+      "id": "OPT-REF-08",
+      "authors": "Salari et al. (2026)",
+      "title": "Revisiting Claims of Extracranial Biophoton Detection from the Human Brain",
+      "url": "https://doi.org/10.1021/acs.jpclett.6c01258",
+      "source_type": "critical_experimental_analysis",
+      "contribution": "Contaminação luminosa, atenuação por couro cabeludo/crânio, sensibilidade espectral e fonte extracraniana.",
+      "application_and_limit": "OPT-02/03/04/07/08; requisito de discriminar fontes superficiais."
+    },
+    {
+      "id": "PARA-01",
+      "authors": "Koestler Parapsychology Unit, University of Edinburgh",
+      "title": "Research",
+      "url": "https://www.koestler-parapsychology.psy.ed.ac.uk/research.html",
+      "source_type": "institutional_research_index",
+      "contribution": "Pesquisa de experiências anômalas e alegações ESP/PK.",
+      "application_and_limit": "Desenhos com controles e registro prospectivo; não validar alegação por existência de instituição."
+    },
+    {
+      "id": "PARA-02",
+      "authors": "IGPP, Freiburg, Alemanha",
+      "title": "Institute for Frontier Areas of Psychology and Mental Health",
+      "url": "https://igpp.de/en/about-us/the-institute/",
+      "source_type": "institutional_research_index",
+      "contribution": "Instituto independente com cooperação universitária e acervo.",
+      "application_and_limit": "Não é departamento da Universidade de Freiburg."
+    },
+    {
+      "id": "PARA-03",
+      "authors": "AMP-TPP (2025), colaboração incluindo IGPP",
+      "title": "Metascientific replication project testing Bem precognitive effect",
+      "url": "https://doi.org/10.1371/journal.pone.0335330",
+      "source_type": "registered_replication",
+      "contribution": "Três replicações; efeito reverso exploratório confirmado uma vez, não replicado no estudo 3. Dados e código OSF.",
+      "application_and_limit": "Benchmark publicado de estimativas e SE, dados brutos ainda não analisados."
+    },
+    {
+      "id": "PARA-04",
+      "authors": "University of Virginia, Division of Perceptual Studies",
+      "title": "Research on near-death and altered states of consciousness",
+      "url": "https://med.virginia.edu/clinical/psychiatry-neurobehavioral-sciences/perceptual-studies/our-research/near-death-experiences-ndes",
+      "source_type": "institutional_research_index",
+      "contribution": "Relatos e investigação de experiências de quase morte, percepção extracorpórea.",
+      "application_and_limit": "Registrar relatos como relatos; distinguir experiências e mecanismos."
+    },
+    {
+      "id": "COG-REF-01",
+      "authors": "Blanke, Ortigue, Landis & Seeck (2002)",
+      "title": "Stimulating illusory own-body perceptions",
+      "url": "https://doi.org/10.1038/419269a",
+      "source_type": "primary_case_report",
+      "contribution": "Caso em que estimulação clínica de giro angular associou-se a alteração de percepção corporal.",
+      "application_and_limit": "Alternativa de integração multissensorial; nenhum procedimento humano no código."
+    },
+    {
+      "id": "COG-REF-02",
+      "authors": "Cogitate Consortium (2025)",
+      "title": "Adversarial testing of global neuronal workspace and integrated information theories of consciousness",
+      "url": "https://doi.org/10.1038/s41586-025-08888-1",
+      "source_type": "primary_adversarial_study",
+      "contribution": "Comparação pré-especificada de previsões de teorias de consciência.",
+      "application_and_limit": "Readouts funcionais, controles prospectivos, sem escalas ontológicas automáticas."
+    }
+  ]
+}
