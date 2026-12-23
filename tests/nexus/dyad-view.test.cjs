@@ -1,0 +1,22 @@
+const {test}=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),vm=require('node:vm');
+const root=path.resolve(__dirname,'../..'),html=fs.readFileSync(path.join(root,'apps/mobile/public/dyad-lab.html'),'utf8');
+test('dyad viewer matches paired benchmark and full two-organism demo',()=>{
+ const d=JSON.parse(html.match(/<script type="application\/json" id="dataset">([\s\S]*?)<\/script>/)[1]);
+ const b=JSON.parse(fs.readFileSync(path.join(root,'docs/research/dyad-benchmark-v0.7.json'),'utf8'));
+ assert.deepEqual(d.summary,b.summary);
+ assert.equal(d.runs,184);
+ assert.equal(d.external_validation,false);
+ assert.equal(d.full_demo.states.A.cord_states,2401);
+ assert.equal(d.full_demo.states.B.cord_states,2401);
+ assert.equal(d.full_demo.states.A.neural_populations,18);
+ assert.equal(d.full_demo.states.B.neural_populations,18);
+ assert.equal(d.trace.length,120);
+ assert.equal(d.trace[0].delivered,0);
+ assert.equal(d.trace[79].connected,true);
+ assert.equal(d.trace[80].connected,false);
+ assert.equal(d.trace[79].delivered,d.trace[119].delivered);
+ assert.ok(d.summary.unrelated.source.domain_rejections>0);
+ assert.equal(d.summary.unrelated.source.brier.A,d.summary.unrelated.isolated.brier.A);
+ assert.doesNotThrow(()=>new vm.Script(html.match(/<script>([\s\S]*?)<\/script>/)[1]));
+ assert.match(fs.readFileSync(path.join(root,'apps/mobile/public/guardian-lab.html'),'utf8'),/dyad-lab\.html/);
+});

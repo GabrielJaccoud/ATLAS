@@ -288,7 +288,7 @@ class FractalField:
         self.source = 0.
         self.tick = 0
 
-    def step(self, drives, connected=True):
+    def step(self, drives, connected=True, external_source=None):
         if len(drives) != len(self.cells):
             raise ValueError("Missing fractal input")
         previous = self.source
@@ -296,8 +296,10 @@ class FractalField:
         values = [cell.state[j] for cell in self.cells for j in cell.roots
                   if connected or j!=0]
         self.source = clamp(.80*previous+.20*mean(values),-1,1) if connected else .80*previous
+        # A higher-order source can modulate the cord state, never its likelihood.
+        influence = previous if external_source is None else clamp(.5*previous+.5*external_source,-1,1)
         for cell,drive in zip(self.cells,drives,strict=True):
-            cell.step(drive,physical_connected=connected,gold_connected=connected,external_source=previous)
+            cell.step(drive,physical_connected=connected,gold_connected=connected,external_source=influence)
         self.tick += 1
         return self.source
 
@@ -387,6 +389,11 @@ class GuardianOrganism(IntegratedOrganism):
         self.peer_world_rng = random.Random(config.seed+910001)
         self.guardian_trace = []
         self.peer_bits = []
+        self.last_local_measurements = ()
+        self.external_source = None
+
+    def _external_packets(self):
+        return ()
 
     def _control_posterior(self, forecasts, observations):
         tick = len(self.trace)
@@ -405,7 +412,9 @@ class GuardianOrganism(IntegratedOrganism):
             sensor_rate = rates(self.phase)[0]
             local = [Packet(f"local_cell_{i}","world",tick,bit(rng,self.world.target,sensor_rate),
                             self.reliability["sensory"]) for i,rng in enumerate(self.local_rng)]
-        p = self.guardian.update(observations,self.reliability,packets,local)
+        self.last_local_measurements = tuple(local)
+        p = self.guardian.update(observations,self.reliability,
+                                 [*packets,*self._external_packets()],local)
         forecasts["guardian"] = p
         return p
 
@@ -418,7 +427,7 @@ class GuardianOrganism(IntegratedOrganism):
             local = [0.]*self.cords.n
             local[0] = (2*value-1)*.4
             drives.append(local)
-        source = self.fields.step(drives,connected=connected)
+        source = self.fields.step(drives,connected=connected,external_source=self.external_source)
         row["guardian_polarity"] = dict(self.guardian.polarity)
         row["source_state"] = source
         row["cord_state"] = [self.cords.state[j] for j in self.cords.roots]
