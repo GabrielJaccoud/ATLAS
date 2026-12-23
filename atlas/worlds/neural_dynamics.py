@@ -164,13 +164,13 @@ def optics(redox: float, c: Config, nodes: int) -> dict:
     """Explicit spectral assumptions, photon count expectation, no biological calibration."""
     bands = []
     total_e = total_d = 0.0
-    for l,h,weight,tau,qe in BANDS:
+    for low_nm,high_nm,weight,tau,qe in BANDS:
         emitted = nodes*c.source_rate*redox*weight*c.exposure
         transmission = math.exp(-tau*c.optical_depth)
         detected = emitted*transmission*qe
         total_e += emitted
         total_d += detected
-        bands.append(dict(low_nm=l,high_nm=h,emitted_expected=emitted,transmission=transmission,
+        bands.append(dict(low_nm=low_nm,high_nm=high_nm,emitted_expected=emitted,transmission=transmission,
                           efficiency=qe,detected_expected=detected))
     background = (c.background_rate+c.dark_rate)*c.exposure
     count = total_d+background
@@ -200,7 +200,7 @@ def neural(c: Config, endocrine: dict, stimulate: bool) -> dict:
         noise = [c.noise*(2*rng.next()-1) for _ in range(n)]
         endocrine_drive = .25*(endocrine["arousal"]-.4) if c.architecture=="brain" else 0.0
 
-        def targets(es, ins, ads, rs):
+        def targets(es, ins, ads, rs, t=t, shared=shared, noise=noise, endocrine_drive=endocrine_drive):
             et, it, at, rt = [], [], [], []
             for j in range(n):
                 network = c.coupling*sum(w[j][k]*es[k] for k in range(n))
@@ -289,7 +289,8 @@ def benchmark() -> dict:
     # Two labels for same latent input cannot distinguish ontology.
     common=simulate(replace(base,architecture="isolated",coupling=0,shared_drive=.45))
     latent=simulate(replace(base,architecture="isolated",coupling=0,shared_drive=.45))
-    a=bell_demo(0,0);b=bell_demo(math.pi/2,0)
+    a=bell_demo(0,0)
+    b=bell_demo(math.pi/2,0)
     convergence=[]
     for dt in (.02,.01,.005):
         q=simulate(replace(base,dt=dt,noise=0))
