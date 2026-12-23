@@ -1,0 +1,189 @@
+{
+  "version": "0.2.0",
+  "stage": "synthetic_benchmark",
+  "cases": {
+    "isolated": {
+      "metrics": {
+        "mean_exc": 0.054468773420935535,
+        "mean_pair_correlation": 0.9966581971369249,
+        "perturbation_local": 0.026036028257756,
+        "perturbation_remote": 0.0,
+        "response_by_node": [
+          0.026036028257756,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mean_redox": 0.1456437058703835
+      },
+      "melatonin": 0.8813363987667965,
+      "detected_signal_expected": 6.811293379050694
+    },
+    "ring_2": {
+      "metrics": {
+        "mean_exc": 0.07719185901544574,
+        "mean_pair_correlation": 0.9978845125176588,
+        "perturbation_local": 0.03715845588059991,
+        "perturbation_remote": 0.015046520793102272,
+        "response_by_node": [
+          0.03715845588059991,
+          0.015046520793102272
+        ],
+        "mean_redox": 0.16525934173593654
+      },
+      "melatonin": 0.8813363987667965,
+      "detected_signal_expected": 3.8643271724835873
+    },
+    "ring_3": {
+      "metrics": {
+        "mean_exc": 0.07176641524158904,
+        "mean_pair_correlation": 0.9979552432097193,
+        "perturbation_local": 0.03404839199045556,
+        "perturbation_remote": 0.008948354214750601,
+        "response_by_node": [
+          0.03404839199045556,
+          0.008943445062709589,
+          0.008953263366791616
+        ],
+        "mean_redox": 0.16032001246173325
+      },
+      "melatonin": 0.8813363987667965,
+      "detected_signal_expected": 5.623243206172682
+    },
+    "ring_4": {
+      "metrics": {
+        "mean_exc": 0.06905865220911182,
+        "mean_pair_correlation": 0.9979294112540001,
+        "perturbation_local": 0.03330170882296545,
+        "perturbation_remote": 0.005965077304848523,
+        "response_by_node": [
+          0.03330170882296545,
+          0.007368112147780661,
+          0.003220338768805596,
+          0.007306780997959311
+        ],
+        "mean_redox": 0.1578972569346008
+      },
+      "melatonin": 0.8813363987667965,
+      "detected_signal_expected": 7.384353029893697
+    },
+    "brain_day": {
+      "metrics": {
+        "mean_exc": 0.08239119861759032,
+        "mean_pair_correlation": 0.993892842341814,
+        "perturbation_local": 0.03259485336564352,
+        "perturbation_remote": 0.002318322445549031,
+        "response_by_node": [
+          0.03259485336564352,
+          0.009165896450396505,
+          0.0018356983320294094,
+          0.0004505863891671308,
+          0.0004912245545361079,
+          0.00014569945632707463,
+          0.0,
+          0.005989334391488248,
+          0.0004681399904477726
+        ],
+        "mean_redox": 0.1684049074449009
+      },
+      "melatonin": 0.0002550066689351408,
+      "detected_signal_expected": 17.720465532680393
+    },
+    "brain_night": {
+      "metrics": {
+        "mean_exc": 0.05084561739844811,
+        "mean_pair_correlation": 0.994581906952749,
+        "perturbation_local": 0.027924150052503968,
+        "perturbation_remote": 0.001676351823638896,
+        "response_by_node": [
+          0.027924150052503968,
+          0.007308979295158883,
+          0.0009940363148408563,
+          0.0001397909579739135,
+          0.0001475655758236705,
+          2.6688693017445997e-05,
+          0.0,
+          0.004659888795090577,
+          0.0001338649572058219
+        ],
+        "mean_redox": 0.14259532890571947
+      },
+      "melatonin": 0.8813363987667965,
+      "detected_signal_expected": 15.004643566113225
+    },
+    "hypothetical_optical_only": {
+      "metrics": {
+        "mean_exc": 0.053361171170407215,
+        "mean_pair_correlation": 0.9966861480428579,
+        "perturbation_local": 0.02591516574371038,
+        "perturbation_remote": 0.00020612947352587746,
+        "response_by_node": [
+          0.02591516574371038,
+          0.00030540150767691446,
+          8.313026110212786e-06,
+          0.0003046738867905051
+        ],
+        "mean_redox": 0.1447698038868192
+      },
+      "melatonin": 0.8813363987667965,
+      "detected_signal_expected": 6.770423759872726
+    },
+    "optical_block": {
+      "metrics": {
+        "mean_exc": 0.054468773420935535,
+        "mean_pair_correlation": 0.9966581971369249,
+        "perturbation_local": 0.026036028257756,
+        "perturbation_remote": 0.0,
+        "response_by_node": [
+          0.026036028257756,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mean_redox": 0.1456437058703835
+      },
+      "melatonin": 0.8813363987667965,
+      "detected_signal_expected": 6.811293379050694
+    },
+    "night_light": {
+      "metrics": {
+        "mean_exc": 0.06905865220911182,
+        "mean_pair_correlation": 0.9979294112540001,
+        "perturbation_local": 0.03330170882296545,
+        "perturbation_remote": 0.005965077304848523,
+        "response_by_node": [
+          0.03330170882296545,
+          0.007368112147780661,
+          0.003220338768805596,
+          0.007306780997959311
+        ],
+        "mean_redox": 0.1578972569346008
+      },
+      "melatonin": 0.03412052703405786,
+      "detected_signal_expected": 7.384353029893697
+    }
+  },
+  "step_sensitivity": [
+    {
+      "dt_s": 0.02,
+      "remote": 0.006702264519011472
+    },
+    {
+      "dt_s": 0.01,
+      "remote": 0.006048348658895305
+    },
+    {
+      "dt_s": 0.005,
+      "remote": 0.005922628252207101
+    }
+  ],
+  "checks": {
+    "isolated_no_remote": 0.0,
+    "optical_block_remote": 0.0,
+    "latent_relabel_identical": true,
+    "shared_input_mean_pair_correlation": 0.9990326161199884,
+    "shared_input_remote_effect": 0.0,
+    "bell_marginal_delta": 0.0
+  },
+  "empirical_validation": false
+}
