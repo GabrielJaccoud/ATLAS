@@ -1,0 +1,10 @@
+# ATLAS — Vigilância Crítica
+
+23/12/2026 14:42:21 UTC — modo arquivo sem backend.
+
+Triagem parcial de 23/12/2026. Infleqtion anunciou aquisição proposta da Rydberg em 22/12, já registrada em edição anterior: https://infleqtion.com/newsroom/announcements/infleqtion-to-acquire-rydberg-technologies/. QBI DARPA revisitada, sem nova demonstração: https://www.darpa.mil/research/programs/quantum-benchmarking-initiative/. Destaque científico de 18/12 sobre organoides cerebrais interconectados e atividade neuronal modulada por luz, in vitro: https://www.nature.com/articles/s42003-026-11651-5. É comentário sobre estudo, não replicação; artigo original e deduplicação global pendentes. FDA anunciou proposta regulatória e piloto clínico em 18/12: https://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer?hl=ko-KR; não é eficácia clínica. Johns Hopkins APL divulgou mostra de mais de 110 projetos em 22/12: https://www.jhuapl.edu/news/news-releases/261222-science-technology-showcase; não prova capacidade operacional. UAP: revisão documental secundária revisitada https://uaprad.org/briefing. Sem alerta urgente ou hipótese promovida; cobertura de psi, propulsão e programas classificados insuficiente. Programa Anímico preservado. RIA: avaliar arquitetura de redes em simulação civil, H0 sem ganho sobre baseline, controle com mesmo número de nós, métrica erro preditivo fora da amostra, custo baixo estimado, rollback desativação; proposta não testada, inventário não verificado. ARQUIVO.md consultado, ambos caminhos retornaram 404 antes da gravação. Ingestão externa pausada; sem deploy.
+
+## Glossário
+QBI: Quantum Benchmarking Initiative; DARPA: agência de pesquisa avançada de defesa; organoide: modelo celular tridimensional; in vitro: fora do organismo; FDA: agência reguladora de alimentos e medicamentos dos EUA; APL: Applied Physics Laboratory; UAP: fenômenos anômalos não identificados; H0: hipótese nula; RIA: investigação para assimilação; rollback: reversão.
+
+Nenhum achado promovido. Arquivamento a verificar após commit.
