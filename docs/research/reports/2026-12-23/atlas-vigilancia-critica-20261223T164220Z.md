@@ -1,0 +1,7 @@
+# ATLAS — Vigilância Crítica
+
+23/12/2026 16:42:20 UTC — arquivo sem backend.
+
+Triagem parcial de 23/12/2026. Artigo teórico de Hayashi e Sato, 21/12, DOI https://doi.org/10.3389/fnmol.2026.2031019: Link Program propõe comparar previsões mecanísticas de teorias da consciência usando organoides; não permite determinar independentemente experiência subjetiva. Não apresenta novo experimento. Premissa fisicalista metodológica, não prova metafísica. RIA: separar previsões observáveis de premissas de ligação em modelos concorrentes; controle modelo vigente, H0 sem ganho de calibração, teste histórico cego, Brier Score e falsos positivos, custo baixo estimado, rollback desativação; proposta sem teste, inventário global não verificado. Infleqtion/Rydberg e QBI revisitadas, duplicatas: https://infleqtion.com/newsroom/announcements/infleqtion-to-acquire-rydberg-technologies/ e https://www.darpa.mil/research/programs/quantum-benchmarking-initiative/. UAP: cobertura secundária https://centerforanomalousresearch.com/briefing-9-december-23-2026/ e https://uaprad.org/briefing, sem evidência física nova qualificada. Outras áreas cobertura insuficiente. Nenhum alerta urgente ou hipótese promovida. Programa Anímico preservado. ARQUIVO.md consultado; caminhos novos retornaram 404. Ingestão externa pausada. Findings vazio por deduplicação global pendente.
+
+Glossário: organoide = cultura celular tridimensional; H0 = hipótese nula; Brier Score = erro quadrático de probabilidades; RIA = investigação para assimilação tecnológica.
