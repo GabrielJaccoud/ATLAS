@@ -160,7 +160,7 @@ nem credenciais no GitHub.
 ## Executar em Windows 11
 
 Abra PowerShell na raiz do repositório (branch de pesquisa), com Python
-3.10+ instalado. Substitua `py -3` por `python` se necessário. Nenhum
+3.12+ instalado. Substitua `py -3` por `python` se necessário. Nenhum
 pacote adicional do Python é necessário para o benchmark/SQLite.
 
 ```powershell

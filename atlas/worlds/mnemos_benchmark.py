@@ -31,7 +31,8 @@ TEST=96
 MARGIN=.001
 
 def prob(goal,p,q):
-    if goal=="implies": return 1-p*(1-q)
+    if goal=="implies":
+        return 1-p*(1-q)
     return goal_probability(goal,p,q)
 
 def actual(regime,scenario,cycle):
@@ -63,12 +64,15 @@ def rate(records,cycle,mode="all",dedup=False):
     total=0.
     for r in records:
         age=cycle-r["cycle"]
-        if age<0: raise ValueError("Future memory")
+        if age<0:
+            raise ValueError("Future memory")
         weight=1. if mode=="all" else .5**age
         n=r["body"]["n"]
-        if n<0 or any(not 0<=k<=n for k in r["body"]["wins"]): raise ValueError("Invalid evidence")
+        if n<0 or any(not 0<=k<=n for k in r["body"]["wins"]):
+            raise ValueError("Invalid evidence")
         total+=weight*n
-        for f in range(2): wins[f]+=weight*r["body"]["wins"][f]
+        for f in range(2):
+            wins[f]+=weight*r["body"]["wins"][f]
     return tuple((2+w)/(4+total) for w in wins) if total else (.65,.65)
 
 def assess(r,verify,a):
@@ -79,7 +83,8 @@ def select(candidates,verify,a,base):
     return verified_choice(candidates,lambda r:assess(r,verify,a),base,MARGIN)
 
 def build_memory(m,group,train,cycle,scenario):
-    if not train: return
+    if not train:
+        return
     for a,who in enumerate("AB"):
         origin=f"{who}:{cycle}"
         body={"n":len(train),"wins":counts(train,a)}
@@ -122,7 +127,8 @@ def calibration(m,group,cycle,verify):
         if group=="F":
             candidates["temporal"]=rate(offers,cycle,"recent",True)
             latest=[r for r in offers if r["cycle"]==cycle]
-            if latest: candidates["recent"]=rate(latest,cycle,dedup=True)
+            if latest:
+                candidates["recent"]=rate(latest,cycle,dedup=True)
         learned,chosen,scores=select(candidates,verify,a,"previous")
         reject=assess(raw,verify,a)>scores[chosen]+MARGIN
         conflicts=sum(len({tuple(r["body"]["wins"]) for r in offers if r["origin"]==o})>1
@@ -154,16 +160,20 @@ def forecast(tape,goal,rates,group,solo):
         p[f]=posterior(p[f],tape[a][f][j],rates[a][f])
         links[f"{'AB'[a]}:{f}"]+=1
     if group in "AB":
-        for f in (0,1,0,1): probe(solo,f)
+        for f in (0,1,0,1):
+            probe(solo,f)
     elif group in "CDE":
-        for f in (0,1,0,1): probe(f,f)
+        for f in (0,1,0,1):
+            probe(f,f)
     else:
         # New connectivity: select a specialist by verified reliability.
         # Two-step planning uses possible observations, never future tape.
         specialists=tuple(max(range(2),key=lambda a:abs(rates[a][f]-.5)) for f in range(2))
-        for f in (0,1): probe(specialists[f],f)
+        for f in (0,1):
+            probe(specialists[f],f)
         def risk(state):
-            v=prob(goal,*state); return v*(1-v)
+            v=prob(goal,*state)
+            return v*(1-v)
         def expected(state,f,depth):
             nonlocal work
             work+=1
@@ -176,7 +186,7 @@ def forecast(tape,goal,rates,group,solo):
                 vals.append(risk(z) if depth==1 else min(expected(z,k,depth-1) for k in (0,1)))
             return (1-w)*vals[0]+w*vals[1]
         for depth in (2,1):
-            f=min(range(2),key=lambda f:expected(p,f,depth))
+            f=min(range(2),key=lambda f,d=depth:expected(p,f,d))
             probe(specialists[f],f)
     assert sum(links.values())==BUDGET
     return prob(goal,*p),links,work
@@ -186,7 +196,8 @@ def summarize(predictions):
     # No labels feed back into the learner.
     n=len(predictions)
     buckets=[[] for _ in range(10)]
-    for p,y in predictions: buckets[min(9,int(10*p))].append((p,y))
+    for p,y in predictions:
+        buckets[min(9,int(10*p))].append((p,y))
     return {"n":n,"brier":statistics.mean((p-y)**2 for p,y in predictions),
             "accuracy":statistics.mean(int((p>=.5)==y) for p,y in predictions),
             "log_loss":-statistics.mean(math.log(max(1e-12,p if y else 1-p)) for p,y in predictions),
@@ -194,12 +205,14 @@ def summarize(predictions):
                        for b in buckets if b)}
 
 def paired_ci(diffs,seed=527):
-    r=random.Random(seed); n=len(diffs)
+    r=random.Random(seed)
+    n=len(diffs)
     boot=sorted(statistics.mean(r.choices(diffs,k=n)) for _ in range(2000))
     return [boot[50],boot[1949]]
 
 def run(seed=41100731,repeats=8):
-    if repeats<2: raise ValueError("At least two seed clusters")
+    if repeats<2:
+        raise ValueError("At least two seed clusters")
     results=[]
     by={g:[] for g in GROUPS}
     elapsed=Counter()
@@ -234,10 +247,14 @@ def run(seed=41100731,repeats=8):
                 operations=0
                 for i,(goal,tape,_,y) in enumerate(test):
                     p,used,work=forecast(tape,goal,rates,g,(i//4+i%4)%2)
-                    predictions.append((p,y)); links.update(used); operations+=work
-                    if goal=="implies": transfer.append((p,y))
+                    predictions.append((p,y))
+                    links.update(used)
+                    operations+=work
+                    if goal=="implies":
+                        transfer.append((p,y))
                 assert before_test==[memory.fingerprint(w) for w in "AB"]
-                if g in "BDEF": previous[g]=before_test
+                if g in "BDEF":
+                    previous[g]=before_test
                 elapsed[g]+=time.perf_counter()-start
                 value=summarize(predictions)
                 record=dict(seed=rep,regime=regime,scenario=scenario,cycle=cycle,
@@ -245,7 +262,8 @@ def run(seed=41100731,repeats=8):
                             probes=sum(links.values()),planning_evaluations=operations,training_cases=len(train),
                             verification_cases=VERIFY if g in "EF" else 0,
                             calibration=audit,restored=bool(cycle and g in "BDEF"))
-                by[g].append(record); results.append(record)
+                by[g].append(record)
+                results.append(record)
     def metric(records,key="brier",field="metrics"):
         return statistics.mean(r[field][key] for r in records)
     summary={}
@@ -289,7 +307,8 @@ def main():
     p.add_argument("--compact",action="store_true",help="Save summaries only (reproducible from seed)")
     a=p.parse_args()
     result=run(a.seed,a.repeats)
-    if a.compact: result.pop("details")
+    if a.compact:
+        result.pop("details")
     Path(a.output).write_text(json.dumps(result,indent=2,allow_nan=False)+"\n",encoding="utf-8")
     print(json.dumps(result["groups"],indent=2))
 if __name__=="__main__":

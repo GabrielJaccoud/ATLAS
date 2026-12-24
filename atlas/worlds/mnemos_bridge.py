@@ -8,7 +8,6 @@ from __future__ import annotations
 import argparse
 import json
 import tempfile
-from dataclasses import asdict
 from pathlib import Path
 from atlas.worlds.evolution import EvolutionPair, checkpoint, restore, state_digest
 from atlas.worlds.mnemos import Memory, canonical
@@ -40,8 +39,10 @@ class PersistentPair:
             self.pair=EvolutionPair(seed,regime,rounds,full)
             self.persist()
 
-    def __enter__(self): return self
-    def __exit__(self,*exc): self.memory.db.close()
+    def __enter__(self):
+        return self
+    def __exit__(self,*exc):
+        self.memory.db.close()
 
     def persist(self):
         pair=self.pair
@@ -57,7 +58,7 @@ class PersistentPair:
             for who,mind in pair.lab.minds.items():
                 for version in mind.versions:
                     self.memory._append(who,"private",version["cycle"],"metacognition",version["hash"],version)
-                for task,versions in pair.organisms[who].versions.items():
+                for versions in pair.organisms[who].versions.values():
                     for v in versions:
                         self.memory._append(who,"private",v["cycle"],"skill_revision",v["version"],v)
             # Published offers and constructive feedback are already addressed
@@ -100,10 +101,12 @@ def main():
     p.add_argument("--compact",action="store_true")
     p.add_argument("--steps",type=int,default=1)
     a=p.parse_args()
-    if a.steps<0: p.error("steps must be nonnegative")
+    if a.steps<0:
+        p.error("steps must be nonnegative")
     with PersistentPair(a.db,seed=a.seed,regime=a.regime,rounds=a.rounds,full=not a.compact) as runner:
         before=runner.status()
-        for _ in range(min(a.steps,runner.pair.rounds-runner.pair.cycle)): runner.step()
+        for _ in range(min(a.steps,runner.pair.rounds-runner.pair.cycle)):
+            runner.step()
         print(json.dumps({"before":before,"after":runner.status()},indent=2))
 if __name__=="__main__":
     main()

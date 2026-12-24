@@ -47,11 +47,14 @@ class MemoryTests(unittest.TestCase):
     def test_semantic_adapter_never_indexes_private_or_trusts_payload(self):
         class Stub(SemanticIndex):
             def __init__(self):
-                super().__init__(); self.calls=[]
+                super().__init__()
+                self.calls=[]
             def call(self,service,method,path,body=None):
                 self.calls.append((service,method,path,body))
-                if service=="ollama": return {"embeddings":[[1.,0.]]}
-                if method=="GET": return {"result":{"config":{"params":{"vectors":{"size":2,"distance":"Cosine"}}}}}
+                if service=="ollama":
+                    return {"embeddings":[[1.,0.]]}
+                if method=="GET":
+                    return {"result":{"config":{"params":{"vectors":{"size":2,"distance":"Cosine"}}}}}
                 if path.endswith("query"):
                     return {"result":{"points":[{"payload":{"memory_id":shared}},
                                                 {"payload":{"memory_id":private,"scope":"shared","text":"spoof"}}]}}
@@ -112,7 +115,7 @@ class MemoryTests(unittest.TestCase):
         d=run(seed=713,repeats=2)
         self.assertEqual(d["sessions"],24)
         self.assertEqual(len(d["groups"]),6)
-        for g,v in d["groups"].items():
+        for v in d["groups"].values():
             self.assertEqual(v["probes"],v["predictions"]*4)
             self.assertEqual(v["predictions"],24*6*96)
         self.assertEqual(d["groups"]["A"]["restart_checks"],0)
