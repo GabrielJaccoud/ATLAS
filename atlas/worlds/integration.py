@@ -202,6 +202,9 @@ class IntegratedOrganism:
     def __init__(self, config=IntegrationConfig()):
         config.validate()
         self.c = config
+        # Scenario validation bounds the initial physiology setup; a continuous
+        # experiment may explicitly extend its clock without rebuilding anatomy.
+        self.tick_budget = config.steps
         self.tension = TENSIONS[config.regime]
         duration = config.steps*config.dt
         anatomy = AggregateConfig(seed=config.seed, duration=duration, dt=config.dt,
@@ -235,7 +238,7 @@ class IntegratedOrganism:
         return forecasts["embodied"]
 
     def step(self):
-        if len(self.trace) >= self.c.steps:
+        if len(self.trace) >= self.tick_budget:
             raise RuntimeError("Configured experiment already complete")
         if self.c.regime == "ramp":
             phase = ("low", "medium", "high")[min(2, 3*len(self.trace)//self.c.steps)]
