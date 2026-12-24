@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261224T134221Z",
+  "producer": "atlas-vigilancia-critica",
+  "generated_at": "2026-12-24T13:42:21Z",
+  "report_path": "docs/research/reports/2026-12-24/atlas-vigilancia-critica-20261224T134221Z.md",
+  "report": "Triagem parcial: preprint arXiv:2612.13528 (08/12) sobre topologia informada pelo conectoma; 120 sujeitos de treino e 60 de teste, ganho frente a layouts aleatórios, sem vantagem quântica. NASA e DARPA consultadas; AARO retornou documentação histórica; IARPA sem retorno qualificado. Metrologia DOI 10.1038/s41534-026-01440-7 já discutida. Nenhum alerta crítico qualificado. Deduplicação global incompleta; ingestão pausada.",
+  "findings": []
+}
