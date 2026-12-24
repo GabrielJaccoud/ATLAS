@@ -1,0 +1,52 @@
+{
+  "first_process": {
+    "before": {
+      "completed": 0,
+      "rounds": 2,
+      "state_hash": "da14d6622277836a42eaacddcd08813e1f8b5d3c91a6e329b43ba2d3ab16774b",
+      "private_counts": {
+        "A": 0,
+        "B": 0
+      },
+      "shared_count": 0,
+      "full": true
+    },
+    "after": {
+      "completed": 1,
+      "rounds": 2,
+      "state_hash": "301efd28861cdadbc5fb4e8029a9155fa091a8ce1b8cbabe33930bbb11f57155",
+      "private_counts": {
+        "A": 3,
+        "B": 3
+      },
+      "shared_count": 4,
+      "full": true
+    }
+  },
+  "second_process": {
+    "before": {
+      "completed": 1,
+      "rounds": 2,
+      "state_hash": "301efd28861cdadbc5fb4e8029a9155fa091a8ce1b8cbabe33930bbb11f57155",
+      "private_counts": {
+        "A": 3,
+        "B": 3
+      },
+      "shared_count": 4,
+      "full": true
+    },
+    "after": {
+      "completed": 2,
+      "rounds": 2,
+      "state_hash": "bf5b3318c26d5aa45a99db41a08fb8bb3011861c360155def0d376a2dcafde03",
+      "private_counts": {
+        "A": 6,
+        "B": 6
+      },
+      "shared_count": 8,
+      "full": true
+    }
+  },
+  "exact_boundary_match": true,
+  "scope": "full v0.10 pair; SQLite checkpoint replay and provenance ledger"
+}
