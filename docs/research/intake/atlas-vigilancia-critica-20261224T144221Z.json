@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261224T144221Z",
+  "producer": "atlas-vigilancia-critica",
+  "generated_at": "2026-12-24T14:42:21Z",
+  "report_path": "docs/research/reports/2026-12-24/atlas-vigilancia-critica-20261224T144221Z.md",
+  "report": "Triagem parcial de fontes públicas: Scientific Reports 22/12, RG-RAG, 91,3% segundo avaliador LLM versus 86% InstructRAG; Nature Electronics 21/12, recuperação em memristores, eficiência energética 137 vezes no hardware estudado. DARPA QBI já conhecido; AARO retornou relatório histórico; DOE Genesis inclui metas, não resultados. IARPA sem retorno qualificado. Deduplicação global incompleta; nenhum achado promovido ou alerta qualificado. Ingestão pausada.",
+  "findings": []
+}
