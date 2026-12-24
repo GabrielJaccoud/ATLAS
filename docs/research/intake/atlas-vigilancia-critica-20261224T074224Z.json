@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261224T074224Z",
+  "producer": "atlas-vigilancia-critica",
+  "generated_at": "2026-12-24T07:42:24Z",
+  "report_path": "docs/research/reports/2026-12-24/atlas-vigilancia-critica-20261224T074224Z.md",
+  "report": "Triagem parcial: preprint arXiv:2612.37608v2 (23/12) propõe limite clássico de integração informacional e relata violação em quatro qubits; análise de registros neuronais de caranguejo não demonstra integração quântica biológica. Candidato a benchmark civil NEXUS, sem teste. DARPA, DOE, FDA e AARO consultados; nenhum alerta qualificado. Deduplicação global incompleta; ingestão externa pausada.",
+  "findings": []
+}
