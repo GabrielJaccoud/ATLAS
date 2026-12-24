@@ -1,0 +1,11 @@
+# ATLAS — Vigilância Crítica — 24/12/2026 09:42:19 UTC
+
+Triagem parcial: MIT (23/12) relata leitura indireta de estado atômico por polaritons; NASA (23/12) confirma lançamento LOXSAT, sem resultado de transferência ainda. DARPA e DOE revisados; busca AARO sem retorno qualificado. Nenhum alerta crítico qualificado; deduplicação global incompleta; ingestão externa pausada.
+
+## Evidências
+- MIT News, 23/12/2026: https://news.mit.edu/2026/physicists-use-light-to-see-atom-without-illuminating-it-1223 — relato institucional de experimento físico com leitura indireta de átomo via polaritons, em dezenas de microssegundos. Comparação de velocidade reportada pelos autores, sem auditoria do artigo integral. Interação física conhecida, não evidência psi ou comunicação sem canal.
+- NASA, 23/12/2026: https://www.nasa.gov/blogs/research-and-tech/2026/12/ — lançamento da demonstração LOXSAT de armazenamento e transferência de propelente criogênico; lançamento não comprova sucesso experimental. Propulsão convencional.
+- DARPA: https://www.darpa.mil/news-updates — AMPED já tratado; sem promoção. DOE: https://www.energy.gov/science/listings/office-science-news — financiamento de pesquisa, não capacidade demonstrada. Busca AARO sem retorno qualificado; cobertura parcial de demais domínios.
+
+## RIA / ASAS-ZAZA
+Proposta de avaliação, não candidato validado: comparar inferência indireta por indicadores observáveis com leitura direta em dados sintéticos civis. H0: sem ganho líquido sob orçamento equivalente. Controle: observação direta e estimador convencional; métricas: Brier, latência, custo e perturbação; custo baixo estimado, compatibilidade não auditada, rollback por isolamento. Nenhum teste ou código executado. Não criar módulo antes de consultar inventário. Sem mudança probabilística ou no Programa Anímico–Parapsicológico. Nenhum alerta qualificado na amostra, não garantia de ausência. Deduplicação global e artigo integral pendentes; findings vazio. Glossário: polariton = excitação híbrida luz-matéria; Brier = erro quadrático de previsão probabilística; LOXSAT = Liquid Oxygen Flight Demonstration. ARQUIVO.md consultado; par ausente antes da gravação. Ingestão externa pausada; nenhum deploy.
