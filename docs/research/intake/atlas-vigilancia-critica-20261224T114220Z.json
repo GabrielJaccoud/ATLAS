@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261224T114220Z",
+  "producer": "atlas-vigilancia-critica",
+  "generated_at": "2026-12-24T11:42:20Z",
+  "report_path": "docs/research/reports/2026-12-24/atlas-vigilancia-critica-20261224T114220Z.md",
+  "report": "Triagem parcial de fontes publicas sobre DARPA, programa Altered B e computacao fotonica. Nenhum alerta critico qualificado. Proposta RIA-SYSTEM-EFFICIENCY-001 ainda nao testada. Deduplicacao global incompleta. ARQUIVO.md consultado e ausencia previa do par verificada. Gravacao pendente. Ingestao externa deliberadamente suspensa.",
+  "findings": []
+}
