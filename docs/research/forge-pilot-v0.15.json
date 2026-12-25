@@ -1,0 +1,596 @@
+{
+  "version": "0.15.0",
+  "seed": 152501,
+  "clusters": 3,
+  "sessions_per_mode": 18,
+  "steps": 6,
+  "cases_per_step": 26,
+  "groups": {
+    "fixed": {
+      "metrics": {
+        "brier": 0.14793614441765995,
+        "accuracy": 0.7799145299145299,
+        "ece": 0.07965018843272278,
+        "log_loss": 0.45395366734363163
+      },
+      "transfer_brier": 0.15720200627234215,
+      "predictions": 2808,
+      "coverage": 0.9871794871794872,
+      "grant_gini": 0.2142094017094017,
+      "mean_load": 0.02894230769230769,
+      "max_load": 0.069,
+      "audit": {
+        "proposals": 2808,
+        "grant_parent": 216,
+        "grant_self": 1080,
+        "grants": 1296,
+        "external_attempts": 0,
+        "external_accepted": 0,
+        "conflicts": 0,
+        "duplicates": 0,
+        "verdict_possibility": 908,
+        "labels": 248832,
+        "branches": 6480,
+        "charter_checks": 108,
+        "load_sum_milli": 81270,
+        "load_samples": 2808,
+        "applied": 420,
+        "verdict_contradiction": 302,
+        "verdict_contribution": 59,
+        "max_load_milli": 69,
+        "verdict_error": 27
+      }
+    },
+    "principles": {
+      "metrics": {
+        "brier": 0.14818125764426676,
+        "accuracy": 0.7792022792022792,
+        "ece": 0.07803049563832556,
+        "log_loss": 0.4543688186205855
+      },
+      "transfer_brier": 0.1532297667369078,
+      "predictions": 2808,
+      "coverage": 1.0,
+      "grant_gini": 0.16731956315289648,
+      "mean_load": 0.031996438746438746,
+      "max_load": 0.074,
+      "audit": {
+        "proposals": 7812,
+        "grant_parent": 216,
+        "grant_curiosity": 533,
+        "grant_help": 331,
+        "grant_self": 216,
+        "grants": 1296,
+        "external_attempts": 0,
+        "external_accepted": 0,
+        "conflicts": 0,
+        "duplicates": 0,
+        "verdict_possibility": 794,
+        "labels": 248832,
+        "branches": 6480,
+        "applied": 582,
+        "verdict_contradiction": 372,
+        "verdict_contribution": 105,
+        "charter_checks": 108,
+        "load_sum_milli": 89846,
+        "load_samples": 2808,
+        "verdict_error": 25,
+        "max_load_milli": 74
+      }
+    },
+    "forge_internal": {
+      "metrics": {
+        "brier": 0.14800116518392256,
+        "accuracy": 0.7799145299145299,
+        "ece": 0.0785547031992666,
+        "log_loss": 0.45394261303466393
+      },
+      "transfer_brier": 0.1532297667369078,
+      "predictions": 2808,
+      "coverage": 1.0,
+      "grant_gini": 0.16731956315289648,
+      "mean_load": 0.031996438746438746,
+      "max_load": 0.074,
+      "audit": {
+        "proposals": 7812,
+        "grant_parent": 216,
+        "grant_curiosity": 533,
+        "grant_help": 331,
+        "grant_self": 216,
+        "grants": 1296,
+        "external_attempts": 0,
+        "external_accepted": 0,
+        "conflicts": 0,
+        "duplicates": 0,
+        "tool_designs": 1167,
+        "verdict_possibility": 792,
+        "labels": 248832,
+        "branches": 6480,
+        "applied": 577,
+        "tools_registered": 84,
+        "ascending_tool_offers": 76,
+        "verdict_contradiction": 379,
+        "verdict_contribution": 99,
+        "charter_checks": 108,
+        "load_sum_milli": 89846,
+        "load_samples": 2808,
+        "tool_reuse_attempts": 129,
+        "resilient_redesigns": 461,
+        "verdict_error": 26,
+        "tool_reuse_confirmed": 2,
+        "max_load_milli": 74,
+        "reciprocal_offers": 13
+      }
+    },
+    "forge_external": {
+      "metrics": {
+        "brier": 0.14835033515752535,
+        "accuracy": 0.7781339031339032,
+        "ece": 0.07849727682068663,
+        "log_loss": 0.4546813966067744
+      },
+      "transfer_brier": 0.15432987451089678,
+      "predictions": 2808,
+      "coverage": 1.0,
+      "grant_gini": 0.16731956315289648,
+      "mean_load": 0.031996438746438746,
+      "max_load": 0.074,
+      "audit": {
+        "proposals": 7812,
+        "grant_parent": 216,
+        "grant_curiosity": 533,
+        "grant_help": 331,
+        "grant_self": 216,
+        "grants": 1296,
+        "external_attempts": 10368,
+        "external_accepted": 9720,
+        "conflicts": 648,
+        "duplicates": 1296,
+        "tool_designs": 1163,
+        "verdict_possibility": 797,
+        "labels": 248832,
+        "branches": 6480,
+        "applied": 575,
+        "tools_registered": 87,
+        "ascending_tool_offers": 79,
+        "verdict_contradiction": 371,
+        "verdict_contribution": 102,
+        "charter_checks": 108,
+        "load_sum_milli": 89846,
+        "load_samples": 2808,
+        "tool_reuse_attempts": 133,
+        "resilient_redesigns": 462,
+        "verdict_error": 26,
+        "tool_reuse_confirmed": 2,
+        "max_load_milli": 74,
+        "reciprocal_offers": 12
+      }
+    },
+    "shadow": {
+      "metrics": {
+        "brier": 0.14787909110615274,
+        "accuracy": 0.7795584045584045,
+        "ece": 0.08001700133986873,
+        "log_loss": 0.45365186164917826
+      },
+      "transfer_brier": 0.15433734127965293,
+      "predictions": 2808,
+      "coverage": 1.0,
+      "grant_gini": 0.16731956315289648,
+      "mean_load": 0.03200178062678063,
+      "max_load": 0.074,
+      "audit": {
+        "proposals": 7812,
+        "grant_parent": 216,
+        "grant_curiosity": 532,
+        "grant_help": 332,
+        "grant_self": 216,
+        "grants": 1296,
+        "external_attempts": 10368,
+        "external_accepted": 9720,
+        "conflicts": 648,
+        "duplicates": 1296,
+        "tool_designs": 1296,
+        "verdict_possibility": 798,
+        "labels": 248832,
+        "branches": 6480,
+        "verdict_contradiction": 370,
+        "verdict_contribution": 102,
+        "charter_checks": 108,
+        "load_sum_milli": 89861,
+        "load_samples": 2808,
+        "resilient_redesigns": 551,
+        "verdict_error": 26,
+        "max_load_milli": 74
+      }
+    }
+  },
+  "comparisons": {
+    "fixed->principles": {
+      "gain": -0.0002451132266068079,
+      "cluster_ci95": [
+        -0.0010120695562973459,
+        0.00014618508165997746
+      ],
+      "cluster_differences": [
+        0.0001305447948169447,
+        0.00014618508165997746,
+        -0.0010120695562973459
+      ]
+    },
+    "principles->forge_internal": {
+      "gain": 0.0001800924603442,
+      "cluster_ci95": [
+        0.0,
+        0.0003514259880764148
+      ],
+      "cluster_differences": [
+        0.0,
+        0.0003514259880764148,
+        0.00018885139295618525
+      ]
+    },
+    "forge_internal->forge_external": {
+      "gain": -0.00034916997360278274,
+      "cluster_ci95": [
+        -0.0008554839219913346,
+        0.0
+      ],
+      "cluster_differences": [
+        0.0,
+        -0.0008554839219913346,
+        -0.00019202599881701365
+      ]
+    },
+    "shadow->forge_external": {
+      "gain": -0.0004712440513726009,
+      "cluster_ci95": [
+        -0.0008028000165758997,
+        1.2281015336956802e-05
+      ],
+      "cluster_differences": [
+        1.2281015336956802e-05,
+        -0.0008028000165758997,
+        -0.0006232131528788598
+      ]
+    },
+    "fixed->forge_external": {
+      "gain": -0.0004141907398653906,
+      "cluster_ci95": [
+        -0.0010152441621581743,
+        0.0001305447948169447
+      ],
+      "cluster_differences": [
+        0.0001305447948169447,
+        -0.00035787285225494236,
+        -0.0010152441621581743
+      ]
+    }
+  },
+  "conditions": {
+    "low/stable": {
+      "fixed": 0.10935569954918757,
+      "principles": 0.11053667703994959,
+      "forge_internal": 0.11053667703994959,
+      "forge_external": 0.11053667703994959,
+      "shadow": 0.10997769159226678
+    },
+    "low/shift": {
+      "fixed": 0.12708591920372891,
+      "principles": 0.12491371853299883,
+      "forge_internal": 0.12452447555183933,
+      "forge_external": 0.12593958030850028,
+      "shadow": 0.12546933078811334
+    },
+    "high/stable": {
+      "fixed": 0.16998215227634603,
+      "principles": 0.17095452259661026,
+      "forge_internal": 0.17096063511954152,
+      "forge_external": 0.17096063511954152,
+      "shadow": 0.17076770325632543
+    },
+    "high/shift": {
+      "fixed": 0.1843833843448766,
+      "principles": 0.185552493859039,
+      "forge_internal": 0.18485472890330268,
+      "forge_external": 0.18555279987659895,
+      "shadow": 0.18452789885240656
+    },
+    "ramp/stable": {
+      "fixed": 0.1458461240299219,
+      "principles": 0.14608030959867802,
+      "forge_internal": 0.14608030959867802,
+      "forge_external": 0.14608030959867802,
+      "shadow": 0.14608255662545486
+    },
+    "ramp/shift": {
+      "fixed": 0.15096358710189878,
+      "principles": 0.1510498242383249,
+      "forge_internal": 0.15105016489022424,
+      "forge_external": 0.1510320090018837,
+      "shadow": 0.15044936552234953
+    }
+  },
+  "examples": {
+    "fixed": {
+      "registered_tools": {},
+      "offers": {},
+      "cells": 208,
+      "grants": {
+        "A": 6,
+        "B": 6,
+        "A:01": 2,
+        "A:02": 2,
+        "A:03": 4,
+        "A:04": 4,
+        "A:05": 3,
+        "A:06": 3,
+        "A:07": 4,
+        "A:08": 3,
+        "A:09": 3,
+        "A:10": 3,
+        "A:11": 4,
+        "A:12": 3,
+        "B:01": 2,
+        "B:02": 2,
+        "B:03": 2,
+        "B:04": 2,
+        "B:05": 2,
+        "B:06": 2,
+        "B:07": 2,
+        "B:08": 1,
+        "B:09": 3,
+        "B:10": 2,
+        "B:11": 2,
+        "B:12": 0
+      }
+    },
+    "principles": {
+      "registered_tools": {},
+      "offers": {},
+      "cells": 208,
+      "grants": {
+        "A": 6,
+        "B": 6,
+        "A:01": 3,
+        "A:02": 3,
+        "A:03": 2,
+        "A:04": 2,
+        "A:05": 3,
+        "A:06": 3,
+        "A:07": 2,
+        "A:08": 2,
+        "A:09": 3,
+        "A:10": 3,
+        "A:11": 2,
+        "A:12": 2,
+        "B:01": 3,
+        "B:02": 3,
+        "B:03": 2,
+        "B:04": 3,
+        "B:05": 3,
+        "B:06": 2,
+        "B:07": 2,
+        "B:08": 2,
+        "B:09": 3,
+        "B:10": 2,
+        "B:11": 3,
+        "B:12": 2
+      }
+    },
+    "forge_internal": {
+      "registered_tools": {
+        "A:01": {
+          "forge-2f55aa54743893df": {
+            "left": "conservative",
+            "right": "historical",
+            "mix": 1,
+            "anchor": 2
+          }
+        },
+        "A:09": {
+          "forge-415b0dc96e4a4249": {
+            "left": "recent",
+            "right": "conservative",
+            "mix": 1,
+            "anchor": 2
+          }
+        },
+        "B:08": {
+          "forge-219795910f0b0493": {
+            "left": "conservative",
+            "right": "fresh",
+            "mix": 1,
+            "anchor": 2
+          }
+        }
+      },
+      "offers": {
+        "A": {
+          "forge-415b0dc96e4a4249": {
+            "left": "recent",
+            "right": "conservative",
+            "mix": 1,
+            "anchor": 2
+          }
+        },
+        "B": {
+          "forge-219795910f0b0493": {
+            "left": "conservative",
+            "right": "fresh",
+            "mix": 1,
+            "anchor": 2
+          },
+          "forge-2f55aa54743893df": {
+            "left": "conservative",
+            "right": "historical",
+            "mix": 1,
+            "anchor": 2
+          }
+        },
+        "B:01": {
+          "forge-2f55aa54743893df": {
+            "left": "conservative",
+            "right": "historical",
+            "mix": 1,
+            "anchor": 2
+          }
+        }
+      },
+      "cells": 208,
+      "grants": {
+        "A": 6,
+        "B": 6,
+        "A:01": 3,
+        "A:02": 3,
+        "A:03": 2,
+        "A:04": 2,
+        "A:05": 3,
+        "A:06": 3,
+        "A:07": 2,
+        "A:08": 2,
+        "A:09": 3,
+        "A:10": 3,
+        "A:11": 2,
+        "A:12": 2,
+        "B:01": 3,
+        "B:02": 3,
+        "B:03": 2,
+        "B:04": 3,
+        "B:05": 3,
+        "B:06": 2,
+        "B:07": 2,
+        "B:08": 2,
+        "B:09": 3,
+        "B:10": 2,
+        "B:11": 3,
+        "B:12": 2
+      }
+    },
+    "forge_external": {
+      "registered_tools": {
+        "A:01": {
+          "forge-2f55aa54743893df": {
+            "left": "conservative",
+            "right": "historical",
+            "mix": 1,
+            "anchor": 2
+          }
+        },
+        "A:09": {
+          "forge-415b0dc96e4a4249": {
+            "left": "recent",
+            "right": "conservative",
+            "mix": 1,
+            "anchor": 2
+          }
+        },
+        "B:08": {
+          "forge-219795910f0b0493": {
+            "left": "conservative",
+            "right": "fresh",
+            "mix": 1,
+            "anchor": 2
+          }
+        }
+      },
+      "offers": {
+        "A": {
+          "forge-415b0dc96e4a4249": {
+            "left": "recent",
+            "right": "conservative",
+            "mix": 1,
+            "anchor": 2
+          }
+        },
+        "B": {
+          "forge-219795910f0b0493": {
+            "left": "conservative",
+            "right": "fresh",
+            "mix": 1,
+            "anchor": 2
+          },
+          "forge-2f55aa54743893df": {
+            "left": "conservative",
+            "right": "historical",
+            "mix": 1,
+            "anchor": 2
+          }
+        },
+        "B:01": {
+          "forge-2f55aa54743893df": {
+            "left": "conservative",
+            "right": "historical",
+            "mix": 1,
+            "anchor": 2
+          }
+        }
+      },
+      "cells": 208,
+      "grants": {
+        "A": 6,
+        "B": 6,
+        "A:01": 3,
+        "A:02": 3,
+        "A:03": 2,
+        "A:04": 2,
+        "A:05": 3,
+        "A:06": 3,
+        "A:07": 2,
+        "A:08": 2,
+        "A:09": 3,
+        "A:10": 3,
+        "A:11": 2,
+        "A:12": 2,
+        "B:01": 3,
+        "B:02": 3,
+        "B:03": 2,
+        "B:04": 3,
+        "B:05": 3,
+        "B:06": 2,
+        "B:07": 2,
+        "B:08": 2,
+        "B:09": 3,
+        "B:10": 2,
+        "B:11": 3,
+        "B:12": 2
+      }
+    },
+    "shadow": {
+      "registered_tools": {},
+      "offers": {},
+      "cells": 208,
+      "grants": {
+        "A": 6,
+        "B": 6,
+        "A:01": 3,
+        "A:02": 3,
+        "A:03": 2,
+        "A:04": 2,
+        "A:05": 3,
+        "A:06": 3,
+        "A:07": 2,
+        "A:08": 2,
+        "A:09": 3,
+        "A:10": 3,
+        "A:11": 2,
+        "A:12": 2,
+        "B:01": 3,
+        "B:02": 3,
+        "B:03": 2,
+        "B:04": 3,
+        "B:05": 3,
+        "B:06": 2,
+        "B:07": 2,
+        "B:08": 2,
+        "B:09": 3,
+        "B:10": 2,
+        "B:11": 3,
+        "B:12": 2
+      }
+    }
+  },
+  "synthetic": true,
+  "attempted_labels_per_session": 13824,
+  "final_probes_per_session": 936
+}
