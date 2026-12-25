@@ -378,6 +378,7 @@ def main():
     p.add_argument("--graph",action="store_true")
     p.add_argument("--connect",nargs=2,metavar=("TOPIC","TOPIC"))
     p.add_argument("--semantic",action="store_true")
+    p.add_argument("--model",default="embeddinggemma")
     p.add_argument("--feedback-source",action="append")
     p.add_argument("--assessment",choices=("useful","uncertain","contradicted"))
     p.add_argument("--share",action="store_true")
@@ -392,12 +393,8 @@ def main():
         if a.query and a.semantic:
             if not a.query.strip() or len(a.query)>MAX_QUERY or a.cycle<0 or not 1<=a.limit<=MAX_RESULTS:
                 raise ValueError("Invalid semantic query")
-            from atlas.worlds.mnemos import SemanticIndex
-            idx=SemanticIndex(namespace=str(Path(a.db).resolve()))
-            result=lib.rehydrate(idx.query(m,a.actor[0],a.query,limit=a.limit))
-            # No external calls except explicitly requested loopback query.
-            with lib.db:
-                lib._private(a.actor,a.cycle,{"kind":"retrieval","query":a.query,"sources":[r["id"] for r in result],"method":"semantic"})
+            from atlas.worlds.nexus_local import LocalSemanticBridge
+            result=LocalSemanticBridge(lib,a.model).query(a.actor,a.query,limit=a.limit,cycle=a.cycle)
         elif a.query:
             result=lib.search(a.actor,a.query,cycle=a.cycle,limit=a.limit,graph=not a.lexical)
         elif a.connect:

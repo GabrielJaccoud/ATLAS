@@ -1,0 +1,15 @@
+{
+  "ollama": {
+    "status": "unavailable",
+    "error": "<urlopen error [Errno 111] Connection refused>"
+  },
+  "qdrant": {
+    "status": "unavailable",
+    "error": "<urlopen error [Errno 111] Connection refused>"
+  },
+  "model": {
+    "name": "embeddinggemma",
+    "status": "unverified"
+  },
+  "ready": false
+}

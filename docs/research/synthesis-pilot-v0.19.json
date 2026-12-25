@@ -1,0 +1,3354 @@
+{
+  "version": "0.19.0",
+  "synthetic": true,
+  "seed": 192501,
+  "clusters": 4,
+  "groups": {
+    "single": {
+      "score": 0.7483797391243991,
+      "baseline": 0.6580450756790412,
+      "negative_final": 69,
+      "tasks": {
+        "network": {
+          "score": 0.9569185991786721,
+          "baseline": 0.8208512293941239,
+          "studies": 312,
+          "accepted": 294
+        },
+        "memory": {
+          "score": 0.4795673076923077,
+          "baseline": 0.3605769230769231,
+          "studies": 312,
+          "accepted": 194
+        },
+        "homeostasis": {
+          "score": 0.8727826991704077,
+          "baseline": 0.8070299840304372,
+          "studies": 312,
+          "accepted": 306
+        },
+        "photon": {
+          "score": 0.789863782051282,
+          "baseline": 0.7439903846153846,
+          "studies": 312,
+          "accepted": 90,
+          "fp_rate": 0.30427698574338086,
+          "baseline_fp_rate": 0.4676171079429735,
+          "tp_rate": 0.8809617658651951,
+          "baseline_tp_rate": 0.9487583760346866
+        },
+        "pipeline": {
+          "score": 0.642766307529326,
+          "baseline": 0.5577768572783373,
+          "studies": 312,
+          "accepted": 249
+        }
+      },
+      "audit": {
+        "studies": 1560,
+        "accepted": 1133,
+        "peer_used": 0,
+        "tests": 24960,
+        "observations": 49920,
+        "candidates": 6240
+      }
+    },
+    "fixed_cross": {
+      "score": 0.7623211381475925,
+      "baseline": 0.6580450756790412,
+      "negative_final": 24,
+      "tasks": {
+        "network": {
+          "score": 0.9137340847746346,
+          "baseline": 0.8208512293941239,
+          "studies": 312,
+          "accepted": 285
+        },
+        "memory": {
+          "score": 0.5699118589743589,
+          "baseline": 0.3605769230769231,
+          "studies": 312,
+          "accepted": 251
+        },
+        "homeostasis": {
+          "score": 0.8625339678163094,
+          "baseline": 0.8070299840304372,
+          "studies": 312,
+          "accepted": 311
+        },
+        "photon": {
+          "score": 0.7856570512820513,
+          "baseline": 0.7439903846153846,
+          "studies": 312,
+          "accepted": 97,
+          "fp_rate": 0.3714867617107943,
+          "baseline_fp_rate": 0.4676171079429735,
+          "tp_rate": 0.9377217185652346,
+          "baseline_tp_rate": 0.9487583760346866
+        },
+        "pipeline": {
+          "score": 0.6797687278906082,
+          "baseline": 0.5577768572783373,
+          "studies": 312,
+          "accepted": 295
+        }
+      },
+      "audit": {
+        "studies": 1560,
+        "accepted": 1239,
+        "peer_used": 0,
+        "tests": 24960,
+        "observations": 49920,
+        "candidates": 6240
+      }
+    },
+    "creative": {
+      "score": 0.796488462537049,
+      "baseline": 0.6580450756790412,
+      "negative_final": 16,
+      "tasks": {
+        "network": {
+          "score": 0.9580587960127447,
+          "baseline": 0.8208512293941239,
+          "studies": 312,
+          "accepted": 304
+        },
+        "memory": {
+          "score": 0.6091746794871795,
+          "baseline": 0.3605769230769231,
+          "studies": 312,
+          "accepted": 242
+        },
+        "homeostasis": {
+          "score": 0.8778836277956882,
+          "baseline": 0.8070299840304372,
+          "studies": 312,
+          "accepted": 310
+        },
+        "photon": {
+          "score": 0.8070913461538461,
+          "baseline": 0.7439903846153846,
+          "studies": 312,
+          "accepted": 102,
+          "fp_rate": 0.2940936863543788,
+          "baseline_fp_rate": 0.4676171079429735,
+          "tp_rate": 0.9050059124950729,
+          "baseline_tp_rate": 0.9487583760346866
+        },
+        "pipeline": {
+          "score": 0.7302338632357862,
+          "baseline": 0.5577768572783373,
+          "studies": 312,
+          "accepted": 302
+        }
+      },
+      "audit": {
+        "studies": 1560,
+        "accepted": 1260,
+        "peer_used": 0,
+        "tests": 24960,
+        "observations": 49920,
+        "candidates": 6240
+      }
+    },
+    "collective": {
+      "score": 0.8048436792832485,
+      "baseline": 0.6580450756790412,
+      "negative_final": 12,
+      "tasks": {
+        "network": {
+          "score": 0.9618540340800267,
+          "baseline": 0.8208512293941239,
+          "studies": 312,
+          "accepted": 305
+        },
+        "memory": {
+          "score": 0.6370192307692307,
+          "baseline": 0.3605769230769231,
+          "studies": 312,
+          "accepted": 248
+        },
+        "homeostasis": {
+          "score": 0.8801102338526018,
+          "baseline": 0.8070299840304372,
+          "studies": 312,
+          "accepted": 311
+        },
+        "photon": {
+          "score": 0.8028846153846154,
+          "baseline": 0.7439903846153846,
+          "studies": 312,
+          "accepted": 100,
+          "fp_rate": 0.3079429735234216,
+          "baseline_fp_rate": 0.4676171079429735,
+          "tp_rate": 0.9101300748916042,
+          "baseline_tp_rate": 0.9487583760346866
+        },
+        "pipeline": {
+          "score": 0.7423502823297683,
+          "baseline": 0.5577768572783373,
+          "studies": 312,
+          "accepted": 303
+        }
+      },
+      "audit": {
+        "studies": 1560,
+        "accepted": 1267,
+        "peer_used": 406,
+        "tests": 24960,
+        "observations": 49920,
+        "candidates": 6240
+      }
+    }
+  },
+  "comparisons": {
+    "single->fixed_cross": {
+      "delta": 0.013941399023193357,
+      "cluster_ci95": [
+        0.008833462513403056,
+        0.021144360500692683
+      ],
+      "differences": [
+        0.013269096411084869,
+        0.01008871803812339,
+        0.024829574654882447,
+        0.007578206988682723
+      ]
+    },
+    "fixed_cross->creative": {
+      "delta": 0.034167324389456494,
+      "cluster_ci95": [
+        0.028792472375003764,
+        0.039542176403909224
+      ],
+      "differences": [
+        0.031051863728615015,
+        0.0401562525504926,
+        0.026533081021392513,
+        0.03892810025732585
+      ]
+    },
+    "creative->collective": {
+      "delta": 0.008355216746199629,
+      "cluster_ci95": [
+        0.006560962476098081,
+        0.009747917189211697
+      ],
+      "differences": [
+        0.010141102753056797,
+        0.005766223085163502,
+        0.008945180648901818,
+        0.008568360497676397
+      ]
+    }
+  },
+  "conditions": {
+    "stable": {
+      "single": {
+        "score": 0.8063785839016868,
+        "baseline": 0.7210884549793238,
+        "negative_final": 25,
+        "tasks": {
+          "network": {
+            "score": 0.9873899579628808,
+            "baseline": 0.8237740361043737,
+            "studies": 104,
+            "accepted": 103
+          },
+          "memory": {
+            "score": 0.5204326923076923,
+            "baseline": 0.39122596153846156,
+            "studies": 104,
+            "accepted": 70
+          },
+          "homeostasis": {
+            "score": 0.9132716277701709,
+            "baseline": 0.8469624965797652,
+            "studies": 104,
+            "accepted": 104
+          },
+          "photon": {
+            "score": 0.9128605769230769,
+            "baseline": 0.9158653846153846,
+            "studies": 104,
+            "accepted": 2,
+            "fp_rate": 0.04389086595492289,
+            "baseline_fp_rate": 0.04151838671411625,
+            "tp_rate": 0.8684531059683313,
+            "baseline_tp_rate": 0.8721071863580999
+          },
+          "pipeline": {
+            "score": 0.6979380645446129,
+            "baseline": 0.6276143960586341,
+            "studies": 104,
+            "accepted": 86
+          }
+        },
+        "audit": {
+          "studies": 520,
+          "accepted": 365,
+          "peer_used": 0,
+          "tests": 8320,
+          "observations": 16640,
+          "candidates": 2080
+        }
+      },
+      "fixed_cross": {
+        "score": 0.826596245335081,
+        "baseline": 0.7210884549793238,
+        "negative_final": 7,
+        "tasks": {
+          "network": {
+            "score": 0.9252970186337863,
+            "baseline": 0.8237740361043737,
+            "studies": 104,
+            "accepted": 97
+          },
+          "memory": {
+            "score": 0.6496394230769231,
+            "baseline": 0.39122596153846156,
+            "studies": 104,
+            "accepted": 92
+          },
+          "homeostasis": {
+            "score": 0.8950677207024487,
+            "baseline": 0.8469624965797652,
+            "studies": 104,
+            "accepted": 104
+          },
+          "photon": {
+            "score": 0.9146634615384616,
+            "baseline": 0.9158653846153846,
+            "studies": 104,
+            "accepted": 3,
+            "fp_rate": 0.04389086595492289,
+            "baseline_fp_rate": 0.04151838671411625,
+            "tp_rate": 0.8721071863580999,
+            "baseline_tp_rate": 0.8721071863580999
+          },
+          "pipeline": {
+            "score": 0.7483136027237853,
+            "baseline": 0.6276143960586341,
+            "studies": 104,
+            "accepted": 100
+          }
+        },
+        "audit": {
+          "studies": 520,
+          "accepted": 396,
+          "peer_used": 0,
+          "tests": 8320,
+          "observations": 16640,
+          "candidates": 2080
+        }
+      },
+      "creative": {
+        "score": 0.8723110659394602,
+        "baseline": 0.7210884549793238,
+        "negative_final": 2,
+        "tasks": {
+          "network": {
+            "score": 0.9785222961086916,
+            "baseline": 0.8237740361043737,
+            "studies": 104,
+            "accepted": 103
+          },
+          "memory": {
+            "score": 0.7403846153846154,
+            "baseline": 0.39122596153846156,
+            "studies": 104,
+            "accepted": 95
+          },
+          "homeostasis": {
+            "score": 0.9126626368872758,
+            "baseline": 0.8469624965797652,
+            "studies": 104,
+            "accepted": 104
+          },
+          "photon": {
+            "score": 0.9152644230769231,
+            "baseline": 0.9158653846153846,
+            "studies": 104,
+            "accepted": 4,
+            "fp_rate": 0.045077105575326216,
+            "baseline_fp_rate": 0.04151838671411625,
+            "tp_rate": 0.8745432399512789,
+            "baseline_tp_rate": 0.8721071863580999
+          },
+          "pipeline": {
+            "score": 0.814721358239795,
+            "baseline": 0.6276143960586341,
+            "studies": 104,
+            "accepted": 102
+          }
+        },
+        "audit": {
+          "studies": 520,
+          "accepted": 408,
+          "peer_used": 0,
+          "tests": 8320,
+          "observations": 16640,
+          "candidates": 2080
+        }
+      },
+      "collective": {
+        "score": 0.8825472669470692,
+        "baseline": 0.7210884549793238,
+        "negative_final": 1,
+        "tasks": {
+          "network": {
+            "score": 0.978519362086502,
+            "baseline": 0.8237740361043737,
+            "studies": 104,
+            "accepted": 103
+          },
+          "memory": {
+            "score": 0.7866586538461539,
+            "baseline": 0.39122596153846156,
+            "studies": 104,
+            "accepted": 99
+          },
+          "homeostasis": {
+            "score": 0.9132004088035445,
+            "baseline": 0.8469624965797652,
+            "studies": 104,
+            "accepted": 104
+          },
+          "photon": {
+            "score": 0.9134615384615384,
+            "baseline": 0.9158653846153846,
+            "studies": 104,
+            "accepted": 3,
+            "fp_rate": 0.045077105575326216,
+            "baseline_fp_rate": 0.04151838671411625,
+            "tp_rate": 0.8708891595615104,
+            "baseline_tp_rate": 0.8721071863580999
+          },
+          "pipeline": {
+            "score": 0.8208963715376073,
+            "baseline": 0.6276143960586341,
+            "studies": 104,
+            "accepted": 103
+          }
+        },
+        "audit": {
+          "studies": 520,
+          "accepted": 412,
+          "peer_used": 137,
+          "tests": 8320,
+          "observations": 16640,
+          "candidates": 2080
+        }
+      }
+    },
+    "noise": {
+      "single": {
+        "score": 0.7328264060063034,
+        "baseline": 0.6510173740350615,
+        "negative_final": 21,
+        "tasks": {
+          "network": {
+            "score": 0.9492459128137851,
+            "baseline": 0.8209743012668446,
+            "studies": 104,
+            "accepted": 98
+          },
+          "memory": {
+            "score": 0.4855769230769231,
+            "baseline": 0.32091346153846156,
+            "studies": 104,
+            "accepted": 69
+          },
+          "homeostasis": {
+            "score": 0.852327105932048,
+            "baseline": 0.8232117984454792,
+            "studies": 104,
+            "accepted": 98
+          },
+          "photon": {
+            "score": 0.7512019230769231,
+            "baseline": 0.7469951923076923,
+            "studies": 104,
+            "accepted": 26,
+            "fp_rate": 0.42663378545006164,
+            "baseline_fp_rate": 0.48951911220715166,
+            "tp_rate": 0.9202813599062134,
+            "baseline_tp_rate": 0.9718640093786636
+          },
+          "pipeline": {
+            "score": 0.625780165131838,
+            "baseline": 0.5429921166168299,
+            "studies": 104,
+            "accepted": 79
+          }
+        },
+        "audit": {
+          "studies": 520,
+          "accepted": 370,
+          "peer_used": 0,
+          "tests": 8320,
+          "observations": 16640,
+          "candidates": 2080
+        }
+      },
+      "fixed_cross": {
+        "score": 0.7446268102623782,
+        "baseline": 0.6510173740350615,
+        "negative_final": 11,
+        "tasks": {
+          "network": {
+            "score": 0.9063149548043841,
+            "baseline": 0.8209743012668446,
+            "studies": 104,
+            "accepted": 93
+          },
+          "memory": {
+            "score": 0.5300480769230769,
+            "baseline": 0.32091346153846156,
+            "studies": 104,
+            "accepted": 87
+          },
+          "homeostasis": {
+            "score": 0.8593227832021977,
+            "baseline": 0.8232117984454792,
+            "studies": 104,
+            "accepted": 103
+          },
+          "photon": {
+            "score": 0.7638221153846154,
+            "baseline": 0.7469951923076923,
+            "studies": 104,
+            "accepted": 28,
+            "fp_rate": 0.4401972872996301,
+            "baseline_fp_rate": 0.48951911220715166,
+            "tp_rate": 0.9577960140679953,
+            "baseline_tp_rate": 0.9718640093786636
+          },
+          "pipeline": {
+            "score": 0.6636261209976169,
+            "baseline": 0.5429921166168299,
+            "studies": 104,
+            "accepted": 95
+          }
+        },
+        "audit": {
+          "studies": 520,
+          "accepted": 406,
+          "peer_used": 0,
+          "tests": 8320,
+          "observations": 16640,
+          "candidates": 2080
+        }
+      },
+      "creative": {
+        "score": 0.7821202486052653,
+        "baseline": 0.6510173740350615,
+        "negative_final": 6,
+        "tasks": {
+          "network": {
+            "score": 0.9430353449954076,
+            "baseline": 0.8209743012668446,
+            "studies": 104,
+            "accepted": 99
+          },
+          "memory": {
+            "score": 0.6087740384615384,
+            "baseline": 0.32091346153846156,
+            "studies": 104,
+            "accepted": 91
+          },
+          "homeostasis": {
+            "score": 0.8691376766982627,
+            "baseline": 0.8232117984454792,
+            "studies": 104,
+            "accepted": 102
+          },
+          "photon": {
+            "score": 0.7674278846153846,
+            "baseline": 0.7469951923076923,
+            "studies": 104,
+            "accepted": 29,
+            "fp_rate": 0.4081381011097411,
+            "baseline_fp_rate": 0.48951911220715166,
+            "tp_rate": 0.9343493552168816,
+            "baseline_tp_rate": 0.9718640093786636
+          },
+          "pipeline": {
+            "score": 0.7222262982557329,
+            "baseline": 0.5429921166168299,
+            "studies": 104,
+            "accepted": 102
+          }
+        },
+        "audit": {
+          "studies": 520,
+          "accepted": 423,
+          "peer_used": 0,
+          "tests": 8320,
+          "observations": 16640,
+          "candidates": 2080
+        }
+      },
+      "collective": {
+        "score": 0.7864373150453089,
+        "baseline": 0.6510173740350615,
+        "negative_final": 7,
+        "tasks": {
+          "network": {
+            "score": 0.9468570955682234,
+            "baseline": 0.8209743012668446,
+            "studies": 104,
+            "accepted": 100
+          },
+          "memory": {
+            "score": 0.6147836538461539,
+            "baseline": 0.32091346153846156,
+            "studies": 104,
+            "accepted": 90
+          },
+          "homeostasis": {
+            "score": 0.8716442140402259,
+            "baseline": 0.8232117984454792,
+            "studies": 104,
+            "accepted": 103
+          },
+          "photon": {
+            "score": 0.7662259615384616,
+            "baseline": 0.7469951923076923,
+            "studies": 104,
+            "accepted": 31,
+            "fp_rate": 0.4093711467324291,
+            "baseline_fp_rate": 0.48951911220715166,
+            "tp_rate": 0.9331770222743259,
+            "baseline_tp_rate": 0.9718640093786636
+          },
+          "pipeline": {
+            "score": 0.7326756502334798,
+            "baseline": 0.5429921166168299,
+            "studies": 104,
+            "accepted": 102
+          }
+        },
+        "audit": {
+          "studies": 520,
+          "accepted": 426,
+          "peer_used": 109,
+          "tests": 8320,
+          "observations": 16640,
+          "candidates": 2080
+        }
+      }
+    },
+    "shift": {
+      "single": {
+        "score": 0.7059342274652071,
+        "baseline": 0.6020293980227384,
+        "negative_final": 23,
+        "tasks": {
+          "network": {
+            "score": 0.9341199267593503,
+            "baseline": 0.8178053508111535,
+            "studies": 104,
+            "accepted": 93
+          },
+          "memory": {
+            "score": 0.4326923076923077,
+            "baseline": 0.36959134615384615,
+            "studies": 104,
+            "accepted": 55
+          },
+          "homeostasis": {
+            "score": 0.8527493638090043,
+            "baseline": 0.7509156570660674,
+            "studies": 104,
+            "accepted": 104
+          },
+          "photon": {
+            "score": 0.7055288461538461,
+            "baseline": 0.5691105769230769,
+            "studies": 104,
+            "accepted": 62,
+            "fp_rate": 0.4544319600499376,
+            "baseline_fp_rate": 0.8938826466916354,
+            "tp_rate": 0.8539976825028969,
+            "baseline_tp_rate": 0.9988412514484357
+          },
+          "pipeline": {
+            "score": 0.6045806929115269,
+            "baseline": 0.5027240591595477,
+            "studies": 104,
+            "accepted": 84
+          }
+        },
+        "audit": {
+          "studies": 520,
+          "accepted": 398,
+          "peer_used": 0,
+          "tests": 8320,
+          "observations": 16640,
+          "candidates": 2080
+        }
+      },
+      "fixed_cross": {
+        "score": 0.7157403588453183,
+        "baseline": 0.6020293980227384,
+        "negative_final": 6,
+        "tasks": {
+          "network": {
+            "score": 0.9095902808857333,
+            "baseline": 0.8178053508111535,
+            "studies": 104,
+            "accepted": 95
+          },
+          "memory": {
+            "score": 0.5300480769230769,
+            "baseline": 0.36959134615384615,
+            "studies": 104,
+            "accepted": 72
+          },
+          "homeostasis": {
+            "score": 0.8332113995442818,
+            "baseline": 0.7509156570660674,
+            "studies": 104,
+            "accepted": 104
+          },
+          "photon": {
+            "score": 0.6784855769230769,
+            "baseline": 0.5691105769230769,
+            "studies": 104,
+            "accepted": 66,
+            "fp_rate": 0.6466916354556804,
+            "baseline_fp_rate": 0.8938826466916354,
+            "tp_rate": 0.9803012746234068,
+            "baseline_tp_rate": 0.9988412514484357
+          },
+          "pipeline": {
+            "score": 0.6273664599504223,
+            "baseline": 0.5027240591595477,
+            "studies": 104,
+            "accepted": 100
+          }
+        },
+        "audit": {
+          "studies": 520,
+          "accepted": 437,
+          "peer_used": 0,
+          "tests": 8320,
+          "observations": 16640,
+          "candidates": 2080
+        }
+      },
+      "creative": {
+        "score": 0.7350340730664214,
+        "baseline": 0.6020293980227384,
+        "negative_final": 8,
+        "tasks": {
+          "network": {
+            "score": 0.9526187469341351,
+            "baseline": 0.8178053508111535,
+            "studies": 104,
+            "accepted": 102
+          },
+          "memory": {
+            "score": 0.47836538461538464,
+            "baseline": 0.36959134615384615,
+            "studies": 104,
+            "accepted": 56
+          },
+          "homeostasis": {
+            "score": 0.8518505698015263,
+            "baseline": 0.7509156570660674,
+            "studies": 104,
+            "accepted": 104
+          },
+          "photon": {
+            "score": 0.7385817307692307,
+            "baseline": 0.5691105769230769,
+            "studies": 104,
+            "accepted": 69,
+            "fp_rate": 0.44069912609238454,
+            "baseline_fp_rate": 0.8938826466916354,
+            "tp_rate": 0.9049826187717266,
+            "baseline_tp_rate": 0.9988412514484357
+          },
+          "pipeline": {
+            "score": 0.6537539332118306,
+            "baseline": 0.5027240591595477,
+            "studies": 104,
+            "accepted": 98
+          }
+        },
+        "audit": {
+          "studies": 520,
+          "accepted": 429,
+          "peer_used": 0,
+          "tests": 8320,
+          "observations": 16640,
+          "candidates": 2080
+        }
+      },
+      "collective": {
+        "score": 0.7455464558573676,
+        "baseline": 0.6020293980227384,
+        "negative_final": 4,
+        "tasks": {
+          "network": {
+            "score": 0.9601856445853546,
+            "baseline": 0.8178053508111535,
+            "studies": 104,
+            "accepted": 102
+          },
+          "memory": {
+            "score": 0.5096153846153846,
+            "baseline": 0.36959134615384615,
+            "studies": 104,
+            "accepted": 59
+          },
+          "homeostasis": {
+            "score": 0.855486078714035,
+            "baseline": 0.7509156570660674,
+            "studies": 104,
+            "accepted": 104
+          },
+          "photon": {
+            "score": 0.7289663461538461,
+            "baseline": 0.5691105769230769,
+            "studies": 104,
+            "accepted": 66,
+            "fp_rate": 0.4818976279650437,
+            "baseline_fp_rate": 0.8938826466916354,
+            "tp_rate": 0.9246813441483198,
+            "baseline_tp_rate": 0.9988412514484357
+          },
+          "pipeline": {
+            "score": 0.6734788252182176,
+            "baseline": 0.5027240591595477,
+            "studies": 104,
+            "accepted": 98
+          }
+        },
+        "audit": {
+          "studies": 520,
+          "accepted": 429,
+          "peer_used": 160,
+          "tests": 8320,
+          "observations": 16640,
+          "candidates": 2080
+        }
+      }
+    }
+  },
+  "sessions": {
+    "single": [
+      {
+        "cluster": 0,
+        "condition": "stable",
+        "seconds": 0.4116395690000445,
+        "score": 0.8068807535791194,
+        "baseline": 0.7242293068446485,
+        "negative_final": 4,
+        "tasks": {
+          "network": {
+            "score": 0.98436188969343,
+            "baseline": 0.8225891272848342,
+            "studies": 26,
+            "accepted": 25
+          },
+          "memory": {
+            "score": 0.5216346153846154,
+            "baseline": 0.40865384615384615,
+            "studies": 26,
+            "accepted": 17
+          },
+          "homeostasis": {
+            "score": 0.9142830014520394,
+            "baseline": 0.8491875438807601,
+            "studies": 26,
+            "accepted": 26
+          },
+          "photon": {
+            "score": 0.9134615384615384,
+            "baseline": 0.9134615384615384,
+            "studies": 26,
+            "accepted": 0,
+            "fp_rate": 0.050761421319796954,
+            "baseline_fp_rate": 0.050761421319796954,
+            "tp_rate": 0.8812785388127854,
+            "baseline_tp_rate": 0.8812785388127854
+          },
+          "pipeline": {
+            "score": 0.7006627229039738,
+            "baseline": 0.6272544784422632,
+            "studies": 26,
+            "accepted": 21
+          }
+        },
+        "audit": {
+          "studies": 130,
+          "accepted": 89,
+          "peer_used": 0,
+          "tests": 2080,
+          "observations": 4160,
+          "candidates": 520
+        }
+      },
+      {
+        "cluster": 0,
+        "condition": "noise",
+        "seconds": 0.4057822810000289,
+        "score": 0.738270318394526,
+        "baseline": 0.6525630529453506,
+        "negative_final": 3,
+        "tasks": {
+          "network": {
+            "score": 0.9455399199124794,
+            "baseline": 0.8278351187967441,
+            "studies": 26,
+            "accepted": 24
+          },
+          "memory": {
+            "score": 0.5072115384615384,
+            "baseline": 0.3269230769230769,
+            "studies": 26,
+            "accepted": 18
+          },
+          "homeostasis": {
+            "score": 0.8521510291373539,
+            "baseline": 0.8217226086997089,
+            "studies": 26,
+            "accepted": 24
+          },
+          "photon": {
+            "score": 0.75,
+            "baseline": 0.7451923076923077,
+            "studies": 26,
+            "accepted": 7,
+            "fp_rate": 0.42788461538461536,
+            "baseline_fp_rate": 0.49038461538461536,
+            "tp_rate": 0.9278846153846154,
+            "baseline_tp_rate": 0.9807692307692307
+          },
+          "pipeline": {
+            "score": 0.6364491044612582,
+            "baseline": 0.5411421526149153,
+            "studies": 26,
+            "accepted": 21
+          }
+        },
+        "audit": {
+          "studies": 130,
+          "accepted": 94,
+          "peer_used": 0,
+          "tests": 2080,
+          "observations": 4160,
+          "candidates": 520
+        }
+      },
+      {
+        "cluster": 0,
+        "condition": "shift",
+        "seconds": 0.40353655100000196,
+        "score": 0.7201070471236908,
+        "baseline": 0.6111685874154155,
+        "negative_final": 6,
+        "tasks": {
+          "network": {
+            "score": 0.9282069491368156,
+            "baseline": 0.810027906305831,
+            "studies": 26,
+            "accepted": 23
+          },
+          "memory": {
+            "score": 0.4735576923076923,
+            "baseline": 0.40625,
+            "studies": 26,
+            "accepted": 16
+          },
+          "homeostasis": {
+            "score": 0.853806907916375,
+            "baseline": 0.7578111924803127,
+            "studies": 26,
+            "accepted": 26
+          },
+          "photon": {
+            "score": 0.7524038461538461,
+            "baseline": 0.5769230769230769,
+            "studies": 26,
+            "accepted": 19,
+            "fp_rate": 0.3165829145728643,
+            "baseline_fp_rate": 0.8844221105527639,
+            "tp_rate": 0.815668202764977,
+            "baseline_tp_rate": 1.0
+          },
+          "pipeline": {
+            "score": 0.592559840103725,
+            "baseline": 0.504830761367857,
+            "studies": 26,
+            "accepted": 18
+          }
+        },
+        "audit": {
+          "studies": 130,
+          "accepted": 102,
+          "peer_used": 0,
+          "tests": 2080,
+          "observations": 4160,
+          "candidates": 520
+        }
+      },
+      {
+        "cluster": 1,
+        "condition": "stable",
+        "seconds": 0.3935376700000006,
+        "score": 0.8059941821551915,
+        "baseline": 0.7190171738949647,
+        "negative_final": 7,
+        "tasks": {
+          "network": {
+            "score": 0.9880125047443137,
+            "baseline": 0.8166273753630233,
+            "studies": 26,
+            "accepted": 26
+          },
+          "memory": {
+            "score": 0.5048076923076923,
+            "baseline": 0.37740384615384615,
+            "studies": 26,
+            "accepted": 19
+          },
+          "homeostasis": {
+            "score": 0.9129868251349026,
+            "baseline": 0.8465184094429526,
+            "studies": 26,
+            "accepted": 26
+          },
+          "photon": {
+            "score": 0.9278846153846154,
+            "baseline": 0.9278846153846154,
+            "studies": 26,
+            "accepted": 0,
+            "fp_rate": 0.043478260869565216,
+            "baseline_fp_rate": 0.043478260869565216,
+            "tp_rate": 0.8995215311004785,
+            "baseline_tp_rate": 0.8995215311004785
+          },
+          "pipeline": {
+            "score": 0.6962792732044332,
+            "baseline": 0.626651623130386,
+            "studies": 26,
+            "accepted": 22
+          }
+        },
+        "audit": {
+          "studies": 130,
+          "accepted": 93,
+          "peer_used": 0,
+          "tests": 2080,
+          "observations": 4160,
+          "candidates": 520
+        }
+      },
+      {
+        "cluster": 1,
+        "condition": "noise",
+        "seconds": 0.3979427599999781,
+        "score": 0.7417042054874127,
+        "baseline": 0.6583051469906914,
+        "negative_final": 8,
+        "tasks": {
+          "network": {
+            "score": 0.9591018949736584,
+            "baseline": 0.8181721132753647,
+            "studies": 26,
+            "accepted": 26
+          },
+          "memory": {
+            "score": 0.4831730769230769,
+            "baseline": 0.33413461538461536,
+            "studies": 26,
+            "accepted": 15
+          },
+          "homeostasis": {
+            "score": 0.8531523703187583,
+            "baseline": 0.8212269401084697,
+            "studies": 26,
+            "accepted": 25
+          },
+          "photon": {
+            "score": 0.7644230769230769,
+            "baseline": 0.7740384615384616,
+            "studies": 26,
+            "accepted": 8,
+            "fp_rate": 0.3686868686868687,
+            "baseline_fp_rate": 0.4393939393939394,
+            "tp_rate": 0.8853211009174312,
+            "baseline_tp_rate": 0.9678899082568807
+          },
+          "pipeline": {
+            "score": 0.648670608298493,
+            "baseline": 0.543953604646546,
+            "studies": 26,
+            "accepted": 22
+          }
+        },
+        "audit": {
+          "studies": 130,
+          "accepted": 96,
+          "peer_used": 0,
+          "tests": 2080,
+          "observations": 4160,
+          "candidates": 520
+        }
+      },
+      {
+        "cluster": 1,
+        "condition": "shift",
+        "seconds": 0.40551752199996827,
+        "score": 0.708090008113352,
+        "baseline": 0.5963430364603726,
+        "negative_final": 4,
+        "tasks": {
+          "network": {
+            "score": 0.9315601736061018,
+            "baseline": 0.8083983450027498,
+            "studies": 26,
+            "accepted": 22
+          },
+          "memory": {
+            "score": 0.41346153846153844,
+            "baseline": 0.3293269230769231,
+            "studies": 26,
+            "accepted": 12
+          },
+          "homeostasis": {
+            "score": 0.8537324816069015,
+            "baseline": 0.7605637516161606,
+            "studies": 26,
+            "accepted": 26
+          },
+          "photon": {
+            "score": 0.7475961538461539,
+            "baseline": 0.5865384615384616,
+            "studies": 26,
+            "accepted": 17,
+            "fp_rate": 0.39285714285714285,
+            "baseline_fp_rate": 0.8775510204081632,
+            "tp_rate": 0.8727272727272727,
+            "baseline_tp_rate": 1.0
+          },
+          "pipeline": {
+            "score": 0.5940996930460642,
+            "baseline": 0.49688770106756747,
+            "studies": 26,
+            "accepted": 20
+          }
+        },
+        "audit": {
+          "studies": 130,
+          "accepted": 97,
+          "peer_used": 0,
+          "tests": 2080,
+          "observations": 4160,
+          "candidates": 520
+        }
+      },
+      {
+        "cluster": 2,
+        "condition": "stable",
+        "seconds": 0.4026191560000143,
+        "score": 0.8037507600474532,
+        "baseline": 0.7214411538024788,
+        "negative_final": 7,
+        "tasks": {
+          "network": {
+            "score": 0.9870374606971953,
+            "baseline": 0.8249729973566723,
+            "studies": 26,
+            "accepted": 26
+          },
+          "memory": {
+            "score": 0.5192307692307693,
+            "baseline": 0.40384615384615385,
+            "studies": 26,
+            "accepted": 16
+          },
+          "homeostasis": {
+            "score": 0.9133254322957678,
+            "baseline": 0.8458153156148729,
+            "studies": 26,
+            "accepted": 26
+          },
+          "photon": {
+            "score": 0.9086538461538461,
+            "baseline": 0.9086538461538461,
+            "studies": 26,
+            "accepted": 0,
+            "fp_rate": 0.023474178403755867,
+            "baseline_fp_rate": 0.023474178403755867,
+            "tp_rate": 0.8374384236453202,
+            "baseline_tp_rate": 0.8374384236453202
+          },
+          "pipeline": {
+            "score": 0.6905062918596871,
+            "baseline": 0.6239174560408485,
+            "studies": 26,
+            "accepted": 21
+          }
+        },
+        "audit": {
+          "studies": 130,
+          "accepted": 89,
+          "peer_used": 0,
+          "tests": 2080,
+          "observations": 4160,
+          "candidates": 520
+        }
+      },
+      {
+        "cluster": 2,
+        "condition": "noise",
+        "seconds": 0.4230192369999486,
+        "score": 0.7172917347294315,
+        "baseline": 0.6550344104864474,
+        "negative_final": 7,
+        "tasks": {
+          "network": {
+            "score": 0.9481880718904979,
+            "baseline": 0.8219468939190246,
+            "studies": 26,
+            "accepted": 24
+          },
+          "memory": {
+            "score": 0.42788461538461536,
+            "baseline": 0.32211538461538464,
+            "studies": 26,
+            "accepted": 15
+          },
+          "homeostasis": {
+            "score": 0.8526387946004634,
+            "baseline": 0.8233665011299621,
+            "studies": 26,
+            "accepted": 24
+          },
+          "photon": {
+            "score": 0.7596153846153846,
+            "baseline": 0.7644230769230769,
+            "studies": 26,
+            "accepted": 7,
+            "fp_rate": 0.4293193717277487,
+            "baseline_fp_rate": 0.4712041884816754,
+            "tp_rate": 0.92,
+            "baseline_tp_rate": 0.9644444444444444
+          },
+          "pipeline": {
+            "score": 0.5981318071561963,
+            "baseline": 0.5433201958447885,
+            "studies": 26,
+            "accepted": 16
+          }
+        },
+        "audit": {
+          "studies": 130,
+          "accepted": 86,
+          "peer_used": 0,
+          "tests": 2080,
+          "observations": 4160,
+          "candidates": 520
+        }
+      },
+      {
+        "cluster": 2,
+        "condition": "shift",
+        "seconds": 0.4030321699999604,
+        "score": 0.7002481193022375,
+        "baseline": 0.607119069763951,
+        "negative_final": 6,
+        "tasks": {
+          "network": {
+            "score": 0.9234107155352841,
+            "baseline": 0.8223787595705865,
+            "studies": 26,
+            "accepted": 22
+          },
+          "memory": {
+            "score": 0.40865384615384615,
+            "baseline": 0.3629807692307692,
+            "studies": 26,
+            "accepted": 13
+          },
+          "homeostasis": {
+            "score": 0.8525503485704193,
+            "baseline": 0.7480942189305947,
+            "studies": 26,
+            "accepted": 26
+          },
+          "photon": {
+            "score": 0.6923076923076923,
+            "baseline": 0.6009615384615384,
+            "studies": 26,
+            "accepted": 14,
+            "fp_rate": 0.5053763440860215,
+            "baseline_fp_rate": 0.8870967741935484,
+            "tp_rate": 0.8521739130434782,
+            "baseline_tp_rate": 0.9956521739130435
+          },
+          "pipeline": {
+            "score": 0.6243179939439455,
+            "baseline": 0.5011800626262661,
+            "studies": 26,
+            "accepted": 24
+          }
+        },
+        "audit": {
+          "studies": 130,
+          "accepted": 99,
+          "peer_used": 0,
+          "tests": 2080,
+          "observations": 4160,
+          "candidates": 520
+        }
+      },
+      {
+        "cluster": 3,
+        "condition": "stable",
+        "seconds": 0.3917376389999845,
+        "score": 0.8088886398249832,
+        "baseline": 0.7196661853752034,
+        "negative_final": 7,
+        "tasks": {
+          "network": {
+            "score": 0.9901479767165843,
+            "baseline": 0.8309066444129649,
+            "studies": 26,
+            "accepted": 26
+          },
+          "memory": {
+            "score": 0.5360576923076923,
+            "baseline": 0.375,
+            "studies": 26,
+            "accepted": 18
+          },
+          "homeostasis": {
+            "score": 0.9124912521979737,
+            "baseline": 0.8463287173804752,
+            "studies": 26,
+            "accepted": 26
+          },
+          "photon": {
+            "score": 0.9014423076923077,
+            "baseline": 0.9134615384615384,
+            "studies": 26,
+            "accepted": 2,
+            "fp_rate": 0.05752212389380531,
+            "baseline_fp_rate": 0.048672566371681415,
+            "tp_rate": 0.8526315789473684,
+            "baseline_tp_rate": 0.868421052631579
+          },
+          "pipeline": {
+            "score": 0.7043039702103576,
+            "baseline": 0.6326340266210386,
+            "studies": 26,
+            "accepted": 22
+          }
+        },
+        "audit": {
+          "studies": 130,
+          "accepted": 94,
+          "peer_used": 0,
+          "tests": 2080,
+          "observations": 4160,
+          "candidates": 520
+        }
+      },
+      {
+        "cluster": 3,
+        "condition": "noise",
+        "seconds": 0.43106952000005094,
+        "score": 0.7340393654138435,
+        "baseline": 0.6381668857177566,
+        "negative_final": 3,
+        "tasks": {
+          "network": {
+            "score": 0.9441537644785047,
+            "baseline": 0.8159430790762446,
+            "studies": 26,
+            "accepted": 24
+          },
+          "memory": {
+            "score": 0.5240384615384616,
+            "baseline": 0.3004807692307692,
+            "studies": 26,
+            "accepted": 21
+          },
+          "homeostasis": {
+            "score": 0.8513662296716161,
+            "baseline": 0.8265311438437761,
+            "studies": 26,
+            "accepted": 25
+          },
+          "photon": {
+            "score": 0.7307692307692307,
+            "baseline": 0.7043269230769231,
+            "studies": 26,
+            "accepted": 4,
+            "fp_rate": 0.4766355140186916,
+            "baseline_fp_rate": 0.5514018691588785,
+            "tp_rate": 0.9504950495049505,
+            "baseline_tp_rate": 0.9752475247524752
+          },
+          "pipeline": {
+            "score": 0.6198691406114044,
+            "baseline": 0.5435525133610699,
+            "studies": 26,
+            "accepted": 20
+          }
+        },
+        "audit": {
+          "studies": 130,
+          "accepted": 94,
+          "peer_used": 0,
+          "tests": 2080,
+          "observations": 4160,
+          "candidates": 520
+        }
+      },
+      {
+        "cluster": 3,
+        "condition": "shift",
+        "seconds": 0.40833147000000736,
+        "score": 0.6952917353215482,
+        "baseline": 0.5934868984512143,
+        "negative_final": 7,
+        "tasks": {
+          "network": {
+            "score": 0.9533018687591999,
+            "baseline": 0.8304163923654464,
+            "studies": 26,
+            "accepted": 26
+          },
+          "memory": {
+            "score": 0.43509615384615385,
+            "baseline": 0.3798076923076923,
+            "studies": 26,
+            "accepted": 14
+          },
+          "homeostasis": {
+            "score": 0.8509077171423217,
+            "baseline": 0.7371934652372018,
+            "studies": 26,
+            "accepted": 26
+          },
+          "photon": {
+            "score": 0.6298076923076923,
+            "baseline": 0.5120192307692307,
+            "studies": 26,
+            "accepted": 12,
+            "fp_rate": 0.5909090909090909,
+            "baseline_fp_rate": 0.9227272727272727,
+            "tp_rate": 0.8775510204081632,
+            "baseline_tp_rate": 1.0
+          },
+          "pipeline": {
+            "score": 0.6073452445523732,
+            "baseline": 0.5079977115765002,
+            "studies": 26,
+            "accepted": 22
+          }
+        },
+        "audit": {
+          "studies": 130,
+          "accepted": 100,
+          "peer_used": 0,
+          "tests": 2080,
+          "observations": 4160,
+          "candidates": 520
+        }
+      }
+    ],
+    "fixed_cross": [
+      {
+        "cluster": 0,
+        "condition": "stable",
+        "seconds": 0.4150976650000757,
+        "score": 0.8325557182088904,
+        "baseline": 0.7242293068446485,
+        "negative_final": 1,
+        "tasks": {
+          "network": {
+            "score": 0.9317403042790521,
+            "baseline": 0.8225891272848342,
+            "studies": 26,
+            "accepted": 25
+          },
+          "memory": {
+            "score": 0.6826923076923077,
+            "baseline": 0.40865384615384615,
+            "studies": 26,
+            "accepted": 24
+          },
+          "homeostasis": {
+            "score": 0.8958195444891133,
+            "baseline": 0.8491875438807601,
+            "studies": 26,
+            "accepted": 26
+          },
+          "photon": {
+            "score": 0.9134615384615384,
+            "baseline": 0.9134615384615384,
+            "studies": 26,
+            "accepted": 0,
+            "fp_rate": 0.050761421319796954,
+            "baseline_fp_rate": 0.050761421319796954,
+            "tp_rate": 0.8812785388127854,
+            "baseline_tp_rate": 0.8812785388127854
+          },
+          "pipeline": {
+            "score": 0.7390648961224404,
+            "baseline": 0.6272544784422632,
+            "studies": 26,
+            "accepted": 26
+          }
+        },
+        "audit": {
+          "studies": 130,
+          "accepted": 101,
+          "peer_used": 0,
+          "tests": 2080,
+          "observations": 4160,
+          "candidates": 520
+        }
+      },
+      {
+        "cluster": 0,
+        "condition": "noise",
+        "seconds": 0.40684193099991717,
+        "score": 0.7480045581874123,
+        "baseline": 0.6525630529453506,
+        "negative_final": 3,
+        "tasks": {
+          "network": {
+            "score": 0.9152718601723586,
+            "baseline": 0.8278351187967441,
+            "studies": 26,
+            "accepted": 24
+          },
+          "memory": {
+            "score": 0.5336538461538461,
+            "baseline": 0.3269230769230769,
+            "studies": 26,
+            "accepted": 21
+          },
+          "homeostasis": {
+            "score": 0.8578858456729539,
+            "baseline": 0.8217226086997089,
+            "studies": 26,
+            "accepted": 25
+          },
+          "photon": {
+            "score": 0.7596153846153846,
+            "baseline": 0.7451923076923077,
+            "studies": 26,
+            "accepted": 6,
+            "fp_rate": 0.4519230769230769,
+            "baseline_fp_rate": 0.49038461538461536,
+            "tp_rate": 0.9711538461538461,
+            "baseline_tp_rate": 0.9807692307692307
+          },
+          "pipeline": {
+            "score": 0.6735958543225181,
+            "baseline": 0.5411421526149153,
+            "studies": 26,
+            "accepted": 25
+          }
+        },
+        "audit": {
+          "studies": 130,
+          "accepted": 101,
+          "peer_used": 0,
+          "tests": 2080,
+          "observations": 4160,
+          "candidates": 520
+        }
+      },
+      {
+        "cluster": 0,
+        "condition": "shift",
+        "seconds": 0.40737135200004104,
+        "score": 0.724505131934288,
+        "baseline": 0.6111685874154155,
+        "negative_final": 0,
+        "tasks": {
+          "network": {
+            "score": 0.9021570721158649,
+            "baseline": 0.810027906305831,
+            "studies": 26,
+            "accepted": 24
+          },
+          "memory": {
+            "score": 0.5625,
+            "baseline": 0.40625,
+            "studies": 26,
+            "accepted": 20
+          },
+          "homeostasis": {
+            "score": 0.8371418372172059,
+            "baseline": 0.7578111924803127,
+            "studies": 26,
+            "accepted": 26
+          },
+          "photon": {
+            "score": 0.6923076923076923,
+            "baseline": 0.5769230769230769,
+            "studies": 26,
+            "accepted": 17,
+            "fp_rate": 0.6331658291457286,
+            "baseline_fp_rate": 0.8844221105527639,
+            "tp_rate": 0.9907834101382489,
+            "baseline_tp_rate": 1.0
+          },
+          "pipeline": {
+            "score": 0.6284190580306768,
+            "baseline": 0.504830761367857,
+            "studies": 26,
+            "accepted": 25
+          }
+        },
+        "audit": {
+          "studies": 130,
+          "accepted": 112,
+          "peer_used": 0,
+          "tests": 2080,
+          "observations": 4160,
+          "candidates": 520
+        }
+      },
+      {
+        "cluster": 1,
+        "condition": "stable",
+        "seconds": 0.3983687140000711,
+        "score": 0.8176490140086698,
+        "baseline": 0.7190171738949647,
+        "negative_final": 0,
+        "tasks": {
+          "network": {
+            "score": 0.9136745538697707,
+            "baseline": 0.8166273753630233,
+            "studies": 26,
+            "accepted": 23
+          },
+          "memory": {
+            "score": 0.6177884615384616,
+            "baseline": 0.37740384615384615,
+            "studies": 26,
+            "accepted": 21
+          },
+          "homeostasis": {
+            "score": 0.8953289938765469,
+            "baseline": 0.8465184094429526,
+            "studies": 26,
+            "accepted": 26
+          },
+          "photon": {
+            "score": 0.9278846153846154,
+            "baseline": 0.9278846153846154,
+            "studies": 26,
+            "accepted": 0,
+            "fp_rate": 0.043478260869565216,
+            "baseline_fp_rate": 0.043478260869565216,
+            "tp_rate": 0.8995215311004785,
+            "baseline_tp_rate": 0.8995215311004785
+          },
+          "pipeline": {
+            "score": 0.7335684453739548,
+            "baseline": 0.626651623130386,
+            "studies": 26,
+            "accepted": 23
+          }
+        },
+        "audit": {
+          "studies": 130,
+          "accepted": 93,
+          "peer_used": 0,
+          "tests": 2080,
+          "observations": 4160,
+          "candidates": 520
+        }
+      },
+      {
+        "cluster": 1,
+        "condition": "noise",
+        "seconds": 0.412268428999937,
+        "score": 0.7524972095868293,
+        "baseline": 0.6583051469906914,
+        "negative_final": 2,
+        "tasks": {
+          "network": {
+            "score": 0.8956078731642074,
+            "baseline": 0.8181721132753647,
+            "studies": 26,
+            "accepted": 23
+          },
+          "memory": {
+            "score": 0.5504807692307693,
+            "baseline": 0.33413461538461536,
+            "studies": 26,
+            "accepted": 23
+          },
+          "homeostasis": {
+            "score": 0.8583592347522252,
+            "baseline": 0.8212269401084697,
+            "studies": 26,
+            "accepted": 26
+          },
+          "photon": {
+            "score": 0.7884615384615384,
+            "baseline": 0.7740384615384616,
+            "studies": 26,
+            "accepted": 6,
+            "fp_rate": 0.398989898989899,
+            "baseline_fp_rate": 0.4393939393939394,
+            "tp_rate": 0.9587155963302753,
+            "baseline_tp_rate": 0.9678899082568807
+          },
+          "pipeline": {
+            "score": 0.6695766323254063,
+            "baseline": 0.543953604646546,
+            "studies": 26,
+            "accepted": 23
+          }
+        },
+        "audit": {
+          "studies": 130,
+          "accepted": 101,
+          "peer_used": 0,
+          "tests": 2080,
+          "observations": 4160,
+          "candidates": 520
+        }
+      },
+      {
+        "cluster": 1,
+        "condition": "shift",
+        "seconds": 0.4091450089999853,
+        "score": 0.7159083262748271,
+        "baseline": 0.5963430364603726,
+        "negative_final": 1,
+        "tasks": {
+          "network": {
+            "score": 0.9110154590697868,
+            "baseline": 0.8083983450027498,
+            "studies": 26,
+            "accepted": 25
+          },
+          "memory": {
+            "score": 0.5192307692307693,
+            "baseline": 0.3293269230769231,
+            "studies": 26,
+            "accepted": 18
+          },
+          "homeostasis": {
+            "score": 0.8393619018280779,
+            "baseline": 0.7605637516161606,
+            "studies": 26,
+            "accepted": 26
+          },
+          "photon": {
+            "score": 0.6875,
+            "baseline": 0.5865384615384616,
+            "studies": 26,
+            "accepted": 18,
+            "fp_rate": 0.6275510204081632,
+            "baseline_fp_rate": 0.8775510204081632,
+            "tp_rate": 0.9681818181818181,
+            "baseline_tp_rate": 1.0
+          },
+          "pipeline": {
+            "score": 0.6224335012455019,
+            "baseline": 0.49688770106756747,
+            "studies": 26,
+            "accepted": 25
+          }
+        },
+        "audit": {
+          "studies": 130,
+          "accepted": 112,
+          "peer_used": 0,
+          "tests": 2080,
+          "observations": 4160,
+          "candidates": 520
+        }
+      },
+      {
+        "cluster": 2,
+        "condition": "stable",
+        "seconds": 0.43206304099999215,
+        "score": 0.829235772176502,
+        "baseline": 0.7214411538024788,
+        "negative_final": 3,
+        "tasks": {
+          "network": {
+            "score": 0.926239482801465,
+            "baseline": 0.8249729973566723,
+            "studies": 26,
+            "accepted": 25
+          },
+          "memory": {
+            "score": 0.6634615384615384,
+            "baseline": 0.40384615384615385,
+            "studies": 26,
+            "accepted": 24
+          },
+          "homeostasis": {
+            "score": 0.8941949901270372,
+            "baseline": 0.8458153156148729,
+            "studies": 26,
+            "accepted": 26
+          },
+          "photon": {
+            "score": 0.9086538461538461,
+            "baseline": 0.9086538461538461,
+            "studies": 26,
+            "accepted": 0,
+            "fp_rate": 0.023474178403755867,
+            "baseline_fp_rate": 0.023474178403755867,
+            "tp_rate": 0.8374384236453202,
+            "baseline_tp_rate": 0.8374384236453202
+          },
+          "pipeline": {
+            "score": 0.7536290033386234,
+            "baseline": 0.6239174560408485,
+            "studies": 26,
+            "accepted": 25
+          }
+        },
+        "audit": {
+          "studies": 130,
+          "accepted": 100,
+          "peer_used": 0,
+          "tests": 2080,
+          "observations": 4160,
+          "candidates": 520
+        }
+      },
+      {
+        "cluster": 2,
+        "condition": "noise",
+        "seconds": 0.4049419330000319,
+        "score": 0.7424953757323856,
+        "baseline": 0.6550344104864474,
+        "negative_final": 2,
+        "tasks": {
+          "network": {
+            "score": 0.9022343252357015,
+            "baseline": 0.8219468939190246,
+            "studies": 26,
+            "accepted": 21
+          },
+          "memory": {
+            "score": 0.5096153846153846,
+            "baseline": 0.32211538461538464,
+            "studies": 26,
+            "accepted": 19
+          },
+          "homeostasis": {
+            "score": 0.8604122092853311,
+            "baseline": 0.8233665011299621,
+            "studies": 26,
+            "accepted": 26
+          },
+          "photon": {
+            "score": 0.7740384615384616,
+            "baseline": 0.7644230769230769,
+            "studies": 26,
+            "accepted": 7,
+            "fp_rate": 0.4293193717277487,
+            "baseline_fp_rate": 0.4712041884816754,
+            "tp_rate": 0.9466666666666667,
+            "baseline_tp_rate": 0.9644444444444444
+          },
+          "pipeline": {
+            "score": 0.6661764979870489,
+            "baseline": 0.5433201958447885,
+            "studies": 26,
+            "accepted": 24
+          }
+        },
+        "audit": {
+          "studies": 130,
+          "accepted": 97,
+          "peer_used": 0,
+          "tests": 2080,
+          "observations": 4160,
+          "candidates": 520
+        }
+      },
+      {
+        "cluster": 2,
+        "condition": "shift",
+        "seconds": 0.4018059190000258,
+        "score": 0.7240481901348822,
+        "baseline": 0.607119069763951,
+        "negative_final": 2,
+        "tasks": {
+          "network": {
+            "score": 0.9086562935882452,
+            "baseline": 0.8223787595705865,
+            "studies": 26,
+            "accepted": 22
+          },
+          "memory": {
+            "score": 0.5240384615384616,
+            "baseline": 0.3629807692307692,
+            "studies": 26,
+            "accepted": 18
+          },
+          "homeostasis": {
+            "score": 0.8309730822857473,
+            "baseline": 0.7480942189305947,
+            "studies": 26,
+            "accepted": 26
+          },
+          "photon": {
+            "score": 0.7235576923076923,
+            "baseline": 0.6009615384615384,
+            "studies": 26,
+            "accepted": 17,
+            "fp_rate": 0.6021505376344086,
+            "baseline_fp_rate": 0.8870967741935484,
+            "tp_rate": 0.9869565217391304,
+            "baseline_tp_rate": 0.9956521739130435
+          },
+          "pipeline": {
+            "score": 0.6330154209542646,
+            "baseline": 0.5011800626262661,
+            "studies": 26,
+            "accepted": 26
+          }
+        },
+        "audit": {
+          "studies": 130,
+          "accepted": 109,
+          "peer_used": 0,
+          "tests": 2080,
+          "observations": 4160,
+          "candidates": 520
+        }
+      },
+      {
+        "cluster": 3,
+        "condition": "stable",
+        "seconds": 0.4114466649999713,
+        "score": 0.8269444769462617,
+        "baseline": 0.7196661853752034,
+        "negative_final": 3,
+        "tasks": {
+          "network": {
+            "score": 0.9295337335848577,
+            "baseline": 0.8309066444129649,
+            "studies": 26,
+            "accepted": 24
+          },
+          "memory": {
+            "score": 0.6346153846153846,
+            "baseline": 0.375,
+            "studies": 26,
+            "accepted": 23
+          },
+          "homeostasis": {
+            "score": 0.8949273543170974,
+            "baseline": 0.8463287173804752,
+            "studies": 26,
+            "accepted": 26
+          },
+          "photon": {
+            "score": 0.9086538461538461,
+            "baseline": 0.9134615384615384,
+            "studies": 26,
+            "accepted": 3,
+            "fp_rate": 0.05752212389380531,
+            "baseline_fp_rate": 0.048672566371681415,
+            "tp_rate": 0.868421052631579,
+            "baseline_tp_rate": 0.868421052631579
+          },
+          "pipeline": {
+            "score": 0.7669920660601228,
+            "baseline": 0.6326340266210386,
+            "studies": 26,
+            "accepted": 26
+          }
+        },
+        "audit": {
+          "studies": 130,
+          "accepted": 102,
+          "peer_used": 0,
+          "tests": 2080,
+          "observations": 4160,
+          "candidates": 520
+        }
+      },
+      {
+        "cluster": 3,
+        "condition": "noise",
+        "seconds": 0.41674158800003624,
+        "score": 0.7355100975428857,
+        "baseline": 0.6381668857177566,
+        "negative_final": 4,
+        "tasks": {
+          "network": {
+            "score": 0.912145760645269,
+            "baseline": 0.8159430790762446,
+            "studies": 26,
+            "accepted": 25
+          },
+          "memory": {
+            "score": 0.5264423076923077,
+            "baseline": 0.3004807692307692,
+            "studies": 26,
+            "accepted": 24
+          },
+          "homeostasis": {
+            "score": 0.8606338430982804,
+            "baseline": 0.8265311438437761,
+            "studies": 26,
+            "accepted": 26
+          },
+          "photon": {
+            "score": 0.7331730769230769,
+            "baseline": 0.7043269230769231,
+            "studies": 26,
+            "accepted": 9,
+            "fp_rate": 0.4766355140186916,
+            "baseline_fp_rate": 0.5514018691588785,
+            "tp_rate": 0.9554455445544554,
+            "baseline_tp_rate": 0.9752475247524752
+          },
+          "pipeline": {
+            "score": 0.645155499355494,
+            "baseline": 0.5435525133610699,
+            "studies": 26,
+            "accepted": 23
+          }
+        },
+        "audit": {
+          "studies": 130,
+          "accepted": 107,
+          "peer_used": 0,
+          "tests": 2080,
+          "observations": 4160,
+          "candidates": 520
+        }
+      },
+      {
+        "cluster": 3,
+        "condition": "shift",
+        "seconds": 0.4145133929999929,
+        "score": 0.6984997870372757,
+        "baseline": 0.5934868984512143,
+        "negative_final": 3,
+        "tasks": {
+          "network": {
+            "score": 0.9165322987690365,
+            "baseline": 0.8304163923654464,
+            "studies": 26,
+            "accepted": 24
+          },
+          "memory": {
+            "score": 0.5144230769230769,
+            "baseline": 0.3798076923076923,
+            "studies": 26,
+            "accepted": 16
+          },
+          "homeostasis": {
+            "score": 0.8253687768460962,
+            "baseline": 0.7371934652372018,
+            "studies": 26,
+            "accepted": 26
+          },
+          "photon": {
+            "score": 0.6105769230769231,
+            "baseline": 0.5120192307692307,
+            "studies": 26,
+            "accepted": 14,
+            "fp_rate": 0.7136363636363636,
+            "baseline_fp_rate": 0.9227272727272727,
+            "tp_rate": 0.9744897959183674,
+            "baseline_tp_rate": 1.0
+          },
+          "pipeline": {
+            "score": 0.6255978595712458,
+            "baseline": 0.5079977115765002,
+            "studies": 26,
+            "accepted": 24
+          }
+        },
+        "audit": {
+          "studies": 130,
+          "accepted": 104,
+          "peer_used": 0,
+          "tests": 2080,
+          "observations": 4160,
+          "candidates": 520
+        }
+      }
+    ],
+    "creative": [
+      {
+        "cluster": 0,
+        "condition": "stable",
+        "seconds": 0.40648407000003317,
+        "score": 0.870167851610132,
+        "baseline": 0.7242293068446485,
+        "negative_final": 1,
+        "tasks": {
+          "network": {
+            "score": 0.9744249651540853,
+            "baseline": 0.8225891272848342,
+            "studies": 26,
+            "accepted": 25
+          },
+          "memory": {
+            "score": 0.7355769230769231,
+            "baseline": 0.40865384615384615,
+            "studies": 26,
+            "accepted": 24
+          },
+          "homeostasis": {
+            "score": 0.9132821001285598,
+            "baseline": 0.8491875438807601,
+            "studies": 26,
+            "accepted": 26
+          },
+          "photon": {
+            "score": 0.9206730769230769,
+            "baseline": 0.9134615384615384,
+            "studies": 26,
+            "accepted": 1,
+            "fp_rate": 0.050761421319796954,
+            "baseline_fp_rate": 0.050761421319796954,
+            "tp_rate": 0.8949771689497716,
+            "baseline_tp_rate": 0.8812785388127854
+          },
+          "pipeline": {
+            "score": 0.8068821927680151,
+            "baseline": 0.6272544784422632,
+            "studies": 26,
+            "accepted": 25
+          }
+        },
+        "audit": {
+          "studies": 130,
+          "accepted": 101,
+          "peer_used": 0,
+          "tests": 2080,
+          "observations": 4160,
+          "candidates": 520
+        }
+      },
+      {
+        "cluster": 0,
+        "condition": "noise",
+        "seconds": 0.40405593499997394,
+        "score": 0.791052237899217,
+        "baseline": 0.6525630529453506,
+        "negative_final": 3,
+        "tasks": {
+          "network": {
+            "score": 0.9411955969850375,
+            "baseline": 0.8278351187967441,
+            "studies": 26,
+            "accepted": 25
+          },
+          "memory": {
+            "score": 0.6298076923076923,
+            "baseline": 0.3269230769230769,
+            "studies": 26,
+            "accepted": 25
+          },
+          "homeostasis": {
+            "score": 0.8672760567235199,
+            "baseline": 0.8217226086997089,
+            "studies": 26,
+            "accepted": 25
+          },
+          "photon": {
+            "score": 0.7740384615384616,
+            "baseline": 0.7451923076923077,
+            "studies": 26,
+            "accepted": 9,
+            "fp_rate": 0.3894230769230769,
+            "baseline_fp_rate": 0.49038461538461536,
+            "tp_rate": 0.9375,
+            "baseline_tp_rate": 0.9807692307692307
+          },
+          "pipeline": {
+            "score": 0.7429433819413735,
+            "baseline": 0.5411421526149153,
+            "studies": 26,
+            "accepted": 26
+          }
+        },
+        "audit": {
+          "studies": 130,
+          "accepted": 110,
+          "peer_used": 0,
+          "tests": 2080,
+          "observations": 4160,
+          "candidates": 520
+        }
+      },
+      {
+        "cluster": 0,
+        "condition": "shift",
+        "seconds": 0.41096720100006223,
+        "score": 0.7370009100070868,
+        "baseline": 0.6111685874154155,
+        "negative_final": 4,
+        "tasks": {
+          "network": {
+            "score": 0.9453096196238311,
+            "baseline": 0.810027906305831,
+            "studies": 26,
+            "accepted": 25
+          },
+          "memory": {
+            "score": 0.5096153846153846,
+            "baseline": 0.40625,
+            "studies": 26,
+            "accepted": 17
+          },
+          "homeostasis": {
+            "score": 0.8531031377265139,
+            "baseline": 0.7578111924803127,
+            "studies": 26,
+            "accepted": 26
+          },
+          "photon": {
+            "score": 0.7451923076923077,
+            "baseline": 0.5769230769230769,
+            "studies": 26,
+            "accepted": 17,
+            "fp_rate": 0.4371859296482412,
+            "baseline_fp_rate": 0.8844221105527639,
+            "tp_rate": 0.9124423963133641,
+            "baseline_tp_rate": 1.0
+          },
+          "pipeline": {
+            "score": 0.6317841003773965,
+            "baseline": 0.504830761367857,
+            "studies": 26,
+            "accepted": 23
+          }
+        },
+        "audit": {
+          "studies": 130,
+          "accepted": 108,
+          "peer_used": 0,
+          "tests": 2080,
+          "observations": 4160,
+          "candidates": 520
+        }
+      },
+      {
+        "cluster": 1,
+        "condition": "stable",
+        "seconds": 0.3934970489999614,
+        "score": 0.8825417237540408,
+        "baseline": 0.7190171738949647,
+        "negative_final": 0,
+        "tasks": {
+          "network": {
+            "score": 0.9809785226478568,
+            "baseline": 0.8166273753630233,
+            "studies": 26,
+            "accepted": 26
+          },
+          "memory": {
+            "score": 0.7740384615384616,
+            "baseline": 0.37740384615384615,
+            "studies": 26,
+            "accepted": 25
+          },
+          "homeostasis": {
+            "score": 0.9117163707614994,
+            "baseline": 0.8465184094429526,
+            "studies": 26,
+            "accepted": 26
+          },
+          "photon": {
+            "score": 0.9278846153846154,
+            "baseline": 0.9278846153846154,
+            "studies": 26,
+            "accepted": 0,
+            "fp_rate": 0.043478260869565216,
+            "baseline_fp_rate": 0.043478260869565216,
+            "tp_rate": 0.8995215311004785,
+            "baseline_tp_rate": 0.8995215311004785
+          },
+          "pipeline": {
+            "score": 0.8180906484377709,
+            "baseline": 0.626651623130386,
+            "studies": 26,
+            "accepted": 26
+          }
+        },
+        "audit": {
+          "studies": 130,
+          "accepted": 103,
+          "peer_used": 0,
+          "tests": 2080,
+          "observations": 4160,
+          "candidates": 520
+        }
+      },
+      {
+        "cluster": 1,
+        "condition": "noise",
+        "seconds": 0.39820232299996405,
+        "score": 0.7859598853092982,
+        "baseline": 0.6583051469906914,
+        "negative_final": 0,
+        "tasks": {
+          "network": {
+            "score": 0.9436539366541226,
+            "baseline": 0.8181721132753647,
+            "studies": 26,
+            "accepted": 25
+          },
+          "memory": {
+            "score": 0.6081730769230769,
+            "baseline": 0.33413461538461536,
+            "studies": 26,
+            "accepted": 22
+          },
+          "homeostasis": {
+            "score": 0.8705376136010138,
+            "baseline": 0.8212269401084697,
+            "studies": 26,
+            "accepted": 26
+          },
+          "photon": {
+            "score": 0.7884615384615384,
+            "baseline": 0.7740384615384616,
+            "studies": 26,
+            "accepted": 6,
+            "fp_rate": 0.3686868686868687,
+            "baseline_fp_rate": 0.4393939393939394,
+            "tp_rate": 0.9311926605504587,
+            "baseline_tp_rate": 0.9678899082568807
+          },
+          "pipeline": {
+            "score": 0.7189732609067393,
+            "baseline": 0.543953604646546,
+            "studies": 26,
+            "accepted": 25
+          }
+        },
+        "audit": {
+          "studies": 130,
+          "accepted": 104,
+          "peer_used": 0,
+          "tests": 2080,
+          "observations": 4160,
+          "candidates": 520
+        }
+      },
+      {
+        "cluster": 1,
+        "condition": "shift",
+        "seconds": 0.40495534299998326,
+        "score": 0.7380216984584649,
+        "baseline": 0.5963430364603726,
+        "negative_final": 1,
+        "tasks": {
+          "network": {
+            "score": 0.9577322943763656,
+            "baseline": 0.8083983450027498,
+            "studies": 26,
+            "accepted": 26
+          },
+          "memory": {
+            "score": 0.43990384615384615,
+            "baseline": 0.3293269230769231,
+            "studies": 26,
+            "accepted": 14
+          },
+          "homeostasis": {
+            "score": 0.8552103257370455,
+            "baseline": 0.7605637516161606,
+            "studies": 26,
+            "accepted": 26
+          },
+          "photon": {
+            "score": 0.7836538461538461,
+            "baseline": 0.5865384615384616,
+            "studies": 26,
+            "accepted": 20,
+            "fp_rate": 0.3469387755102041,
+            "baseline_fp_rate": 0.8775510204081632,
+            "tp_rate": 0.9,
+            "baseline_tp_rate": 1.0
+          },
+          "pipeline": {
+            "score": 0.6536081798712211,
+            "baseline": 0.49688770106756747,
+            "studies": 26,
+            "accepted": 25
+          }
+        },
+        "audit": {
+          "studies": 130,
+          "accepted": 111,
+          "peer_used": 0,
+          "tests": 2080,
+          "observations": 4160,
+          "candidates": 520
+        }
+      },
+      {
+        "cluster": 2,
+        "condition": "stable",
+        "seconds": 0.4117148579999821,
+        "score": 0.8695234795332837,
+        "baseline": 0.7214411538024788,
+        "negative_final": 0,
+        "tasks": {
+          "network": {
+            "score": 0.9776768071943079,
+            "baseline": 0.8249729973566723,
+            "studies": 26,
+            "accepted": 26
+          },
+          "memory": {
+            "score": 0.7235576923076923,
+            "baseline": 0.40384615384615385,
+            "studies": 26,
+            "accepted": 22
+          },
+          "homeostasis": {
+            "score": 0.913460624984875,
+            "baseline": 0.8458153156148729,
+            "studies": 26,
+            "accepted": 26
+          },
+          "photon": {
+            "score": 0.9086538461538461,
+            "baseline": 0.9086538461538461,
+            "studies": 26,
+            "accepted": 0,
+            "fp_rate": 0.023474178403755867,
+            "baseline_fp_rate": 0.023474178403755867,
+            "tp_rate": 0.8374384236453202,
+            "baseline_tp_rate": 0.8374384236453202
+          },
+          "pipeline": {
+            "score": 0.8242684270256968,
+            "baseline": 0.6239174560408485,
+            "studies": 26,
+            "accepted": 26
+          }
+        },
+        "audit": {
+          "studies": 130,
+          "accepted": 100,
+          "peer_used": 0,
+          "tests": 2080,
+          "observations": 4160,
+          "candidates": 520
+        }
+      },
+      {
+        "cluster": 2,
+        "condition": "noise",
+        "seconds": 0.41329207100000076,
+        "score": 0.773753167502512,
+        "baseline": 0.6550344104864474,
+        "negative_final": 1,
+        "tasks": {
+          "network": {
+            "score": 0.9366196150482747,
+            "baseline": 0.8219468939190246,
+            "studies": 26,
+            "accepted": 24
+          },
+          "memory": {
+            "score": 0.5625,
+            "baseline": 0.32211538461538464,
+            "studies": 26,
+            "accepted": 20
+          },
+          "homeostasis": {
+            "score": 0.8695662584145684,
+            "baseline": 0.8233665011299621,
+            "studies": 26,
+            "accepted": 25
+          },
+          "photon": {
+            "score": 0.7740384615384616,
+            "baseline": 0.7644230769230769,
+            "studies": 26,
+            "accepted": 6,
+            "fp_rate": 0.41361256544502617,
+            "baseline_fp_rate": 0.4712041884816754,
+            "tp_rate": 0.9333333333333333,
+            "baseline_tp_rate": 0.9644444444444444
+          },
+          "pipeline": {
+            "score": 0.7260415025112554,
+            "baseline": 0.5433201958447885,
+            "studies": 26,
+            "accepted": 26
+          }
+        },
+        "audit": {
+          "studies": 130,
+          "accepted": 101,
+          "peer_used": 0,
+          "tests": 2080,
+          "observations": 4160,
+          "candidates": 520
+        }
+      },
+      {
+        "cluster": 2,
+        "condition": "shift",
+        "seconds": 0.41286703900004795,
+        "score": 0.7321019340721516,
+        "baseline": 0.607119069763951,
+        "negative_final": 1,
+        "tasks": {
+          "network": {
+            "score": 0.945605528723458,
+            "baseline": 0.8223787595705865,
+            "studies": 26,
+            "accepted": 25
+          },
+          "memory": {
+            "score": 0.45913461538461536,
+            "baseline": 0.3629807692307692,
+            "studies": 26,
+            "accepted": 12
+          },
+          "homeostasis": {
+            "score": 0.8517909681177538,
+            "baseline": 0.7480942189305947,
+            "studies": 26,
+            "accepted": 26
+          },
+          "photon": {
+            "score": 0.7283653846153846,
+            "baseline": 0.6009615384615384,
+            "studies": 26,
+            "accepted": 17,
+            "fp_rate": 0.478494623655914,
+            "baseline_fp_rate": 0.8870967741935484,
+            "tp_rate": 0.8956521739130435,
+            "baseline_tp_rate": 0.9956521739130435
+          },
+          "pipeline": {
+            "score": 0.6756131735195461,
+            "baseline": 0.5011800626262661,
+            "studies": 26,
+            "accepted": 25
+          }
+        },
+        "audit": {
+          "studies": 130,
+          "accepted": 105,
+          "peer_used": 0,
+          "tests": 2080,
+          "observations": 4160,
+          "candidates": 520
+        }
+      },
+      {
+        "cluster": 3,
+        "condition": "stable",
+        "seconds": 0.4235994670000309,
+        "score": 0.8670112088603841,
+        "baseline": 0.7196661853752034,
+        "negative_final": 1,
+        "tasks": {
+          "network": {
+            "score": 0.9810088894385162,
+            "baseline": 0.8309066444129649,
+            "studies": 26,
+            "accepted": 26
+          },
+          "memory": {
+            "score": 0.7283653846153846,
+            "baseline": 0.375,
+            "studies": 26,
+            "accepted": 24
+          },
+          "homeostasis": {
+            "score": 0.9121914516741688,
+            "baseline": 0.8463287173804752,
+            "studies": 26,
+            "accepted": 26
+          },
+          "photon": {
+            "score": 0.9038461538461539,
+            "baseline": 0.9134615384615384,
+            "studies": 26,
+            "accepted": 3,
+            "fp_rate": 0.061946902654867256,
+            "baseline_fp_rate": 0.048672566371681415,
+            "tp_rate": 0.8631578947368421,
+            "baseline_tp_rate": 0.868421052631579
+          },
+          "pipeline": {
+            "score": 0.8096441647276971,
+            "baseline": 0.6326340266210386,
+            "studies": 26,
+            "accepted": 25
+          }
+        },
+        "audit": {
+          "studies": 130,
+          "accepted": 104,
+          "peer_used": 0,
+          "tests": 2080,
+          "observations": 4160,
+          "candidates": 520
+        }
+      },
+      {
+        "cluster": 3,
+        "condition": "noise",
+        "seconds": 0.43249489699996957,
+        "score": 0.7777157037100338,
+        "baseline": 0.6381668857177566,
+        "negative_final": 2,
+        "tasks": {
+          "network": {
+            "score": 0.9506722312941955,
+            "baseline": 0.8159430790762446,
+            "studies": 26,
+            "accepted": 25
+          },
+          "memory": {
+            "score": 0.6346153846153846,
+            "baseline": 0.3004807692307692,
+            "studies": 26,
+            "accepted": 24
+          },
+          "homeostasis": {
+            "score": 0.8691707780539486,
+            "baseline": 0.8265311438437761,
+            "studies": 26,
+            "accepted": 26
+          },
+          "photon": {
+            "score": 0.7331730769230769,
+            "baseline": 0.7043269230769231,
+            "studies": 26,
+            "accepted": 8,
+            "fp_rate": 0.45794392523364486,
+            "baseline_fp_rate": 0.5514018691588785,
+            "tp_rate": 0.9356435643564357,
+            "baseline_tp_rate": 0.9752475247524752
+          },
+          "pipeline": {
+            "score": 0.7009470476635634,
+            "baseline": 0.5435525133610699,
+            "studies": 26,
+            "accepted": 25
+          }
+        },
+        "audit": {
+          "studies": 130,
+          "accepted": 108,
+          "peer_used": 0,
+          "tests": 2080,
+          "observations": 4160,
+          "candidates": 520
+        }
+      },
+      {
+        "cluster": 3,
+        "condition": "shift",
+        "seconds": 0.4334402010000531,
+        "score": 0.7330117497279827,
+        "baseline": 0.5934868984512143,
+        "negative_final": 2,
+        "tasks": {
+          "network": {
+            "score": 0.9618275450128856,
+            "baseline": 0.8304163923654464,
+            "studies": 26,
+            "accepted": 26
+          },
+          "memory": {
+            "score": 0.5048076923076923,
+            "baseline": 0.3798076923076923,
+            "studies": 26,
+            "accepted": 13
+          },
+          "homeostasis": {
+            "score": 0.8472978476247919,
+            "baseline": 0.7371934652372018,
+            "studies": 26,
+            "accepted": 26
+          },
+          "photon": {
+            "score": 0.6971153846153846,
+            "baseline": 0.5120192307692307,
+            "studies": 26,
+            "accepted": 15,
+            "fp_rate": 0.4954545454545455,
+            "baseline_fp_rate": 0.9227272727272727,
+            "tp_rate": 0.9132653061224489,
+            "baseline_tp_rate": 1.0
+          },
+          "pipeline": {
+            "score": 0.6540102790791589,
+            "baseline": 0.5079977115765002,
+            "studies": 26,
+            "accepted": 25
+          }
+        },
+        "audit": {
+          "studies": 130,
+          "accepted": 105,
+          "peer_used": 0,
+          "tests": 2080,
+          "observations": 4160,
+          "candidates": 520
+        }
+      }
+    ],
+    "collective": [
+      {
+        "cluster": 0,
+        "condition": "stable",
+        "seconds": 0.4173089439999558,
+        "score": 0.8840301494534747,
+        "baseline": 0.7242293068446485,
+        "negative_final": 0,
+        "tasks": {
+          "network": {
+            "score": 0.9800746383404622,
+            "baseline": 0.8225891272848342,
+            "studies": 26,
+            "accepted": 25
+          },
+          "memory": {
+            "score": 0.7956730769230769,
+            "baseline": 0.40865384615384615,
+            "studies": 26,
+            "accepted": 26
+          },
+          "homeostasis": {
+            "score": 0.9152618790367506,
+            "baseline": 0.8491875438807601,
+            "studies": 26,
+            "accepted": 26
+          },
+          "photon": {
+            "score": 0.9134615384615384,
+            "baseline": 0.9134615384615384,
+            "studies": 26,
+            "accepted": 0,
+            "fp_rate": 0.050761421319796954,
+            "baseline_fp_rate": 0.050761421319796954,
+            "tp_rate": 0.8812785388127854,
+            "baseline_tp_rate": 0.8812785388127854
+          },
+          "pipeline": {
+            "score": 0.8156796145055452,
+            "baseline": 0.6272544784422632,
+            "studies": 26,
+            "accepted": 26
+          }
+        },
+        "audit": {
+          "studies": 130,
+          "accepted": 103,
+          "peer_used": 51,
+          "tests": 2080,
+          "observations": 4160,
+          "candidates": 520
+        }
+      },
+      {
+        "cluster": 0,
+        "condition": "noise",
+        "seconds": 0.40519468399998004,
+        "score": 0.7955374104763363,
+        "baseline": 0.6525630529453506,
+        "negative_final": 3,
+        "tasks": {
+          "network": {
+            "score": 0.9514079600233918,
+            "baseline": 0.8278351187967441,
+            "studies": 26,
+            "accepted": 25
+          },
+          "memory": {
+            "score": 0.6225961538461539,
+            "baseline": 0.3269230769230769,
+            "studies": 26,
+            "accepted": 24
+          },
+          "homeostasis": {
+            "score": 0.873376669053771,
+            "baseline": 0.8217226086997089,
+            "studies": 26,
+            "accepted": 26
+          },
+          "photon": {
+            "score": 0.7740384615384616,
+            "baseline": 0.7451923076923077,
+            "studies": 26,
+            "accepted": 8,
+            "fp_rate": 0.3942307692307692,
+            "baseline_fp_rate": 0.49038461538461536,
+            "tp_rate": 0.9423076923076923,
+            "baseline_tp_rate": 0.9807692307692307
+          },
+          "pipeline": {
+            "score": 0.7562678079199031,
+            "baseline": 0.5411421526149153,
+            "studies": 26,
+            "accepted": 26
+          }
+        },
+        "audit": {
+          "studies": 130,
+          "accepted": 109,
+          "peer_used": 46,
+          "tests": 2080,
+          "observations": 4160,
+          "candidates": 520
+        }
+      },
+      {
+        "cluster": 0,
+        "condition": "shift",
+        "seconds": 0.4219479280000087,
+        "score": 0.749076747845795,
+        "baseline": 0.6111685874154155,
+        "negative_final": 1,
+        "tasks": {
+          "network": {
+            "score": 0.9604493506651428,
+            "baseline": 0.810027906305831,
+            "studies": 26,
+            "accepted": 25
+          },
+          "memory": {
+            "score": 0.5408653846153846,
+            "baseline": 0.40625,
+            "studies": 26,
+            "accepted": 15
+          },
+          "homeostasis": {
+            "score": 0.858011163263482,
+            "baseline": 0.7578111924803127,
+            "studies": 26,
+            "accepted": 26
+          },
+          "photon": {
+            "score": 0.7451923076923077,
+            "baseline": 0.5769230769230769,
+            "studies": 26,
+            "accepted": 16,
+            "fp_rate": 0.44221105527638194,
+            "baseline_fp_rate": 0.8844221105527639,
+            "tp_rate": 0.9170506912442397,
+            "baseline_tp_rate": 1.0
+          },
+          "pipeline": {
+            "score": 0.640865532992658,
+            "baseline": 0.504830761367857,
+            "studies": 26,
+            "accepted": 22
+          }
+        },
+        "audit": {
+          "studies": 130,
+          "accepted": 104,
+          "peer_used": 41,
+          "tests": 2080,
+          "observations": 4160,
+          "candidates": 520
+        }
+      },
+      {
+        "cluster": 1,
+        "condition": "stable",
+        "seconds": 0.398926035000045,
+        "score": 0.8884427841196555,
+        "baseline": 0.7190171738949647,
+        "negative_final": 0,
+        "tasks": {
+          "network": {
+            "score": 0.9740172760890582,
+            "baseline": 0.8166273753630233,
+            "studies": 26,
+            "accepted": 26
+          },
+          "memory": {
+            "score": 0.7932692307692307,
+            "baseline": 0.37740384615384615,
+            "studies": 26,
+            "accepted": 26
+          },
+          "homeostasis": {
+            "score": 0.912385977303272,
+            "baseline": 0.8465184094429526,
+            "studies": 26,
+            "accepted": 26
+          },
+          "photon": {
+            "score": 0.9278846153846154,
+            "baseline": 0.9278846153846154,
+            "studies": 26,
+            "accepted": 0,
+            "fp_rate": 0.043478260869565216,
+            "baseline_fp_rate": 0.043478260869565216,
+            "tp_rate": 0.8995215311004785,
+            "baseline_tp_rate": 0.8995215311004785
+          },
+          "pipeline": {
+            "score": 0.8346568210521011,
+            "baseline": 0.626651623130386,
+            "studies": 26,
+            "accepted": 26
+          }
+        },
+        "audit": {
+          "studies": 130,
+          "accepted": 104,
+          "peer_used": 33,
+          "tests": 2080,
+          "observations": 4160,
+          "candidates": 520
+        }
+      },
+      {
+        "cluster": 1,
+        "condition": "noise",
+        "seconds": 0.40116452400002345,
+        "score": 0.79453540144688,
+        "baseline": 0.6583051469906914,
+        "negative_final": 0,
+        "tasks": {
+          "network": {
+            "score": 0.9520075455248088,
+            "baseline": 0.8181721132753647,
+            "studies": 26,
+            "accepted": 26
+          },
+          "memory": {
+            "score": 0.6370192307692307,
+            "baseline": 0.33413461538461536,
+            "studies": 26,
+            "accepted": 22
+          },
+          "homeostasis": {
+            "score": 0.8710867159541037,
+            "baseline": 0.8212269401084697,
+            "studies": 26,
+            "accepted": 26
+          },
+          "photon": {
+            "score": 0.7884615384615384,
+            "baseline": 0.7740384615384616,
+            "studies": 26,
+            "accepted": 7,
+            "fp_rate": 0.3686868686868687,
+            "baseline_fp_rate": 0.4393939393939394,
+            "tp_rate": 0.9311926605504587,
+            "baseline_tp_rate": 0.9678899082568807
+          },
+          "pipeline": {
+            "score": 0.7241019765247177,
+            "baseline": 0.543953604646546,
+            "studies": 26,
+            "accepted": 25
+          }
+        },
+        "audit": {
+          "studies": 130,
+          "accepted": 106,
+          "peer_used": 29,
+          "tests": 2080,
+          "observations": 4160,
+          "candidates": 520
+        }
+      },
+      {
+        "cluster": 1,
+        "condition": "shift",
+        "seconds": 0.41734476299996004,
+        "score": 0.7408437912107592,
+        "baseline": 0.5963430364603726,
+        "negative_final": 1,
+        "tasks": {
+          "network": {
+            "score": 0.9617184396404994,
+            "baseline": 0.8083983450027498,
+            "studies": 26,
+            "accepted": 26
+          },
+          "memory": {
+            "score": 0.4543269230769231,
+            "baseline": 0.3293269230769231,
+            "studies": 26,
+            "accepted": 15
+          },
+          "homeostasis": {
+            "score": 0.8580904798423545,
+            "baseline": 0.7605637516161606,
+            "studies": 26,
+            "accepted": 26
+          },
+          "photon": {
+            "score": 0.7524038461538461,
+            "baseline": 0.5865384615384616,
+            "studies": 26,
+            "accepted": 18,
+            "fp_rate": 0.413265306122449,
+            "baseline_fp_rate": 0.8775510204081632,
+            "tp_rate": 0.9,
+            "baseline_tp_rate": 1.0
+          },
+          "pipeline": {
+            "score": 0.6776792673401725,
+            "baseline": 0.49688770106756747,
+            "studies": 26,
+            "accepted": 25
+          }
+        },
+        "audit": {
+          "studies": 130,
+          "accepted": 110,
+          "peer_used": 41,
+          "tests": 2080,
+          "observations": 4160,
+          "candidates": 520
+        }
+      },
+      {
+        "cluster": 2,
+        "condition": "stable",
+        "seconds": 0.4107293720001053,
+        "score": 0.8823732855529131,
+        "baseline": 0.7214411538024788,
+        "negative_final": 0,
+        "tasks": {
+          "network": {
+            "score": 0.9774803860858473,
+            "baseline": 0.8249729973566723,
+            "studies": 26,
+            "accepted": 26
+          },
+          "memory": {
+            "score": 0.7860576923076923,
+            "baseline": 0.40384615384615385,
+            "studies": 26,
+            "accepted": 23
+          },
+          "homeostasis": {
+            "score": 0.9147092903129039,
+            "baseline": 0.8458153156148729,
+            "studies": 26,
+            "accepted": 26
+          },
+          "photon": {
+            "score": 0.9086538461538461,
+            "baseline": 0.9086538461538461,
+            "studies": 26,
+            "accepted": 0,
+            "fp_rate": 0.023474178403755867,
+            "baseline_fp_rate": 0.023474178403755867,
+            "tp_rate": 0.8374384236453202,
+            "baseline_tp_rate": 0.8374384236453202
+          },
+          "pipeline": {
+            "score": 0.8249652129042755,
+            "baseline": 0.6239174560408485,
+            "studies": 26,
+            "accepted": 26
+          }
+        },
+        "audit": {
+          "studies": 130,
+          "accepted": 101,
+          "peer_used": 25,
+          "tests": 2080,
+          "observations": 4160,
+          "candidates": 520
+        }
+      },
+      {
+        "cluster": 2,
+        "condition": "noise",
+        "seconds": 0.3956155519999811,
+        "score": 0.779307387250669,
+        "baseline": 0.6550344104864474,
+        "negative_final": 1,
+        "tasks": {
+          "network": {
+            "score": 0.9351442786372234,
+            "baseline": 0.8219468939190246,
+            "studies": 26,
+            "accepted": 24
+          },
+          "memory": {
+            "score": 0.5841346153846154,
+            "baseline": 0.32211538461538464,
+            "studies": 26,
+            "accepted": 20
+          },
+          "homeostasis": {
+            "score": 0.8714755399325376,
+            "baseline": 0.8233665011299621,
+            "studies": 26,
+            "accepted": 25
+          },
+          "photon": {
+            "score": 0.7740384615384616,
+            "baseline": 0.7644230769230769,
+            "studies": 26,
+            "accepted": 7,
+            "fp_rate": 0.4083769633507853,
+            "baseline_fp_rate": 0.4712041884816754,
+            "tp_rate": 0.9288888888888889,
+            "baseline_tp_rate": 0.9644444444444444
+          },
+          "pipeline": {
+            "score": 0.7317440407605066,
+            "baseline": 0.5433201958447885,
+            "studies": 26,
+            "accepted": 26
+          }
+        },
+        "audit": {
+          "studies": 130,
+          "accepted": 102,
+          "peer_used": 21,
+          "tests": 2080,
+          "observations": 4160,
+          "candidates": 520
+        }
+      },
+      {
+        "cluster": 2,
+        "condition": "shift",
+        "seconds": 0.40370954299999084,
+        "score": 0.7405334502510705,
+        "baseline": 0.607119069763951,
+        "negative_final": 0,
+        "tasks": {
+          "network": {
+            "score": 0.9529010839775516,
+            "baseline": 0.8223787595705865,
+            "studies": 26,
+            "accepted": 25
+          },
+          "memory": {
+            "score": 0.4735576923076923,
+            "baseline": 0.3629807692307692,
+            "studies": 26,
+            "accepted": 12
+          },
+          "homeostasis": {
+            "score": 0.8546308806141858,
+            "baseline": 0.7480942189305947,
+            "studies": 26,
+            "accepted": 26
+          },
+          "photon": {
+            "score": 0.7283653846153846,
+            "baseline": 0.6009615384615384,
+            "studies": 26,
+            "accepted": 18,
+            "fp_rate": 0.543010752688172,
+            "baseline_fp_rate": 0.8870967741935484,
+            "tp_rate": 0.9478260869565217,
+            "baseline_tp_rate": 0.9956521739130435
+          },
+          "pipeline": {
+            "score": 0.6932122097405387,
+            "baseline": 0.5011800626262661,
+            "studies": 26,
+            "accepted": 26
+          }
+        },
+        "audit": {
+          "studies": 130,
+          "accepted": 107,
+          "peer_used": 36,
+          "tests": 2080,
+          "observations": 4160,
+          "candidates": 520
+        }
+      },
+      {
+        "cluster": 3,
+        "condition": "stable",
+        "seconds": 0.4228210759999911,
+        "score": 0.8753428486622338,
+        "baseline": 0.7196661853752034,
+        "negative_final": 1,
+        "tasks": {
+          "network": {
+            "score": 0.9825051478306404,
+            "baseline": 0.8309066444129649,
+            "studies": 26,
+            "accepted": 26
+          },
+          "memory": {
+            "score": 0.7716346153846154,
+            "baseline": 0.375,
+            "studies": 26,
+            "accepted": 24
+          },
+          "homeostasis": {
+            "score": 0.9104444885612517,
+            "baseline": 0.8463287173804752,
+            "studies": 26,
+            "accepted": 26
+          },
+          "photon": {
+            "score": 0.9038461538461539,
+            "baseline": 0.9134615384615384,
+            "studies": 26,
+            "accepted": 3,
+            "fp_rate": 0.061946902654867256,
+            "baseline_fp_rate": 0.048672566371681415,
+            "tp_rate": 0.8631578947368421,
+            "baseline_tp_rate": 0.868421052631579
+          },
+          "pipeline": {
+            "score": 0.8082838376885075,
+            "baseline": 0.6326340266210386,
+            "studies": 26,
+            "accepted": 25
+          }
+        },
+        "audit": {
+          "studies": 130,
+          "accepted": 104,
+          "peer_used": 28,
+          "tests": 2080,
+          "observations": 4160,
+          "candidates": 520
+        }
+      },
+      {
+        "cluster": 3,
+        "condition": "noise",
+        "seconds": 0.4142491050000672,
+        "score": 0.7763690610073505,
+        "baseline": 0.6381668857177566,
+        "negative_final": 3,
+        "tasks": {
+          "network": {
+            "score": 0.9488685980874694,
+            "baseline": 0.8159430790762446,
+            "studies": 26,
+            "accepted": 25
+          },
+          "memory": {
+            "score": 0.6153846153846154,
+            "baseline": 0.3004807692307692,
+            "studies": 26,
+            "accepted": 24
+          },
+          "homeostasis": {
+            "score": 0.8706379312204909,
+            "baseline": 0.8265311438437761,
+            "studies": 26,
+            "accepted": 26
+          },
+          "photon": {
+            "score": 0.7283653846153846,
+            "baseline": 0.7043269230769231,
+            "studies": 26,
+            "accepted": 9,
+            "fp_rate": 0.46261682242990654,
+            "baseline_fp_rate": 0.5514018691588785,
+            "tp_rate": 0.9306930693069307,
+            "baseline_tp_rate": 0.9752475247524752
+          },
+          "pipeline": {
+            "score": 0.7185887757287919,
+            "baseline": 0.5435525133610699,
+            "studies": 26,
+            "accepted": 25
+          }
+        },
+        "audit": {
+          "studies": 130,
+          "accepted": 109,
+          "peer_used": 13,
+          "tests": 2080,
+          "observations": 4160,
+          "candidates": 520
+        }
+      },
+      {
+        "cluster": 3,
+        "condition": "shift",
+        "seconds": 0.4160808200000474,
+        "score": 0.7517318341218456,
+        "baseline": 0.5934868984512143,
+        "negative_final": 2,
+        "tasks": {
+          "network": {
+            "score": 0.9656737040582245,
+            "baseline": 0.8304163923654464,
+            "studies": 26,
+            "accepted": 26
+          },
+          "memory": {
+            "score": 0.5697115384615384,
+            "baseline": 0.3798076923076923,
+            "studies": 26,
+            "accepted": 17
+          },
+          "homeostasis": {
+            "score": 0.8512117911361179,
+            "baseline": 0.7371934652372018,
+            "studies": 26,
+            "accepted": 26
+          },
+          "photon": {
+            "score": 0.6899038461538461,
+            "baseline": 0.5120192307692307,
+            "studies": 26,
+            "accepted": 14,
+            "fp_rate": 0.5272727272727272,
+            "baseline_fp_rate": 0.9227272727272727,
+            "tp_rate": 0.9336734693877551,
+            "baseline_tp_rate": 1.0
+          },
+          "pipeline": {
+            "score": 0.6821582907995012,
+            "baseline": 0.5079977115765002,
+            "studies": 26,
+            "accepted": 25
+          }
+        },
+        "audit": {
+          "studies": 130,
+          "accepted": 108,
+          "peer_used": 42,
+          "tests": 2080,
+          "observations": 4160,
+          "candidates": 520
+        }
+      }
+    ]
+  },
+  "tasks": [
+    "network",
+    "memory",
+    "homeostasis",
+    "photon",
+    "pipeline"
+  ]
+}
