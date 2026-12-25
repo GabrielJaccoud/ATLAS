@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261225T044221Z",
+  "producer": "atlas-vigilancia-critica",
+  "generated_at": "2026-12-25T04:42:21Z",
+  "report_path": "docs/research/reports/2026-12-25/atlas-vigilancia-critica-20261225T044221Z.md",
+  "report": "Triagem de NASA, DARPA, literatura quântica e neurociência. Preprint arXiv:2612.37608, revisado 23/12, relata violação de limite clássico específico em quatro qubits e análise de registros de neurônios de caranguejo; não demonstra integração quântica biológica nem consciência quântica. https://arxiv.org/abs/2612.37608 . Preprint arXiv:2612.37411 de 21/12 propõe memória quântica para espaço de trabalho consciente, sem demonstração biológica. https://arxiv.org/abs/2612.37411 . RIA: avaliar métrica de integração informacional contra redes clássicas com recursos equivalentes, controles de dependência e ruído; H0 sem ganho preditivo; custo baixo estimado para simulação clássica, rollback desativar métrica; não testado. NASA LOXSAT/APDM já relatados. DARPA notícias sem novo resultado qualificado. Cobertura AARO, CIA, IARPA, GAO, patentes e biotecnologia incompleta. Sem alerta crítico confirmado. Programa Anímico-Parapsicológico preservado. Deduplicação global não concluída; preprints mantidos em triagem, sem promoção. Ingestão pausada; encaminhamento ao Technology Lab e Inteligência Estratégica proposto, não confirmado.",
+  "findings": []
+}
