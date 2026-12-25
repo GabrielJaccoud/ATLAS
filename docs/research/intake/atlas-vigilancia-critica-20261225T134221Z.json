@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261225T134221Z",
+  "producer": "atlas-vigilancia-critica",
+  "generated_at": "2026-12-25T13:42:21Z",
+  "report_path": "docs/research/reports/2026-12-25/atlas-vigilancia-critica-20261225T134221Z.md",
+  "report": "Pesquisa pública sobre tecnologias emergentes. Publicação especializada de 24/12/2026 reporta financiamento DARPA de US$ 6,4 milhões para consórcio liderado pela Penn State desenvolver resinas vegetais para manufatura aditiva. Fonte: https://3dprintingindustry.com/news/darpa-awards-6-4m-to-develop-plant-derived-3d-printing-resins-290705/. Financiamento não comprova desempenho ou viabilidade industrial. RIA-MULTICRITERIA-001: proposta de avaliação ponderada de desempenho, custo, impacto ambiental, maturidade e evidências. Simulador demonstrativo com dados sintéticos, sem validação experimental. H0: ausência de melhoria decisória. Compatibilidade e deduplicação global pendentes. Programas AMCOM-DI, SCOPE e Altered B identificados novamente, sem contabilização como novidades. Nenhum alerta crítico confirmado na cobertura parcial. Programa Anímico-Parapsicológico preservado. ARQUIVO.md consultado e caminhos de destino verificados ausentes. Gravação, SHA de novo commit, workflow e encaminhamento pendentes. Ingestão deliberadamente pausada. Nenhum backend utilizado.",
+  "findings": []
+}

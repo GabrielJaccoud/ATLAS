@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261225T124220Z",
+  "producer": "atlas-vigilancia-critica",
+  "generated_at": "2026-12-25T12:42:20Z",
+  "report_path": "docs/research/reports/2026-12-25/atlas-vigilancia-critica-20261225T124220Z.md",
+  "report": "Investigação da Quantum Benchmarking Initiative da DARPA, com análise secundária publicada em 24/12/2026 e confirmação institucional da chamada de verificação e validação independente. Fontes: https://quantuminvesting.io/briefs/2026-12-24-darpa-s-quantum-test-stage-by-stage-who-is-in-what-the-money-terms-say-a e https://www.darpa.mil/research/opportunities/hr001124S0028. Consulta complementar sobre workshops de aplicações quânticas: https://www.govchime.com/opportunities/darpa-sn-27-22-rfi-quantum-computing. RIA-INDEPENDENT-VALIDATION-001: proposta de avaliação de maturidade científica em sete níveis, da hipótese à validação operacional. H0: ausência de melhoria. Métricas: reprodutibilidade, calibração e falsas promoções. Custo estimado baixo a moderado. Compatibilidade pendente. Nenhum experimento executado. Nenhum alerta crítico confirmado na cobertura parcial. Programa Anímico-Parapsicológico preservado. ARQUIVO.md recuperado e caminhos novos verificados ausentes. Gravação, SHA de commit, workflow, deduplicação global e encaminhamento pendentes. Ingestão deliberadamente pausada. Nenhum backend utilizado.",
+  "findings": []
+}

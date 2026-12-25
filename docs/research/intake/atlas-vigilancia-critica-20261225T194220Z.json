@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261225T194220Z",
+  "producer": "atlas-vigilancia-critica",
+  "generated_at": "2026-12-25T19:42:20Z",
+  "report_path": "docs/research/reports/2026-12-25/atlas-vigilancia-critica-20261225T194220Z.md",
+  "report": "Pesquisa pública parcial em 25/12/2026. Análise secundária atualizada nesta data sobre correção de erros quânticos em hardware IBM de 156 qubits, com resultados experimentais anteriores e seleção de observações. Fonte: https://postquantum.com/engineering-news/surface-code-ibm-heavy-hex-scaling/. Artigo original e novidade histórica não verificados. IARPA consultada em https://www.iarpa.gov/research-programs e https://www.iarpa.gov/engage-with-us/open-r-d-opportunities. DARPA: programas anteriormente abordados, sem nova contabilização. RIA-EVIDENCE-COVERAGE-001: proposta de filtragem epistemológica adaptativa, comparando precisão, cobertura, calibração e custo dos erros contra limite fixo de confiança. Simulador conceitual com dados sintéticos, sem benchmark validado. Nenhum alerta confirmado na cobertura parcial. Programa Anímico-Parapsicológico preservado. ARQUIVO.md consultado, ambos os destinos verificados como ausentes. Gravação e commit não executados. Deduplicação global, recuperação histórica e encaminhamento direto pendentes. Ingestão externa deliberadamente pausada.",
+  "findings": []
+}

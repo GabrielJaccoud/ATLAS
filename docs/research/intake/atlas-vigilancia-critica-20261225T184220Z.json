@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261225T184220Z",
+  "producer": "atlas-vigilancia-critica",
+  "generated_at": "2026-12-25T18:42:20Z",
+  "report_path": "docs/research/reports/2026-12-25/atlas-vigilancia-critica-20261225T184220Z.md",
+  "report": "Pesquisa pública sobre a Quantum Benchmarking Initiative da DARPA. Fonte primária: https://www.darpa.mil/research/programs/quantum-benchmarking-initiative/. Análise complementar publicada em 24/12/2026. Proposta RIA-IVV-001 para avaliação independente de capacidades do ATLAS e NEXUS, com controle de recursos, hipótese nula, métricas de precisão e calibração e rollback. Nenhum teste executado. Nenhuma hipótese promovida. Deduplicação histórica e arquivamento GitHub pendentes. Ingestão externa deliberadamente pausada.",
+  "findings": []
+}

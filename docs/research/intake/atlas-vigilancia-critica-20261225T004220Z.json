@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261225T004220Z",
+  "producer": "atlas-vigilancia-critica",
+  "generated_at": "2026-12-25T00:42:20Z",
+  "report_path": "docs/research/reports/2026-12-25/atlas-vigilancia-critica-20261225T004220Z.md",
+  "report": "Triagem pública de neurociência, computação neuromórfica, inteligência artificial bioinspirada, NASA, DARPA, ARPA-H e IARPA. Identificada referência sobre mapas cognitivos em chip memristivo, DOI 10.1038/s41586-026-11456-w, publicada em 23/12/2026, ainda sem exame integral da fonte primária. KAIST divulgou em 17/12 pesquisa sobre neurônios imaturos e interferência de memória em camundongos adultos. NetworkVI identificado em fonte secundária, pendente de apuração primária. Programa COSMOS anunciado em 10/12, sem resultados clínicos examinados. IARPA sem chamadas abertas na página consultada. Proposta RIA-MEMORY-RELATIONAL-001 para avaliar memória relacional adaptativa, retenção, generalização, calibração e interferência entre aprendizagens. H0: ausência de vantagem sobre baseline. Proposta não testada. Nenhum alerta urgente confirmado na cobertura parcial. Nenhuma hipótese promovida. Programa Anímico-Parapsicológico preservado. Conector GitHub identificado, gravação não concluída. Deduplicação global pendente. Ingestão operacional deliberadamente pausada.",
+  "findings": []
+}

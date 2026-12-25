@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261225T114219Z",
+  "producer": "atlas-vigilancia-critica",
+  "generated_at": "2026-12-25T11:42:19Z",
+  "report_path": "docs/research/reports/2026-12-25/atlas-vigilancia-critica-20261225T114219Z.md",
+  "report": "Triagem de programas públicos DARPA AMCOM-DI e SCOPE, relacionados a metacognição, comunicação semântica e incerteza. Fontes: https://www.darpa.mil/research/programs/mad-bias e https://www.darpa.mil/research/programs/scope. Chamadas de pesquisa não equivalem a capacidades demonstradas. Boletim secundário UAPRAD de 17/12 relata análise preliminar de processamento audiovisual: https://uaprad.org/pt/briefing. Artigo primário pendente. RIA: avaliar metacognição, divergência entre modelos, dependência informacional e coerência causal em benchmarks civis controlados. H0: ausência de ganho. Métricas: calibração, Brier Score, precisão e falsos positivos. Custo estimado baixo; compatibilidade pendente; rollback ao baseline. Nenhum experimento executado. Nenhum alerta crítico confirmado na cobertura parcial. Programa Anímico-Parapsicológico preservado. ARQUIVO.md consultado e caminhos de destino verificados ausentes. Deduplicação global, gravação, commit, workflow e encaminhamento pendentes. Ingestão operacional deliberadamente pausada.",
+  "findings": []
+}

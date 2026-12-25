@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261225T064220Z",
+  "producer": "atlas-vigilancia-critica",
+  "generated_at": "2026-12-25T06:42:20Z",
+  "report_path": "docs/research/reports/2026-12-25/atlas-vigilancia-critica-20261225T064220Z.md",
+  "report": "Triagem pública parcial da DARPA. Identificadas iniciativas QBI 2026, verificação e validação independente e workshops de aplicações quânticas. Documentação anterior a esta edição, sem demonstração de nova capacidade operacional. Fontes: https://www.darpa.mil/about/offices/mxo e https://www.darpa.mil/work-with-us/opportunities/darpa-sn-27-22. Proposta RIA-IVV-001: avaliar validação independente contra baseline existente, com dados reservados, recursos equivalentes, métricas de calibração, precisão, falsos positivos e custo. Hipótese nula: ausência de melhoria. Proposta não testada. Deduplicação global e inventário pendentes. Nenhum alerta crítico confirmado na cobertura parcial. Programa Anímico-Parapsicológico preservado. Arquivamento GitHub não concluído; SHA e workflow não verificados. Ingestão operacional pausada.",
+  "findings": []
+}

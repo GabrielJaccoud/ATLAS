@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261225T024221Z",
+  "producer": "atlas-vigilancia-critica",
+  "generated_at": "2026-12-25T02:42:21Z",
+  "report_path": "docs/research/reports/2026-12-25/atlas-vigilancia-critica-20261225T024221Z.md",
+  "report": "Triagem pública de neurociência, memória temporal, computação quântica, energia e UAP. Referências examinadas: aprendizagem de sequências visuais por neurônios humanos, DOI 10.1016/j.cub.2026.11.006; perspectiva sobre acessibilidade e estabilidade da memória, DOI 10.1038/s41539-026-00468-w; correção paralela de erros quânticos, DOI 10.1038/s42256-026-01337-2, com avaliação quantitativa pendente. DOE informou criticidade a potência zero do microrreator MARVEL em 17/12 e anunciou financiamento científico em 22/12. Proposta RIA-MEMORY-TEMPORAL-001: avaliar memória temporal e relacional com separação entre acessibilidade, estabilidade e confiabilidade epistemológica. H0: ausência de ganho sobre baseline. Medir retenção, generalização, calibração e resistência à repetição de informações incorretas. Proposta não testada. Nenhum alerta urgente confirmado na cobertura parcial. Programa Anímico-Parapsicológico sem alteração. ARQUIVO.md consultado no GitHub e inexistência dos novos caminhos verificada; gravação pendente. Deduplicação global incompleta. Ingestão deliberadamente pausada.",
+  "findings": []
+}

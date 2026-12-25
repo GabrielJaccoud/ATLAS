@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261224T234221Z",
+  "producer": "atlas-vigilancia-critica",
+  "generated_at": "2026-12-24T23:42:21Z",
+  "report_path": "docs/research/reports/2026-12-24/atlas-vigilancia-critica-20261224T234221Z.md",
+  "report": "Triagem pública de NASA, DARPA, Johns Hopkins APL e publicações tecnológicas. Identificada divulgação institucional de 18/12/2026 sobre integração do instrumento DraGNS à missão Dragonfly, sem resultados de medições em Titã. Fonte: https://www.jhuapl.edu/news/news-releases/261218-dragonfly-dragns-delivered. LOXSAT, APDM e aquisição Rydberg já examinados anteriormente. Proposta RIA-INSTRUMENTAL-001: avaliar fusão adaptativa de medições considerando calibração e dependência estatística, com controle de pesos fixos, métricas de erro e falsos positivos, custo baixo estimado e rollback modular. Proposta não testada. Nenhum alerta urgente confirmado na cobertura parcial. Programa Anímico-Parapsicológico preservado. Deduplicação global e arquivamento pendentes por ausência de operações compatíveis na consulta ao conector GitHub. Ingestão deliberadamente pausada. Sem implementação concorrente.",
+  "findings": []
+}

@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261225T034220Z",
+  "producer": "atlas-vigilancia-critica",
+  "generated_at": "2026-12-25T03:42:20Z",
+  "report_path": "docs/research/reports/2026-12-25/atlas-vigilancia-critica-20261225T034220Z.md",
+  "report": "Triagem pública de UAP, programas governamentais e documentação aeroespacial. Examinada análise publicada em 24/12 do documento DOW-UAP-D276, divulgado em 11/12/2026: https://uapreadingroom.com/file/dow-uap-d276/. Consultado boletim de 23/12: https://centerforanomalousresearch.com/briefing-9-december-23-2026/. Nenhuma nova confirmação instrumental ou evidência extraordinária qualificada. Proposta RIA-EVIDENCE-INDEPENDENCE-001 para avaliar dependência entre fontes, evitando inflação artificial de confiança. H0: ausência de ganho sobre baseline. Métricas propostas: Brier Score, falsos positivos e calibração. Compatibilidade com Evidence Graph pendente. Proposta não testada. Programa Anímico-Parapsicológico sem alteração. Cobertura científica parcial. Conector GitHub identificado, mas gravação não executada. Deduplicação global e encaminhamento pendentes. Ingestão operacional deliberadamente pausada.",
+  "findings": []
+}

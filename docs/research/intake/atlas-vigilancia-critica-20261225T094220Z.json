@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261225T094220Z",
+  "producer": "atlas-vigilancia-critica",
+  "generated_at": "2026-12-25T09:42:20Z",
+  "report_path": "docs/research/reports/2026-12-25/atlas-vigilancia-critica-20261225T094220Z.md",
+  "report": "Triagem pública da IARPA e ConductorAI. Comunicado comercial de 14/12/2026 anuncia elegibilidade da plataforma Conduit no IARPA Solutions Marketplace e alega aceleração de dez vezes em processos documentais, sem validação independente examinada. Fonte: https://www.businesswire.com/news/home/20261214327534/en/ConductorAI-Deemed-Awardable-Through-the-IARPA-Solutions-Marketplace. Marketplace lançado em 31/07/2026, confirmado em https://www.iarpa.gov/newsroom/article/iarpa-launches-solutions-marketplace-to-streamline-innovation. Consultados https://www.iarpa.gov/research-programs e https://www.iarpa.gov/engage-with-us/open-r-d-opportunities. RIA-KNOWLEDGE-COMPILER-001: avaliar transformação de documentos públicos em regras decisórias auditáveis, contra baseline convencional, com recursos equivalentes, métricas de precisão, rastreabilidade, latência e custo. H0: ausência de ganho. Risco: perda de contexto. Rollback: processamento convencional. Proposta não testada. Nenhum alerta crítico confirmado na cobertura parcial. Programa Anímico-Parapsicológico preservado. Deduplicação global, arquivamento GitHub, SHA e workflow pendentes. Ingestão operacional pausada.",
+  "findings": []
+}

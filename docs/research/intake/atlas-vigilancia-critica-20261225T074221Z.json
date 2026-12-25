@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261225T074221Z",
+  "producer": "atlas-vigilancia-critica",
+  "generated_at": "2026-12-25T07:42:21Z",
+  "report_path": "docs/research/reports/2026-12-25/atlas-vigilancia-critica-20261225T074221Z.md",
+  "report": "Consulta pública ao programa Quantum Benchmarking Initiative da DARPA: https://www.darpa.mil/research/programs/quantum-benchmarking-initiative. Confirmadas seis arquiteturas na etapa C conforme lista institucional de 08/10/2026. Informação histórica, sem nova demonstração de capacidade. Proposta RIA-ADAPTIVE-ARCH-001: avaliar seleção adaptativa de arquiteturas contra baseline fixo, com dados e recursos equivalentes, métricas de precisão, latência, calibração e custo. H0: ausência de ganho. Proposta não testada. Cobertura científica parcial. Nenhum alerta crítico identificado. Programa Anímico-Parapsicológico sem alteração. ARQUIVO.md consultado com sucesso. Caminhos previstos retornaram 404. Gravação não executada, SHA não obtido. Deduplicação global e encaminhamento pendentes. Ingestão operacional pausada.",
+  "findings": []
+}
