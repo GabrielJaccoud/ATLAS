@@ -15,6 +15,7 @@ from atlas.worlds.research_portal import AGENDA, ingest, ingest_atlas_batch, pai
 class HabitatTests(unittest.TestCase):
     def test_tool_and_world(self):
         self.assertEqual(len(ACTORS),26)
+        self.assertEqual(len(DOMAINS),8)
         self.assertEqual(len(GRAMMAR),45)
         self.assertAlmostEqual(truth("electricity",.5,1.,0,"stable"),.3)
         self.assertAlmostEqual(truth("gravity",.5,1.,0,"stable"),.175)
@@ -42,7 +43,7 @@ class HabitatTests(unittest.TestCase):
             self.assertTrue(all(0<=x<=1 for x in h.drive.values()))
             self.assertTrue(all(0<=x<=1 for x in h.load.values()))
             before=hash_obj(h.snapshot())
-            self.assertEqual(h.evaluate(16,"shift")["n"],26*8*12)
+            self.assertEqual(h.evaluate(16,"shift")["n"],len(ACTORS)*len(DOMAINS)*12)
             self.assertEqual(before,hash_obj(h.snapshot()))
         self.assertEqual(budgets,{(60,60*POLICY.candidates,60*POLICY.observations)})
 
