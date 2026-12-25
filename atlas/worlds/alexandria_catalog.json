@@ -1,0 +1,1112 @@
+{
+  "version": "0.18.0",
+  "domains": [
+    "universo",
+    "materia_energia",
+    "vida",
+    "organismo",
+    "consciencia",
+    "espiritualidade",
+    "medicinas_tradicionais",
+    "engenharia",
+    "arquitetura",
+    "tecnologias_avancadas",
+    "robotica",
+    "computacao",
+    "matematica",
+    "humanidades",
+    "criatividade",
+    "fronteiras"
+  ],
+  "records": [
+    {
+      "origin": "nasa-science",
+      "revision": 1,
+      "title": "NASA Science Data Portal",
+      "domain": "universo",
+      "topics": [
+        "astronomia",
+        "cosmologia",
+        "dados instrumentais",
+        "física"
+      ],
+      "kind": "catalogue",
+      "url": "https://science.data.nasa.gov/",
+      "summary": "Catálogo para localizar dados de missões, observações astronômicas e ciências espaciais.",
+      "license": "metadata_only; item_license_required",
+      "status": "catalogued",
+      "provenance": "curadoria inicial; referência pública; 2026-12-25"
+    },
+    {
+      "origin": "nasa-open",
+      "revision": 1,
+      "title": "NASA Open Data",
+      "domain": "universo",
+      "topics": [
+        "astronomia",
+        "astrobiologia",
+        "engenharia",
+        "dados instrumentais"
+      ],
+      "kind": "catalogue",
+      "url": "https://data.nasa.gov/",
+      "summary": "Índice de conjuntos de dados, interfaces e recursos de missões espaciais.",
+      "license": "metadata_only; item_license_required",
+      "status": "catalogued",
+      "provenance": "curadoria inicial; referência pública; 2026-12-25"
+    },
+    {
+      "origin": "openstax-sciences",
+      "revision": 1,
+      "title": "OpenStax — ciências",
+      "domain": "materia_energia",
+      "topics": [
+        "física",
+        "química",
+        "mecânica",
+        "termodinâmica",
+        "biologia"
+      ],
+      "kind": "reference",
+      "url": "https://openstax.org/new-subjects/science-books",
+      "summary": "Referências introdutórias para conceitos, equações e exercícios; consultar licença da edição antes de importar conteúdo.",
+      "license": "metadata_only; item_license_required",
+      "status": "catalogued",
+      "provenance": "curadoria inicial; referência pública; 2026-12-25"
+    },
+    {
+      "origin": "zenodo",
+      "revision": 1,
+      "title": "Zenodo — repositório multidisciplinar",
+      "domain": "materia_energia",
+      "topics": [
+        "física",
+        "química",
+        "dados experimentais",
+        "nanotecnologia",
+        "engenharia"
+      ],
+      "kind": "catalogue",
+      "url": "https://about.zenodo.org/",
+      "summary": "Localização de resultados, dados e software científico; avaliar metodologia e licença de cada depósito.",
+      "license": "metadata_only; item_license_required",
+      "status": "catalogued",
+      "provenance": "curadoria inicial; referência pública; 2026-12-25"
+    },
+    {
+      "origin": "pmc-oa",
+      "revision": 1,
+      "title": "PubMed Central — Open Access Subset",
+      "domain": "vida",
+      "topics": [
+        "biologia",
+        "genética",
+        "bioquímica",
+        "biofótons",
+        "neurociência"
+      ],
+      "kind": "catalogue",
+      "url": "https://pmc.ncbi.nlm.nih.gov/tools/openftlist",
+      "summary": "Coleção com reutilização condicionada à licença de cada artigo; usar somente mecanismos oficiais para recuperação programática.",
+      "license": "metadata_only; item_license_required",
+      "status": "catalogued",
+      "provenance": "curadoria inicial; referência pública; 2026-12-25"
+    },
+    {
+      "origin": "scielo",
+      "revision": 1,
+      "title": "SciELO — ciência aberta",
+      "domain": "vida",
+      "topics": [
+        "biologia",
+        "saúde",
+        "humanidades",
+        "pesquisa brasileira"
+      ],
+      "kind": "catalogue",
+      "url": "https://www.scielo.org/pt-br/sobre-o-scielo/programa-scielo-modelo-scielo-de-publicacao-e-rede-scielo/",
+      "summary": "Pesquisa multidisciplinar latino-americana e coleções de artigos, dados, preprints e livros.",
+      "license": "metadata_only; item_license_required",
+      "status": "catalogued",
+      "provenance": "curadoria inicial; referência pública; 2026-12-25"
+    },
+    {
+      "origin": "openstax-anatomy",
+      "revision": 1,
+      "title": "OpenStax — anatomia e fisiologia",
+      "domain": "organismo",
+      "topics": [
+        "fisiologia",
+        "neurociência",
+        "sistema endócrino",
+        "medicina",
+        "nutrição"
+      ],
+      "kind": "reference",
+      "url": "https://openstax.org/subjects/anatomy-and-physiology",
+      "summary": "Material didático para mapear sistemas orgânicos, relações anatômicas e processos fisiológicos.",
+      "license": "metadata_only; item_license_required",
+      "status": "catalogued",
+      "provenance": "curadoria inicial; referência pública; 2026-12-25"
+    },
+    {
+      "origin": "loc-science-medicine",
+      "revision": 1,
+      "title": "Library of Congress — ciência e medicina",
+      "domain": "organismo",
+      "topics": [
+        "história",
+        "medicina",
+        "psicologia",
+        "fisiologia"
+      ],
+      "kind": "historical",
+      "url": "https://guides.loc.gov/manuscripts-illustrated-guide/science-and-medicine",
+      "summary": "Guia de arquivos de cientistas, médicos, engenheiros e pesquisadores do comportamento.",
+      "license": "metadata_only; item_license_required",
+      "status": "catalogued",
+      "provenance": "curadoria inicial; referência pública; 2026-12-25"
+    },
+    {
+      "origin": "cia-stargate-history",
+      "revision": 1,
+      "title": "CIA — história do programa STARGATE",
+      "domain": "consciencia",
+      "topics": [
+        "percepção",
+        "consciência",
+        "visão remota",
+        "projeção",
+        "parapsicologia"
+      ],
+      "kind": "historical",
+      "url": "https://www.cia.gov/stories/story/ask-molly-did-cia-really-study-psychic-powers",
+      "summary": "Registro institucional da investigação de visão remota e da avaliação de 1995, que não sustentou confiabilidade operacional. Não constitui confirmação de percepção extrassensorial.",
+      "license": "metadata_only; item_license_required",
+      "status": "catalogued",
+      "provenance": "curadoria inicial; referência pública; 2026-12-25"
+    },
+    {
+      "origin": "openalex",
+      "revision": 1,
+      "title": "OpenAlex — grafo de produção científica",
+      "domain": "consciencia",
+      "topics": [
+        "consciência",
+        "cognição",
+        "metacognição",
+        "neurociência",
+        "bibliometria",
+        "proveniência"
+      ],
+      "kind": "catalogue",
+      "url": "https://openalex.org/transparency",
+      "summary": "Índice de literatura e relações entre trabalhos, organizações e autores; metadados não equivalem a validação de conclusões.",
+      "license": "CC0 metadata OpenAlex; separate full-text licenses",
+      "status": "catalogued",
+      "provenance": "curadoria inicial; referência pública; 2026-12-25"
+    },
+    {
+      "origin": "blavatsky-1",
+      "revision": 1,
+      "title": "Helena P. Blavatsky — The Secret Doctrine, volume 1",
+      "domain": "espiritualidade",
+      "topics": [
+        "teosofia",
+        "cosmologia",
+        "dimensões",
+        "história",
+        "filosofia"
+      ],
+      "kind": "historical",
+      "url": "https://www.gutenberg.org/ebooks/54824",
+      "summary": "Obra histórica de tradição teosófica de 1888; catalogar cosmologia e conceitos como sistema filosófico, não medida física.",
+      "license": "public-domain status in US indicated by repository; local rights check before reuse",
+      "status": "catalogued",
+      "provenance": "curadoria inicial; referência pública; 2026-12-25"
+    },
+    {
+      "origin": "blavatsky-2",
+      "revision": 1,
+      "title": "Helena P. Blavatsky — The Secret Doctrine, volume 2",
+      "domain": "espiritualidade",
+      "topics": [
+        "teosofia",
+        "agregado humano",
+        "filosofia",
+        "história",
+        "cosmologia"
+      ],
+      "kind": "historical",
+      "url": "https://www.gutenberg.org/ebooks/54488",
+      "summary": "Texto esotérico histórico sobre origem humana; não utilizar narrativas raciais antigas como explicações biológicas ou científicas.",
+      "license": "public-domain status in US indicated by repository; local rights check before reuse",
+      "status": "catalogued",
+      "provenance": "curadoria inicial; referência pública; 2026-12-25"
+    },
+    {
+      "origin": "who-tcim",
+      "revision": 1,
+      "title": "OMS — medicinas tradicionais, complementares e integrativas",
+      "domain": "medicinas_tradicionais",
+      "topics": [
+        "ayurveda",
+        "medicina chinesa",
+        "tradições",
+        "saúde",
+        "evidência"
+      ],
+      "kind": "reference",
+      "url": "https://www.who.int/health-topics/traditional-complementary-and-integrative-medicine/",
+      "summary": "Referência de enquadramento, segurança e avaliação da medicina tradicional; uso cultural e histórico separado de eficácia clínica.",
+      "license": "metadata_only; item_license_required",
+      "status": "catalogued",
+      "provenance": "curadoria inicial; referência pública; 2026-12-25"
+    },
+    {
+      "origin": "loc-science-digital",
+      "revision": 1,
+      "title": "Library of Congress — coleções digitais de ciência",
+      "domain": "engenharia",
+      "topics": [
+        "engenharia",
+        "história",
+        "materiais",
+        "arquitetura",
+        "botânica"
+      ],
+      "kind": "historical",
+      "url": "https://www.loc.gov/research-centers/science-and-business/collections/digital-collections/",
+      "summary": "Acervos históricos de trabalhos científicos, tecnologias e publicações técnicas.",
+      "license": "metadata_only; item_license_required",
+      "status": "catalogued",
+      "provenance": "curadoria inicial; referência pública; 2026-12-25"
+    },
+    {
+      "origin": "loc-habs",
+      "revision": 1,
+      "title": "HABS / HAER / HALS — arquitetura e engenharia",
+      "domain": "arquitetura",
+      "topics": [
+        "arquitetura",
+        "engenharia",
+        "urbanismo",
+        "história",
+        "desenhos"
+      ],
+      "kind": "historical",
+      "url": "https://www.loc.gov/collections/historic-american-buildings-landscapes-and-engineering-records/about-this-collection/",
+      "summary": "Desenhos e registros de estruturas e paisagens para estudos históricos e de organização espacial.",
+      "license": "metadata_only; item_license_required",
+      "status": "catalogued",
+      "provenance": "curadoria inicial; referência pública; 2026-12-25"
+    },
+    {
+      "origin": "zenodo-policy",
+      "revision": 1,
+      "title": "Zenodo — política de dados e licença",
+      "domain": "tecnologias_avancadas",
+      "topics": [
+        "nanotecnologia",
+        "fotônica",
+        "dados experimentais",
+        "proveniência",
+        "software"
+      ],
+      "kind": "reference",
+      "url": "https://about.zenodo.org/policies/",
+      "summary": "Princípios de preservação e de direitos; fonte para validação do processo de aquisição, não para atestar qualidade de depósitos.",
+      "license": "metadata_only; item_license_required",
+      "status": "catalogued",
+      "provenance": "curadoria inicial; referência pública; 2026-12-25"
+    },
+    {
+      "origin": "github-robotics",
+      "revision": 1,
+      "title": "GitHub — catálogo de robótica",
+      "domain": "robotica",
+      "topics": [
+        "robótica",
+        "mecatrônica",
+        "sensores",
+        "software",
+        "automação"
+      ],
+      "kind": "catalogue",
+      "url": "https://github.com/topics/robotics",
+      "summary": "Descoberta de repositórios de robótica. Licença, segurança e maturidade devem ser checadas antes de usar código.",
+      "license": "metadata_only; item_license_required",
+      "status": "catalogued",
+      "provenance": "curadoria inicial; referência pública; 2026-12-25"
+    },
+    {
+      "origin": "ollama-embed",
+      "revision": 1,
+      "title": "Ollama — embeddings locais",
+      "domain": "computacao",
+      "topics": [
+        "computação",
+        "RAG",
+        "memória",
+        "vetores",
+        "software"
+      ],
+      "kind": "tool",
+      "url": "https://docs.ollama.com/capabilities/embeddings",
+      "summary": "Documentação da representação vetorial para recuperar evidências; somente integração local autorizada.",
+      "license": "metadata_only; item_license_required",
+      "status": "catalogued",
+      "provenance": "curadoria inicial; referência pública; 2026-12-25"
+    },
+    {
+      "origin": "openalex-math",
+      "revision": 1,
+      "title": "OpenAlex — descoberta de matemática",
+      "domain": "matematica",
+      "topics": [
+        "matemática",
+        "estatística",
+        "fractais",
+        "sistemas dinâmicos",
+        "bibliometria"
+      ],
+      "kind": "catalogue",
+      "url": "https://openalex.org/",
+      "summary": "Ponto de entrada para localizar trabalhos e dados em matemática aplicada e modelagem; sem cópia integral.",
+      "license": "metadata_only; item_license_required",
+      "status": "catalogued",
+      "provenance": "curadoria inicial; referência pública; 2026-12-25"
+    },
+    {
+      "origin": "gutenberg-rights",
+      "revision": 1,
+      "title": "Project Gutenberg — obras e direitos",
+      "domain": "humanidades",
+      "topics": [
+        "história",
+        "filosofia",
+        "literatura",
+        "tradições",
+        "licença"
+      ],
+      "kind": "historical",
+      "url": "https://www.gutenberg.org/policy/permission.html",
+      "summary": "Índice de textos históricos; validar jurisdição e edição antes de disponibilizar cópia no acervo.",
+      "license": "metadata_only; item_license_required",
+      "status": "catalogued",
+      "provenance": "curadoria inicial; referência pública; 2026-12-25"
+    },
+    {
+      "origin": "loc-design",
+      "revision": 1,
+      "title": "Library of Congress — arquitetura, design e engenharia",
+      "domain": "criatividade",
+      "topics": [
+        "design",
+        "criatividade",
+        "arquitetura",
+        "história",
+        "engenharia"
+      ],
+      "kind": "historical",
+      "url": "https://guides.loc.gov/architecture-design-engineering-collections/collections/thematic-collections",
+      "summary": "Coleções temáticas para inspiração e estudo de projetos históricos, sem reproduzir obras protegidas.",
+      "license": "metadata_only; item_license_required",
+      "status": "catalogued",
+      "provenance": "curadoria inicial; referência pública; 2026-12-25"
+    },
+    {
+      "origin": "cia-stargate-eval",
+      "revision": 1,
+      "title": "STARGATE Operational Tasking and Evaluation — relatório",
+      "domain": "fronteiras",
+      "topics": [
+        "visão remota",
+        "parapsicologia",
+        "consciência",
+        "projeção",
+        "metodologia"
+      ],
+      "kind": "historical",
+      "url": "https://www.cia.gov/readingroom/docs/CIA-RDP96-00791R000200300002-2.pdf",
+      "summary": "Registro histórico de avaliação; documentos desclassificados são objetos de investigação, não prova das alegações. Consulta pública identificada; não houve download integral.",
+      "license": "metadata_only; item_license_required",
+      "status": "catalogued",
+      "provenance": "curadoria inicial; referência pública; 2026-12-25"
+    },
+    {
+      "origin": "tool:numpy",
+      "revision": 1,
+      "title": "NumPy",
+      "domain": "matematica",
+      "topics": [
+        "matemática",
+        "vetores",
+        "simulação",
+        "software"
+      ],
+      "kind": "tool",
+      "url": "https://numpy.org/",
+      "summary": "Computação numérica com vetores e matrizes.",
+      "license": "metadata_only; item_license_required",
+      "status": "catalogued",
+      "provenance": "registro de ferramenta indicada; instalação e licença não verificadas; 2026-12-25"
+    },
+    {
+      "origin": "tool:scipy",
+      "revision": 1,
+      "title": "SciPy",
+      "domain": "matematica",
+      "topics": [
+        "matemática",
+        "estatística",
+        "otimização",
+        "simulação"
+      ],
+      "kind": "tool",
+      "url": "https://scipy.org/",
+      "summary": "Rotinas científicas, integração, otimização e estatística.",
+      "license": "metadata_only; item_license_required",
+      "status": "catalogued",
+      "provenance": "registro de ferramenta indicada; instalação e licença não verificadas; 2026-12-25"
+    },
+    {
+      "origin": "tool:sympy",
+      "revision": 1,
+      "title": "SymPy",
+      "domain": "matematica",
+      "topics": [
+        "matemática",
+        "equações",
+        "simulação"
+      ],
+      "kind": "tool",
+      "url": "https://www.sympy.org/",
+      "summary": "Manipulação simbólica de equações.",
+      "license": "metadata_only; item_license_required",
+      "status": "catalogued",
+      "provenance": "registro de ferramenta indicada; instalação e licença não verificadas; 2026-12-25"
+    },
+    {
+      "origin": "tool:brian2",
+      "revision": 1,
+      "title": "Brian2",
+      "domain": "consciencia",
+      "topics": [
+        "neurociência",
+        "neurônios",
+        "simulação",
+        "computação"
+      ],
+      "kind": "tool",
+      "url": "https://briansimulator.org/",
+      "summary": "Simulação de redes neuronais com modelos definidos.",
+      "license": "metadata_only; item_license_required",
+      "status": "catalogued",
+      "provenance": "registro de ferramenta indicada; instalação e licença não verificadas; 2026-12-25"
+    },
+    {
+      "origin": "tool:neuron",
+      "revision": 1,
+      "title": "NEURON",
+      "domain": "organismo",
+      "topics": [
+        "neurociência",
+        "fisiologia",
+        "neurônios",
+        "simulação"
+      ],
+      "kind": "tool",
+      "url": "https://neuron.yale.edu/neuron/",
+      "summary": "Modelagem biofísica neuronal; parâmetros exigem fontes experimentais.",
+      "license": "metadata_only; item_license_required",
+      "status": "catalogued",
+      "provenance": "registro de ferramenta indicada; instalação e licença não verificadas; 2026-12-25"
+    },
+    {
+      "origin": "tool:qutip",
+      "revision": 1,
+      "title": "QuTiP",
+      "domain": "materia_energia",
+      "topics": [
+        "física",
+        "quântica",
+        "simulação",
+        "matemática"
+      ],
+      "kind": "tool",
+      "url": "https://qutip.org/",
+      "summary": "Estudo computacional de sistemas quânticos.",
+      "license": "metadata_only; item_license_required",
+      "status": "catalogued",
+      "provenance": "registro de ferramenta indicada; instalação e licença não verificadas; 2026-12-25"
+    },
+    {
+      "origin": "tool:opencv",
+      "revision": 1,
+      "title": "OpenCV",
+      "domain": "computacao",
+      "topics": [
+        "percepção",
+        "imagem",
+        "robótica",
+        "sensores"
+      ],
+      "kind": "tool",
+      "url": "https://opencv.org/",
+      "summary": "Processamento de imagem e visão computacional.",
+      "license": "metadata_only; item_license_required",
+      "status": "catalogued",
+      "provenance": "registro de ferramenta indicada; instalação e licença não verificadas; 2026-12-25"
+    },
+    {
+      "origin": "tool:networkx",
+      "revision": 1,
+      "title": "NetworkX",
+      "domain": "computacao",
+      "topics": [
+        "redes",
+        "grafo",
+        "matemática",
+        "biologia"
+      ],
+      "kind": "tool",
+      "url": "https://networkx.org/",
+      "summary": "Construção e análise de grafos.",
+      "license": "metadata_only; item_license_required",
+      "status": "catalogued",
+      "provenance": "registro de ferramenta indicada; instalação e licença não verificadas; 2026-12-25"
+    },
+    {
+      "origin": "tool:openmodelica",
+      "revision": 1,
+      "title": "OpenModelica",
+      "domain": "engenharia",
+      "topics": [
+        "engenharia",
+        "mecânica",
+        "simulação",
+        "termodinâmica"
+      ],
+      "kind": "tool",
+      "url": "https://openmodelica.org/",
+      "summary": "Modelagem de sistemas dinâmicos multidomínio.",
+      "license": "metadata_only; item_license_required",
+      "status": "catalogued",
+      "provenance": "registro de ferramenta indicada; instalação e licença não verificadas; 2026-12-25"
+    },
+    {
+      "origin": "tool:freecad",
+      "revision": 1,
+      "title": "FreeCAD",
+      "domain": "arquitetura",
+      "topics": [
+        "arquitetura",
+        "engenharia",
+        "design",
+        "geometria"
+      ],
+      "kind": "tool",
+      "url": "https://www.freecad.org/",
+      "summary": "Modelagem CAD paramétrica.",
+      "license": "metadata_only; item_license_required",
+      "status": "catalogued",
+      "provenance": "registro de ferramenta indicada; instalação e licença não verificadas; 2026-12-25"
+    },
+    {
+      "origin": "tool:ros",
+      "revision": 1,
+      "title": "ROS",
+      "domain": "robotica",
+      "topics": [
+        "robótica",
+        "mecatrônica",
+        "sensores",
+        "software"
+      ],
+      "kind": "tool",
+      "url": "https://www.ros.org/",
+      "summary": "Bibliotecas e infraestrutura de robótica.",
+      "license": "metadata_only; item_license_required",
+      "status": "catalogued",
+      "provenance": "registro de ferramenta indicada; instalação e licença não verificadas; 2026-12-25"
+    },
+    {
+      "origin": "tool:qdrant",
+      "revision": 1,
+      "title": "Qdrant",
+      "domain": "computacao",
+      "topics": [
+        "RAG",
+        "memória",
+        "vetores",
+        "grafo"
+      ],
+      "kind": "tool",
+      "url": "https://qdrant.tech/",
+      "summary": "Índice vetorial reconstruível para recuperação.",
+      "license": "metadata_only; item_license_required",
+      "status": "catalogued",
+      "provenance": "registro de ferramenta indicada; instalação e licença não verificadas; 2026-12-25"
+    },
+    {
+      "origin": "tool:sqlite",
+      "revision": 1,
+      "title": "SQLite",
+      "domain": "computacao",
+      "topics": [
+        "memória",
+        "proveniência",
+        "dados",
+        "software"
+      ],
+      "kind": "tool",
+      "url": "https://sqlite.org/",
+      "summary": "Banco local transacional e persistente.",
+      "license": "metadata_only; item_license_required",
+      "status": "catalogued",
+      "provenance": "registro de ferramenta indicada; instalação e licença não verificadas; 2026-12-25"
+    },
+    {
+      "origin": "tool:obsidian",
+      "revision": 1,
+      "title": "Obsidian",
+      "domain": "humanidades",
+      "topics": [
+        "memória",
+        "história",
+        "grafo",
+        "documentação"
+      ],
+      "kind": "tool",
+      "url": "https://obsidian.md/",
+      "summary": "Navegação humana por notas interconectadas; licença própria.",
+      "license": "metadata_only; item_license_required",
+      "status": "catalogued",
+      "provenance": "registro de ferramenta indicada; instalação e licença não verificadas; 2026-12-25"
+    },
+    {
+      "origin": "tool:github",
+      "revision": 1,
+      "title": "GitHub",
+      "domain": "computacao",
+      "topics": [
+        "software",
+        "engenharia",
+        "versionamento",
+        "proveniência"
+      ],
+      "kind": "tool",
+      "url": "https://github.com/",
+      "summary": "Versionamento e descoberta de código; licenças por repositório.",
+      "license": "metadata_only; item_license_required",
+      "status": "catalogued",
+      "provenance": "registro de ferramenta indicada; instalação e licença não verificadas; 2026-12-25"
+    },
+    {
+      "origin": "tool:blender",
+      "revision": 1,
+      "title": "Blender",
+      "domain": "criatividade",
+      "topics": [
+        "design",
+        "arquitetura",
+        "geometria",
+        "simulação"
+      ],
+      "kind": "tool",
+      "url": "https://www.blender.org/",
+      "summary": "Representação e modelagem 3D.",
+      "license": "metadata_only; item_license_required",
+      "status": "catalogued",
+      "provenance": "registro de ferramenta indicada; instalação e licença não verificadas; 2026-12-25"
+    },
+    {
+      "origin": "tool:ks",
+      "revision": 1,
+      "title": "Khan Academy",
+      "domain": "matematica",
+      "topics": [
+        "matemática",
+        "física",
+        "estudo",
+        "história"
+      ],
+      "kind": "tool",
+      "url": "https://www.khanacademy.org/",
+      "summary": "Referências educacionais; verificar licença por recurso.",
+      "license": "metadata_only; item_license_required",
+      "status": "catalogued",
+      "provenance": "registro de ferramenta indicada; instalação e licença não verificadas; 2026-12-25"
+    },
+    {
+      "origin": "spirit-search",
+      "revision": 1,
+      "title": "Pesquisa histórica: tradições espirituais comparadas",
+      "domain": "espiritualidade",
+      "topics": [
+        "dzogchen",
+        "astrologia",
+        "chakras",
+        "teosofia",
+        "dimensões",
+        "história"
+      ],
+      "kind": "catalogue",
+      "url": "https://openalex.org/",
+      "summary": "Rota de descoberta de literatura histórica e antropológica; separar tradição, interpretação e evidência empírica.",
+      "license": "metadata_only; item_license_required",
+      "status": "catalogued",
+      "provenance": "curadoria inicial; referência pública; 2026-12-25"
+    },
+    {
+      "origin": "frontier-search",
+      "revision": 1,
+      "title": "Pesquisa experimental: biofótons e biocomunicação",
+      "domain": "fronteiras",
+      "topics": [
+        "biofótons",
+        "pineal",
+        "fotônica",
+        "biocomunicação",
+        "consciência",
+        "dados instrumentais"
+      ],
+      "kind": "catalogue",
+      "url": "https://pmc.ncbi.nlm.nih.gov/tools/openftlist",
+      "summary": "Rota para localizar estudos ópticos e neurobiológicos; hipóteses de comunicação e consciência exigem desfechos e controles específicos.",
+      "license": "metadata_only; item_license_required",
+      "status": "catalogued",
+      "provenance": "curadoria inicial; referência pública; 2026-12-25"
+    },
+    {
+      "origin": "nutrition-search",
+      "revision": 1,
+      "title": "Pesquisa: nutrição e neuroendocrinologia",
+      "domain": "organismo",
+      "topics": [
+        "nutrição",
+        "neuroendocrinologia",
+        "fisiologia",
+        "medicina",
+        "biologia"
+      ],
+      "kind": "catalogue",
+      "url": "https://pmc.ncbi.nlm.nih.gov/tools/openftlist",
+      "summary": "Rota bibliográfica para estudos de fisiologia e nutrição; não fornece orientação terapêutica.",
+      "license": "metadata_only; item_license_required",
+      "status": "catalogued",
+      "provenance": "curadoria inicial; referência pública; 2026-12-25"
+    },
+    {
+      "origin": "ayurveda-search",
+      "revision": 1,
+      "title": "Pesquisa: Ayurveda, medicina chinesa e tradições",
+      "domain": "medicinas_tradicionais",
+      "topics": [
+        "ayurveda",
+        "medicina chinesa",
+        "história",
+        "evidência",
+        "segurança"
+      ],
+      "kind": "catalogue",
+      "url": "https://openalex.org/",
+      "summary": "Rota para mapear literatura histórica, cultural e ensaios separados, sem pressupor eficácia.",
+      "license": "metadata_only; item_license_required",
+      "status": "catalogued",
+      "provenance": "curadoria inicial; referência pública; 2026-12-25"
+    },
+    {
+      "origin": "card:universe",
+      "revision": 1,
+      "title": "Observação e escala cosmológica",
+      "domain": "universo",
+      "topics": [
+        "astronomia",
+        "cosmologia",
+        "dados instrumentais",
+        "matemática"
+      ],
+      "kind": "reference",
+      "url": "https://science.data.nasa.gov/",
+      "summary": "Distinguir observações, inferências e modelos. Calibrar instrumentos e unidades, documentar distância e tempo e testar sensibilidade às condições de observação.",
+      "license": "original editorial synthesis; source rights separate",
+      "status": "catalogued",
+      "provenance": "síntese original para planejamento experimental; referência de descoberta: nasa-science; 2026-12-25; não é extração integral"
+    },
+    {
+      "origin": "card:physical",
+      "revision": 1,
+      "title": "Conservação e balanços",
+      "domain": "materia_energia",
+      "topics": [
+        "física",
+        "engenharia",
+        "termodinâmica",
+        "mecânica"
+      ],
+      "kind": "reference",
+      "url": "https://openstax.org/new-subjects/science-books",
+      "summary": "Em modelo fechado, contabilizar energia inicial, entradas, saídas e armazenamento; divergência pode indicar fronteira mal especificada, ruído ou modelo incompleto. Comparar balanços antes de propor mecanismos novos.",
+      "license": "original editorial synthesis; source rights separate",
+      "status": "catalogued",
+      "provenance": "síntese original para planejamento experimental; referência de descoberta: openstax-sciences; 2026-12-25; não é extração integral"
+    },
+    {
+      "origin": "card:life",
+      "revision": 1,
+      "title": "Redes de regulação biológica",
+      "domain": "vida",
+      "topics": [
+        "biologia",
+        "bioquímica",
+        "redes",
+        "simulação"
+      ],
+      "kind": "reference",
+      "url": "https://pmc.ncbi.nlm.nih.gov/tools/openftlist",
+      "summary": "Representar processos bioquímicos como estados e interações com taxas. Estudar estabilidade, feedback e resposta a perturbações antes de inferir um mecanismo biológico real.",
+      "license": "original editorial synthesis; source rights separate",
+      "status": "catalogued",
+      "provenance": "síntese original para planejamento experimental; referência de descoberta: pmc-oa; 2026-12-25; não é extração integral"
+    },
+    {
+      "origin": "card:physio",
+      "revision": 1,
+      "title": "Homeostase e neuroendocrinologia",
+      "domain": "organismo",
+      "topics": [
+        "fisiologia",
+        "neurociência",
+        "sistema endócrino",
+        "simulação"
+      ],
+      "kind": "reference",
+      "url": "https://openstax.org/subjects/anatomy-and-physiology",
+      "summary": "Usar modelos separados de sinal elétrico, transmissão química, feedback hormonal e mudanças em diferentes escalas de tempo. Os parâmetros precisam ser ligados à literatura e distintos de medidas clínicas.",
+      "license": "original editorial synthesis; source rights separate",
+      "status": "catalogued",
+      "provenance": "síntese original para planejamento experimental; referência de descoberta: openstax-anatomy; 2026-12-25; não é extração integral"
+    },
+    {
+      "origin": "card:cognition",
+      "revision": 1,
+      "title": "Metacognição operacional",
+      "domain": "consciencia",
+      "topics": [
+        "consciência",
+        "cognição",
+        "metacognição",
+        "estatística"
+      ],
+      "kind": "reference",
+      "url": "https://openalex.org/transparency",
+      "summary": "Medir capacidade funcional de reconhecer incerteza, corrigir erros e escolher estratégia por desempenho fora da amostra. Um indicador computacional não mede experiência subjetiva.",
+      "license": "original editorial synthesis; source rights separate",
+      "status": "catalogued",
+      "provenance": "síntese original para planejamento experimental; referência de descoberta: openalex; 2026-12-25; não é extração integral"
+    },
+    {
+      "origin": "card:traditions",
+      "revision": 1,
+      "title": "Mapas espirituais e taxonomias históricas",
+      "domain": "espiritualidade",
+      "topics": [
+        "teosofia",
+        "cosmologia",
+        "dimensões",
+        "chakras",
+        "história"
+      ],
+      "kind": "reference",
+      "url": "https://www.gutenberg.org/ebooks/54824",
+      "summary": "Registrar o vocabulário de cada tradição sem misturar sistemas nem converter símbolos em unidades físicas. Comparar textos, edições e épocas; usar analogias como propostas de modelos.",
+      "license": "original editorial synthesis; source rights separate",
+      "status": "catalogued",
+      "provenance": "síntese original para planejamento experimental; referência de descoberta: blavatsky-1; 2026-12-25; não é extração integral"
+    },
+    {
+      "origin": "card:medicine",
+      "revision": 1,
+      "title": "Comparação de sistemas tradicionais",
+      "domain": "medicinas_tradicionais",
+      "topics": [
+        "ayurveda",
+        "medicina chinesa",
+        "evidência",
+        "segurança"
+      ],
+      "kind": "reference",
+      "url": "https://www.who.int/health-topics/traditional-complementary-and-integrative-medicine/",
+      "summary": "Separar descrição histórica, mecanismo proposto, indicação tradicional, eficácia e segurança. Para desfechos clínicos são necessários dados próprios e revisão competente; simulação não é orientação terapêutica.",
+      "license": "original editorial synthesis; source rights separate",
+      "status": "catalogued",
+      "provenance": "síntese original para planejamento experimental; referência de descoberta: who-tcim; 2026-12-25; não é extração integral"
+    },
+    {
+      "origin": "card:engineering",
+      "revision": 1,
+      "title": "Modelar entradas, estados e saídas",
+      "domain": "engenharia",
+      "topics": [
+        "engenharia",
+        "mecânica",
+        "simulação",
+        "dados instrumentais"
+      ],
+      "kind": "reference",
+      "url": "https://www.loc.gov/research-centers/science-and-business/collections/digital-collections/",
+      "summary": "Desenhar fronteiras, unidades e variáveis de estado antes de implementar equações. Testar casos-limite, conservação, estabilidade numérica, independência de testes e custo.",
+      "license": "original editorial synthesis; source rights separate",
+      "status": "catalogued",
+      "provenance": "síntese original para planejamento experimental; referência de descoberta: loc-science-digital; 2026-12-25; não é extração integral"
+    },
+    {
+      "origin": "card:architecture",
+      "revision": 1,
+      "title": "Organização espacial e requisitos",
+      "domain": "arquitetura",
+      "topics": [
+        "arquitetura",
+        "engenharia",
+        "geometria",
+        "design"
+      ],
+      "kind": "reference",
+      "url": "https://www.loc.gov/collections/historic-american-buildings-landscapes-and-engineering-records/about-this-collection/",
+      "summary": "Extrair relações funcionais entre espaços, circulação, restrições e materiais de documentação histórica autorizada. Não tratar proporções estéticas como leis físicas nem assumir conformidade normativa.",
+      "license": "original editorial synthesis; source rights separate",
+      "status": "catalogued",
+      "provenance": "síntese original para planejamento experimental; referência de descoberta: loc-habs; 2026-12-25; não é extração integral"
+    },
+    {
+      "origin": "card:advanced",
+      "revision": 1,
+      "title": "Escala, materiais e metrologia",
+      "domain": "tecnologias_avancadas",
+      "topics": [
+        "nanotecnologia",
+        "fotônica",
+        "materiais",
+        "dados experimentais"
+      ],
+      "kind": "reference",
+      "url": "https://about.zenodo.org/",
+      "summary": "Para comparar tecnologias em escalas diferentes, registrar distribuição de tamanhos, unidades, resolução, calibração, fronteiras e incerteza. Preservar dados e software com versão e condições.",
+      "license": "original editorial synthesis; source rights separate",
+      "status": "catalogued",
+      "provenance": "síntese original para planejamento experimental; referência de descoberta: zenodo; 2026-12-25; não é extração integral"
+    },
+    {
+      "origin": "card:robotics",
+      "revision": 1,
+      "title": "Ciclo percepção, decisão e ação",
+      "domain": "robotica",
+      "topics": [
+        "robótica",
+        "sensores",
+        "automação",
+        "controle"
+      ],
+      "kind": "reference",
+      "url": "https://github.com/topics/robotics",
+      "summary": "Separar sensor, estimador de estado, controlador e atuador. Comparar modelos com falhas de sensores, atraso e restrições; começar em ambientes simulados antes de dispositivos reais.",
+      "license": "original editorial synthesis; source rights separate",
+      "status": "catalogued",
+      "provenance": "síntese original para planejamento experimental; referência de descoberta: github-robotics; 2026-12-25; não é extração integral"
+    },
+    {
+      "origin": "card:computing",
+      "revision": 1,
+      "title": "Recuperação de conhecimento com proveniência",
+      "domain": "computacao",
+      "topics": [
+        "RAG",
+        "memória",
+        "vetores",
+        "proveniência",
+        "grafo"
+      ],
+      "kind": "reference",
+      "url": "https://docs.ollama.com/capabilities/embeddings",
+      "summary": "Indexar representações para localizar documentos, mas recuperar fontes do registro autoritativo. Reavaliar versões, escopo, citações e independência; similaridade não significa veracidade.",
+      "license": "original editorial synthesis; source rights separate",
+      "status": "catalogued",
+      "provenance": "síntese original para planejamento experimental; referência de descoberta: ollama-embed; 2026-12-25; não é extração integral"
+    },
+    {
+      "origin": "card:math",
+      "revision": 1,
+      "title": "Transferência e erro fora da amostra",
+      "domain": "matematica",
+      "topics": [
+        "matemática",
+        "estatística",
+        "fractais",
+        "metacognição"
+      ],
+      "kind": "reference",
+      "url": "https://openalex.org/",
+      "summary": "Definir referência, separar treinamento e avaliação, emparelhar condições e medir distribuição de erro. A repetição visual de padrões não estabelece identidade matemática ou causal.",
+      "license": "original editorial synthesis; source rights separate",
+      "status": "catalogued",
+      "provenance": "síntese original para planejamento experimental; referência de descoberta: openalex-math; 2026-12-25; não é extração integral"
+    },
+    {
+      "origin": "card:humanities",
+      "revision": 1,
+      "title": "História e crítica de fontes",
+      "domain": "humanidades",
+      "topics": [
+        "história",
+        "filosofia",
+        "proveniência",
+        "tradições"
+      ],
+      "kind": "reference",
+      "url": "https://www.gutenberg.org/policy/permission.html",
+      "summary": "Localizar edição, autoria, data e contexto de cada texto. Preservar versões divergentes e separar testemunho, interpretação e inferência histórica.",
+      "license": "original editorial synthesis; source rights separate",
+      "status": "catalogued",
+      "provenance": "síntese original para planejamento experimental; referência de descoberta: gutenberg-rights; 2026-12-25; não é extração integral"
+    },
+    {
+      "origin": "card:creative",
+      "revision": 1,
+      "title": "Combinação de soluções e restrições",
+      "domain": "criatividade",
+      "topics": [
+        "design",
+        "criatividade",
+        "engenharia",
+        "arquitetura"
+      ],
+      "kind": "reference",
+      "url": "https://guides.loc.gov/architecture-design-engineering-collections/collections/thematic-collections",
+      "summary": "Criar alternativas combinando princípios de áreas diferentes, validar restrições e comparar os artefatos por utilidade, originalidade e desempenho. Registrar alternativas descartadas.",
+      "license": "original editorial synthesis; source rights separate",
+      "status": "catalogued",
+      "provenance": "síntese original para planejamento experimental; referência de descoberta: loc-design; 2026-12-25; não é extração integral"
+    },
+    {
+      "origin": "card:frontiers",
+      "revision": 1,
+      "title": "Protocolo de pesquisa de biocomunicação",
+      "domain": "fronteiras",
+      "topics": [
+        "biofótons",
+        "pineal",
+        "biocomunicação",
+        "consciência",
+        "dados instrumentais"
+      ],
+      "kind": "reference",
+      "url": "https://pmc.ncbi.nlm.nih.gov/tools/openftlist",
+      "summary": "Separar emissão óptica mensurável de alegação de comunicação. Pré-registrar alvos, bloqueio óptico, ruído, temperatura e controle de vazamento; medir informação transferida acima do controle.",
+      "license": "original editorial synthesis; source rights separate",
+      "status": "catalogued",
+      "provenance": "síntese original para planejamento experimental; referência de descoberta: frontier-search; 2026-12-25; não é extração integral"
+    }
+  ]
+}

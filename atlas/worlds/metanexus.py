@@ -416,7 +416,7 @@ def load_meta(memory,mode,inherit=False):
     return h
 
 
-def persist(memory,h):
+def persist(memory,h,library=None):
     snap=h.snapshot()
     digest=hash_obj(snap)
     with memory.db:
@@ -424,6 +424,8 @@ def persist(memory,h):
         for event in h.method_trials:
             if event["cycle"]==h.cycle:
                 memory._append(event["actor"][0],"private",h.cycle,"meta_trial",event["origin"],event)
+                if library is not None:
+                    library.attach_trial(event)
         if h.meta_mode=="collective":
             for receipt in h.method_receipts:
                 if receipt["cycle"]==h.cycle:
@@ -438,11 +440,14 @@ def run_persistent(path,seed,steps,mode="collective",regime="ramp",scenario="shi
         raise ValueError("Invalid cycle budget")
     with Memory(path) as memory:
         h=load_meta(memory,mode,inherit)
+        from atlas.worlds.alexandria import initialize
+        library=initialize(memory)
+        library.import_research()
         h.pending=[{k:v for k,v in r.items() if k!="records"} for r in queue(memory)]
         for _ in range(steps):
             h.step(seed,regime,scenario)
-            persist(memory,h)
-        return h.report()
+            persist(memory,h,library)
+        return {**h.report(),"alexandria":library.status()}
 
 
 def main():

@@ -1,0 +1,4207 @@
+{
+  "version": "0.18.0",
+  "synthetic": true,
+  "seed": 182501,
+  "clusters": 6,
+  "cycles": 8,
+  "training_cycles": 4,
+  "identities": 26,
+  "max_cards": 6,
+  "max_plans": 4,
+  "max_operations": 3,
+  "novel_endpoint_pairs": 43,
+  "groups": {
+    "A_isolated": {
+      "test": {
+        "tasks": 1872,
+        "correct": 197,
+        "unsupported": 183,
+        "answerable": 1689,
+        "answered": 14,
+        "wrong_answers": 0,
+        "correct_answerable": 14,
+        "correct_abstentions": 183,
+        "missed_answerable": 1675
+      },
+      "train": {
+        "tasks": 1872,
+        "correct": 424,
+        "unsupported": 0,
+        "answerable": 1872,
+        "answered": 424,
+        "wrong_answers": 0,
+        "correct_answerable": 424,
+        "correct_abstentions": 0,
+        "missed_answerable": 1448
+      },
+      "audit": {
+        "card_reads": 14976,
+        "metadata_scans": 0,
+        "route_visits": 5513,
+        "plans": 444,
+        "operations": 461,
+        "peer_supported_steps": 0
+      },
+      "accuracy": 0.10523504273504274,
+      "answerable_success": 0.008288928359976317,
+      "coverage": 0.007478632478632479,
+      "wrong_answer_rate": 0.0,
+      "unsupported_abstention": 1.0,
+      "mean_relative_error_answered": 5.986141181713382e-17,
+      "seconds": 0.14550103499936995
+    },
+    "B_lexical": {
+      "test": {
+        "tasks": 1872,
+        "correct": 307,
+        "unsupported": 183,
+        "answerable": 1689,
+        "answered": 243,
+        "wrong_answers": 119,
+        "correct_answerable": 124,
+        "correct_abstentions": 183,
+        "missed_answerable": 1446
+      },
+      "train": {
+        "tasks": 1872,
+        "correct": 1774,
+        "unsupported": 0,
+        "answerable": 1872,
+        "answered": 1864,
+        "wrong_answers": 90,
+        "correct_answerable": 1774,
+        "correct_abstentions": 0,
+        "missed_answerable": 8
+      },
+      "audit": {
+        "card_reads": 22464,
+        "metadata_scans": 249704,
+        "route_visits": 8803,
+        "plans": 2226,
+        "operations": 2376,
+        "peer_supported_steps": 0
+      },
+      "accuracy": 0.1639957264957265,
+      "answerable_success": 0.07341622261693309,
+      "coverage": 0.12980769230769232,
+      "wrong_answer_rate": 0.4897119341563786,
+      "unsupported_abstention": 1.0,
+      "mean_relative_error_answered": 0.4544337378561184,
+      "seconds": 0.9032912120001129
+    },
+    "C_grounded": {
+      "test": {
+        "tasks": 1872,
+        "correct": 350,
+        "unsupported": 183,
+        "answerable": 1689,
+        "answered": 233,
+        "wrong_answers": 66,
+        "correct_answerable": 167,
+        "correct_abstentions": 183,
+        "missed_answerable": 1456
+      },
+      "train": {
+        "tasks": 1872,
+        "correct": 1794,
+        "unsupported": 0,
+        "answerable": 1872,
+        "answered": 1872,
+        "wrong_answers": 78,
+        "correct_answerable": 1794,
+        "correct_abstentions": 0,
+        "missed_answerable": 0
+      },
+      "audit": {
+        "card_reads": 22464,
+        "metadata_scans": 141440,
+        "route_visits": 9162,
+        "plans": 2244,
+        "operations": 2351,
+        "peer_supported_steps": 0
+      },
+      "accuracy": 0.18696581196581197,
+      "answerable_success": 0.09887507400828893,
+      "coverage": 0.12446581196581197,
+      "wrong_answer_rate": 0.2832618025751073,
+      "unsupported_abstention": 1.0,
+      "mean_relative_error_answered": 0.15105098736767633,
+      "seconds": 0.6398487869998917
+    },
+    "D_graph": {
+      "test": {
+        "tasks": 1872,
+        "correct": 1652,
+        "unsupported": 183,
+        "answerable": 1689,
+        "answered": 1689,
+        "wrong_answers": 220,
+        "correct_answerable": 1469,
+        "correct_abstentions": 183,
+        "missed_answerable": 0
+      },
+      "train": {
+        "tasks": 1872,
+        "correct": 1787,
+        "unsupported": 0,
+        "answerable": 1872,
+        "answered": 1872,
+        "wrong_answers": 85,
+        "correct_answerable": 1787,
+        "correct_abstentions": 0,
+        "missed_answerable": 0
+      },
+      "audit": {
+        "card_reads": 10684,
+        "metadata_scans": 141440,
+        "route_visits": 45619,
+        "plans": 5543,
+        "operations": 6123,
+        "peer_supported_steps": 0
+      },
+      "accuracy": 0.8824786324786325,
+      "answerable_success": 0.8697454114860864,
+      "coverage": 0.9022435897435898,
+      "wrong_answer_rate": 0.13025458851391356,
+      "unsupported_abstention": 1.0,
+      "mean_relative_error_answered": 0.058592673554314766,
+      "seconds": 0.3467538259997127
+    },
+    "E_collective": {
+      "test": {
+        "tasks": 1872,
+        "correct": 1719,
+        "unsupported": 183,
+        "answerable": 1689,
+        "answered": 1689,
+        "wrong_answers": 153,
+        "correct_answerable": 1536,
+        "correct_abstentions": 183,
+        "missed_answerable": 0
+      },
+      "train": {
+        "tasks": 1872,
+        "correct": 1814,
+        "unsupported": 0,
+        "answerable": 1872,
+        "answered": 1872,
+        "wrong_answers": 58,
+        "correct_answerable": 1814,
+        "correct_abstentions": 0,
+        "missed_answerable": 0
+      },
+      "audit": {
+        "card_reads": 10684,
+        "metadata_scans": 141440,
+        "route_visits": 45619,
+        "plans": 5543,
+        "operations": 6136,
+        "peer_supported_steps": 3559
+      },
+      "accuracy": 0.9182692307692307,
+      "answerable_success": 0.9094138543516874,
+      "coverage": 0.9022435897435898,
+      "wrong_answer_rate": 0.0905861456483126,
+      "unsupported_abstention": 1.0,
+      "mean_relative_error_answered": 0.022489200158478048,
+      "seconds": 0.6189920150004582
+    }
+  },
+  "comparisons": {
+    "A_isolated->B_lexical": {
+      "accuracy_delta": 0.05876068376068376,
+      "cluster_ci95": [
+        0.04914529914529914,
+        0.06837606837606838
+      ],
+      "clusters": [
+        0.0544871794871795,
+        0.07371794871794872,
+        0.0705128205128205,
+        0.04166666666666666,
+        0.06730769230769232,
+        0.044871794871794865
+      ]
+    },
+    "B_lexical->C_grounded": {
+      "accuracy_delta": 0.02297008547008547,
+      "cluster_ci95": [
+        0.014957264957264954,
+        0.03098290598290598
+      ],
+      "clusters": [
+        0.009615384615384609,
+        0.03205128205128205,
+        0.019230769230769246,
+        0.009615384615384609,
+        0.03525641025641024,
+        0.03205128205128205
+      ]
+    },
+    "C_grounded->D_graph": {
+      "accuracy_delta": 0.6955128205128206,
+      "cluster_ci95": [
+        0.6586538461538461,
+        0.7302350427350428
+      ],
+      "clusters": [
+        0.7275641025641026,
+        0.6378205128205129,
+        0.625,
+        0.7435897435897436,
+        0.7275641025641026,
+        0.7115384615384616
+      ]
+    },
+    "D_graph->E_collective": {
+      "accuracy_delta": 0.035790598290598295,
+      "cluster_ci95": [
+        0.004807692307692309,
+        0.07638888888888888
+      ],
+      "clusters": [
+        -0.0064102564102563875,
+        0.04807692307692302,
+        0.1217948717948718,
+        0.054487179487179516,
+        0.0,
+        -0.0032051282051281937
+      ]
+    }
+  },
+  "conditions": {
+    "clean": {
+      "A_isolated": {
+        "test": {
+          "tasks": 624,
+          "correct": 60,
+          "unsupported": 57,
+          "answerable": 567,
+          "answered": 3,
+          "wrong_answers": 0,
+          "correct_answerable": 3,
+          "correct_abstentions": 57,
+          "missed_answerable": 564
+        },
+        "train": {
+          "tasks": 624,
+          "correct": 131,
+          "unsupported": 0,
+          "answerable": 624,
+          "answered": 131,
+          "wrong_answers": 0,
+          "correct_answerable": 131,
+          "correct_abstentions": 0,
+          "missed_answerable": 493
+        },
+        "audit": {
+          "card_reads": 4992,
+          "metadata_scans": 0,
+          "route_visits": 1836,
+          "plans": 137,
+          "operations": 141,
+          "peer_supported_steps": 0
+        },
+        "accuracy": 0.09615384615384616,
+        "answerable_success": 0.005291005291005291,
+        "coverage": 0.004807692307692308,
+        "wrong_answer_rate": 0.0,
+        "unsupported_abstention": 1.0,
+        "mean_relative_error_answered": 7.401486830834377e-17,
+        "seconds": 0.03366085400011798
+      },
+      "B_lexical": {
+        "test": {
+          "tasks": 624,
+          "correct": 138,
+          "unsupported": 57,
+          "answerable": 567,
+          "answered": 81,
+          "wrong_answers": 0,
+          "correct_answerable": 81,
+          "correct_abstentions": 57,
+          "missed_answerable": 486
+        },
+        "train": {
+          "tasks": 624,
+          "correct": 624,
+          "unsupported": 0,
+          "answerable": 624,
+          "answered": 624,
+          "wrong_answers": 0,
+          "correct_answerable": 624,
+          "correct_abstentions": 0,
+          "missed_answerable": 0
+        },
+        "audit": {
+          "card_reads": 7488,
+          "metadata_scans": 44928,
+          "route_visits": 3287,
+          "plans": 776,
+          "operations": 786,
+          "peer_supported_steps": 0
+        },
+        "accuracy": 0.22115384615384615,
+        "answerable_success": 0.14285714285714285,
+        "coverage": 0.12980769230769232,
+        "wrong_answer_rate": 0.0,
+        "unsupported_abstention": 1.0,
+        "mean_relative_error_answered": 1.0983584134388321e-16,
+        "seconds": 0.16648073599981217
+      },
+      "C_grounded": {
+        "test": {
+          "tasks": 624,
+          "correct": 138,
+          "unsupported": 57,
+          "answerable": 567,
+          "answered": 81,
+          "wrong_answers": 0,
+          "correct_answerable": 81,
+          "correct_abstentions": 57,
+          "missed_answerable": 486
+        },
+        "train": {
+          "tasks": 624,
+          "correct": 624,
+          "unsupported": 0,
+          "answerable": 624,
+          "answered": 624,
+          "wrong_answers": 0,
+          "correct_answerable": 624,
+          "correct_abstentions": 0,
+          "missed_answerable": 0
+        },
+        "audit": {
+          "card_reads": 7488,
+          "metadata_scans": 44928,
+          "route_visits": 3287,
+          "plans": 776,
+          "operations": 786,
+          "peer_supported_steps": 0
+        },
+        "accuracy": 0.22115384615384615,
+        "answerable_success": 0.14285714285714285,
+        "coverage": 0.12980769230769232,
+        "wrong_answer_rate": 0.0,
+        "unsupported_abstention": 1.0,
+        "mean_relative_error_answered": 1.0983584134388321e-16,
+        "seconds": 0.1798221179999473
+      },
+      "D_graph": {
+        "test": {
+          "tasks": 624,
+          "correct": 624,
+          "unsupported": 57,
+          "answerable": 567,
+          "answered": 567,
+          "wrong_answers": 0,
+          "correct_answerable": 567,
+          "correct_abstentions": 57,
+          "missed_answerable": 0
+        },
+        "train": {
+          "tasks": 624,
+          "correct": 624,
+          "unsupported": 0,
+          "answerable": 624,
+          "answered": 624,
+          "wrong_answers": 0,
+          "correct_answerable": 624,
+          "correct_abstentions": 0,
+          "missed_answerable": 0
+        },
+        "audit": {
+          "card_reads": 3553,
+          "metadata_scans": 44928,
+          "route_visits": 15220,
+          "plans": 1843,
+          "operations": 2057,
+          "peer_supported_steps": 0
+        },
+        "accuracy": 1.0,
+        "answerable_success": 1.0,
+        "coverage": 0.9086538461538461,
+        "wrong_answer_rate": 0.0,
+        "unsupported_abstention": 1.0,
+        "mean_relative_error_answered": 1.0281978200306458e-16,
+        "seconds": 0.09279213699983302
+      },
+      "E_collective": {
+        "test": {
+          "tasks": 624,
+          "correct": 624,
+          "unsupported": 57,
+          "answerable": 567,
+          "answered": 567,
+          "wrong_answers": 0,
+          "correct_answerable": 567,
+          "correct_abstentions": 57,
+          "missed_answerable": 0
+        },
+        "train": {
+          "tasks": 624,
+          "correct": 624,
+          "unsupported": 0,
+          "answerable": 624,
+          "answered": 624,
+          "wrong_answers": 0,
+          "correct_answerable": 624,
+          "correct_abstentions": 0,
+          "missed_answerable": 0
+        },
+        "audit": {
+          "card_reads": 3553,
+          "metadata_scans": 44928,
+          "route_visits": 15220,
+          "plans": 1843,
+          "operations": 2066,
+          "peer_supported_steps": 1560
+        },
+        "accuracy": 1.0,
+        "answerable_success": 1.0,
+        "coverage": 0.9086538461538461,
+        "wrong_answer_rate": 0.0,
+        "unsupported_abstention": 1.0,
+        "mean_relative_error_answered": 1.0305508290262307e-16,
+        "seconds": 0.18882551100023193
+      }
+    },
+    "noise": {
+      "A_isolated": {
+        "test": {
+          "tasks": 624,
+          "correct": 74,
+          "unsupported": 67,
+          "answerable": 557,
+          "answered": 7,
+          "wrong_answers": 0,
+          "correct_answerable": 7,
+          "correct_abstentions": 67,
+          "missed_answerable": 550
+        },
+        "train": {
+          "tasks": 624,
+          "correct": 147,
+          "unsupported": 0,
+          "answerable": 624,
+          "answered": 147,
+          "wrong_answers": 0,
+          "correct_answerable": 147,
+          "correct_abstentions": 0,
+          "missed_answerable": 477
+        },
+        "audit": {
+          "card_reads": 4992,
+          "metadata_scans": 0,
+          "route_visits": 1847,
+          "plans": 154,
+          "operations": 164,
+          "peer_supported_steps": 0
+        },
+        "accuracy": 0.11858974358974358,
+        "answerable_success": 0.012567324955116697,
+        "coverage": 0.011217948717948718,
+        "wrong_answer_rate": 0.0,
+        "unsupported_abstention": 1.0,
+        "mean_relative_error_answered": 5.628150794140155e-17,
+        "seconds": 0.05124876399986533
+      },
+      "B_lexical": {
+        "test": {
+          "tasks": 624,
+          "correct": 91,
+          "unsupported": 67,
+          "answerable": 557,
+          "answered": 79,
+          "wrong_answers": 55,
+          "correct_answerable": 24,
+          "correct_abstentions": 67,
+          "missed_answerable": 478
+        },
+        "train": {
+          "tasks": 624,
+          "correct": 578,
+          "unsupported": 0,
+          "answerable": 624,
+          "answered": 619,
+          "wrong_answers": 41,
+          "correct_answerable": 578,
+          "correct_abstentions": 0,
+          "missed_answerable": 5
+        },
+        "audit": {
+          "card_reads": 7488,
+          "metadata_scans": 95472,
+          "route_visits": 2789,
+          "plans": 720,
+          "operations": 796,
+          "peer_supported_steps": 0
+        },
+        "accuracy": 0.14583333333333334,
+        "answerable_success": 0.04308797127468582,
+        "coverage": 0.1266025641025641,
+        "wrong_answer_rate": 0.6962025316455697,
+        "unsupported_abstention": 1.0,
+        "mean_relative_error_answered": 0.6778301527265942,
+        "seconds": 0.3471499710003627
+      },
+      "C_grounded": {
+        "test": {
+          "tasks": 624,
+          "correct": 108,
+          "unsupported": 67,
+          "answerable": 557,
+          "answered": 68,
+          "wrong_answers": 27,
+          "correct_answerable": 41,
+          "correct_abstentions": 67,
+          "missed_answerable": 489
+        },
+        "train": {
+          "tasks": 624,
+          "correct": 587,
+          "unsupported": 0,
+          "answerable": 624,
+          "answered": 624,
+          "wrong_answers": 37,
+          "correct_answerable": 587,
+          "correct_abstentions": 0,
+          "missed_answerable": 0
+        },
+        "audit": {
+          "card_reads": 7488,
+          "metadata_scans": 48256,
+          "route_visits": 2859,
+          "plans": 728,
+          "operations": 767,
+          "peer_supported_steps": 0
+        },
+        "accuracy": 0.17307692307692307,
+        "answerable_success": 0.07360861759425494,
+        "coverage": 0.10897435897435898,
+        "wrong_answer_rate": 0.39705882352941174,
+        "unsupported_abstention": 1.0,
+        "mean_relative_error_answered": 0.2784985165392963,
+        "seconds": 0.22329186800016032
+      },
+      "D_graph": {
+        "test": {
+          "tasks": 624,
+          "correct": 549,
+          "unsupported": 67,
+          "answerable": 557,
+          "answered": 557,
+          "wrong_answers": 75,
+          "correct_answerable": 482,
+          "correct_abstentions": 67,
+          "missed_answerable": 0
+        },
+        "train": {
+          "tasks": 624,
+          "correct": 586,
+          "unsupported": 0,
+          "answerable": 624,
+          "answered": 624,
+          "wrong_answers": 38,
+          "correct_answerable": 586,
+          "correct_abstentions": 0,
+          "missed_answerable": 0
+        },
+        "audit": {
+          "card_reads": 3584,
+          "metadata_scans": 48256,
+          "route_visits": 15155,
+          "plans": 1858,
+          "operations": 2017,
+          "peer_supported_steps": 0
+        },
+        "accuracy": 0.8798076923076923,
+        "answerable_success": 0.8653500897666068,
+        "coverage": 0.8926282051282052,
+        "wrong_answer_rate": 0.13464991023339318,
+        "unsupported_abstention": 1.0,
+        "mean_relative_error_answered": 0.09971707376349473,
+        "seconds": 0.11963386899992656
+      },
+      "E_collective": {
+        "test": {
+          "tasks": 624,
+          "correct": 609,
+          "unsupported": 67,
+          "answerable": 557,
+          "answered": 557,
+          "wrong_answers": 15,
+          "correct_answerable": 542,
+          "correct_abstentions": 67,
+          "missed_answerable": 0
+        },
+        "train": {
+          "tasks": 624,
+          "correct": 596,
+          "unsupported": 0,
+          "answerable": 624,
+          "answered": 624,
+          "wrong_answers": 28,
+          "correct_answerable": 596,
+          "correct_abstentions": 0,
+          "missed_answerable": 0
+        },
+        "audit": {
+          "card_reads": 3584,
+          "metadata_scans": 48256,
+          "route_visits": 15155,
+          "plans": 1858,
+          "operations": 2019,
+          "peer_supported_steps": 1396
+        },
+        "accuracy": 0.9759615384615384,
+        "answerable_success": 0.9730700179533214,
+        "coverage": 0.8926282051282052,
+        "wrong_answer_rate": 0.026929982046678635,
+        "unsupported_abstention": 1.0,
+        "mean_relative_error_answered": 0.014408518535492486,
+        "seconds": 0.20744361300012315
+      }
+    },
+    "drift": {
+      "A_isolated": {
+        "test": {
+          "tasks": 624,
+          "correct": 63,
+          "unsupported": 59,
+          "answerable": 565,
+          "answered": 4,
+          "wrong_answers": 0,
+          "correct_answerable": 4,
+          "correct_abstentions": 59,
+          "missed_answerable": 561
+        },
+        "train": {
+          "tasks": 624,
+          "correct": 146,
+          "unsupported": 0,
+          "answerable": 624,
+          "answered": 146,
+          "wrong_answers": 0,
+          "correct_answerable": 146,
+          "correct_abstentions": 0,
+          "missed_answerable": 478
+        },
+        "audit": {
+          "card_reads": 4992,
+          "metadata_scans": 0,
+          "route_visits": 1830,
+          "plans": 153,
+          "operations": 156,
+          "peer_supported_steps": 0
+        },
+        "accuracy": 0.10096153846153846,
+        "answerable_success": 0.007079646017699115,
+        "coverage": 0.00641025641025641,
+        "wrong_answer_rate": 0.0,
+        "unsupported_abstention": 1.0,
+        "mean_relative_error_answered": 5.551115123125783e-17,
+        "seconds": 0.06059141699938664
+      },
+      "B_lexical": {
+        "test": {
+          "tasks": 624,
+          "correct": 78,
+          "unsupported": 59,
+          "answerable": 565,
+          "answered": 83,
+          "wrong_answers": 64,
+          "correct_answerable": 19,
+          "correct_abstentions": 59,
+          "missed_answerable": 482
+        },
+        "train": {
+          "tasks": 624,
+          "correct": 572,
+          "unsupported": 0,
+          "answerable": 624,
+          "answered": 621,
+          "wrong_answers": 49,
+          "correct_answerable": 572,
+          "correct_abstentions": 0,
+          "missed_answerable": 3
+        },
+        "audit": {
+          "card_reads": 7488,
+          "metadata_scans": 109304,
+          "route_visits": 2727,
+          "plans": 730,
+          "operations": 794,
+          "peer_supported_steps": 0
+        },
+        "accuracy": 0.125,
+        "answerable_success": 0.033628318584070796,
+        "coverage": 0.1330128205128205,
+        "wrong_answer_rate": 0.7710843373493976,
+        "unsupported_abstention": 1.0,
+        "mean_relative_error_answered": 0.6852869425739255,
+        "seconds": 0.389660504999938
+      },
+      "C_grounded": {
+        "test": {
+          "tasks": 624,
+          "correct": 104,
+          "unsupported": 59,
+          "answerable": 565,
+          "answered": 84,
+          "wrong_answers": 39,
+          "correct_answerable": 45,
+          "correct_abstentions": 59,
+          "missed_answerable": 481
+        },
+        "train": {
+          "tasks": 624,
+          "correct": 583,
+          "unsupported": 0,
+          "answerable": 624,
+          "answered": 624,
+          "wrong_answers": 41,
+          "correct_answerable": 583,
+          "correct_abstentions": 0,
+          "missed_answerable": 0
+        },
+        "audit": {
+          "card_reads": 7488,
+          "metadata_scans": 48256,
+          "route_visits": 3016,
+          "plans": 740,
+          "operations": 798,
+          "peer_supported_steps": 0
+        },
+        "accuracy": 0.16666666666666666,
+        "answerable_success": 0.07964601769911504,
+        "coverage": 0.1346153846153846,
+        "wrong_answer_rate": 0.4642857142857143,
+        "unsupported_abstention": 1.0,
+        "mean_relative_error_answered": 0.19353548728567174,
+        "seconds": 0.23673480099978406
+      },
+      "D_graph": {
+        "test": {
+          "tasks": 624,
+          "correct": 479,
+          "unsupported": 59,
+          "answerable": 565,
+          "answered": 565,
+          "wrong_answers": 145,
+          "correct_answerable": 420,
+          "correct_abstentions": 59,
+          "missed_answerable": 0
+        },
+        "train": {
+          "tasks": 624,
+          "correct": 577,
+          "unsupported": 0,
+          "answerable": 624,
+          "answered": 624,
+          "wrong_answers": 47,
+          "correct_answerable": 577,
+          "correct_abstentions": 0,
+          "missed_answerable": 0
+        },
+        "audit": {
+          "card_reads": 3547,
+          "metadata_scans": 48256,
+          "route_visits": 15244,
+          "plans": 1842,
+          "operations": 2049,
+          "peer_supported_steps": 0
+        },
+        "accuracy": 0.7676282051282052,
+        "answerable_success": 0.7433628318584071,
+        "coverage": 0.905448717948718,
+        "wrong_answer_rate": 0.25663716814159293,
+        "unsupported_abstention": 1.0,
+        "mean_relative_error_answered": 0.07685064698578939,
+        "seconds": 0.13432781999995314
+      },
+      "E_collective": {
+        "test": {
+          "tasks": 624,
+          "correct": 486,
+          "unsupported": 59,
+          "answerable": 565,
+          "answered": 565,
+          "wrong_answers": 138,
+          "correct_answerable": 427,
+          "correct_abstentions": 59,
+          "missed_answerable": 0
+        },
+        "train": {
+          "tasks": 624,
+          "correct": 594,
+          "unsupported": 0,
+          "answerable": 624,
+          "answered": 624,
+          "wrong_answers": 30,
+          "correct_answerable": 594,
+          "correct_abstentions": 0,
+          "missed_answerable": 0
+        },
+        "audit": {
+          "card_reads": 3547,
+          "metadata_scans": 48256,
+          "route_visits": 15244,
+          "plans": 1842,
+          "operations": 2051,
+          "peer_supported_steps": 603
+        },
+        "accuracy": 0.7788461538461539,
+        "answerable_success": 0.7557522123893805,
+        "coverage": 0.905448717948718,
+        "wrong_answer_rate": 0.24424778761061947,
+        "unsupported_abstention": 1.0,
+        "mean_relative_error_answered": 0.05302427299716822,
+        "seconds": 0.22272289100010312
+      }
+    }
+  },
+  "sessions": {
+    "A_isolated": [
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 9,
+          "unsupported": 9,
+          "answerable": 95,
+          "answered": 0,
+          "wrong_answers": 0,
+          "correct_answerable": 0,
+          "correct_abstentions": 9,
+          "missed_answerable": 95
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 26,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 26,
+          "wrong_answers": 0,
+          "correct_answerable": 26,
+          "correct_abstentions": 0,
+          "missed_answerable": 78
+        },
+        "audit": {
+          "card_reads": 832,
+          "metadata_scans": 0,
+          "route_visits": 311,
+          "plans": 26,
+          "operations": 27,
+          "peer_supported_steps": 0
+        },
+        "seconds": 0.005956381000032707,
+        "relative_error_answered": 0,
+        "error_samples": 0,
+        "cluster": 0,
+        "condition": "clean"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 18,
+          "unsupported": 16,
+          "answerable": 88,
+          "answered": 2,
+          "wrong_answers": 0,
+          "correct_answerable": 2,
+          "correct_abstentions": 16,
+          "missed_answerable": 86
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 19,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 19,
+          "wrong_answers": 0,
+          "correct_answerable": 19,
+          "correct_abstentions": 0,
+          "missed_answerable": 85
+        },
+        "audit": {
+          "card_reads": 832,
+          "metadata_scans": 0,
+          "route_visits": 310,
+          "plans": 21,
+          "operations": 24,
+          "peer_supported_steps": 0
+        },
+        "seconds": 0.009017251999921427,
+        "relative_error_answered": 0.0,
+        "error_samples": 2,
+        "cluster": 0,
+        "condition": "noise"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 6,
+          "unsupported": 6,
+          "answerable": 98,
+          "answered": 0,
+          "wrong_answers": 0,
+          "correct_answerable": 0,
+          "correct_abstentions": 6,
+          "missed_answerable": 98
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 30,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 30,
+          "wrong_answers": 0,
+          "correct_answerable": 30,
+          "correct_abstentions": 0,
+          "missed_answerable": 74
+        },
+        "audit": {
+          "card_reads": 832,
+          "metadata_scans": 0,
+          "route_visits": 311,
+          "plans": 30,
+          "operations": 30,
+          "peer_supported_steps": 0
+        },
+        "seconds": 0.00961615599999277,
+        "relative_error_answered": 0,
+        "error_samples": 0,
+        "cluster": 0,
+        "condition": "drift"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 13,
+          "unsupported": 11,
+          "answerable": 93,
+          "answered": 2,
+          "wrong_answers": 0,
+          "correct_answerable": 2,
+          "correct_abstentions": 11,
+          "missed_answerable": 91
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 26,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 26,
+          "wrong_answers": 0,
+          "correct_answerable": 26,
+          "correct_abstentions": 0,
+          "missed_answerable": 78
+        },
+        "audit": {
+          "card_reads": 832,
+          "metadata_scans": 0,
+          "route_visits": 301,
+          "plans": 29,
+          "operations": 30,
+          "peer_supported_steps": 0
+        },
+        "seconds": 0.005437018000066018,
+        "relative_error_answered": 2.220446049250313e-16,
+        "error_samples": 2,
+        "cluster": 1,
+        "condition": "clean"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 11,
+          "unsupported": 10,
+          "answerable": 94,
+          "answered": 1,
+          "wrong_answers": 0,
+          "correct_answerable": 1,
+          "correct_abstentions": 10,
+          "missed_answerable": 93
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 26,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 26,
+          "wrong_answers": 0,
+          "correct_answerable": 26,
+          "correct_abstentions": 0,
+          "missed_answerable": 78
+        },
+        "audit": {
+          "card_reads": 832,
+          "metadata_scans": 0,
+          "route_visits": 316,
+          "plans": 27,
+          "operations": 28,
+          "peer_supported_steps": 0
+        },
+        "seconds": 0.008273108999901524,
+        "relative_error_answered": 1.7840680011974357e-16,
+        "error_samples": 1,
+        "cluster": 1,
+        "condition": "noise"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 14,
+          "unsupported": 14,
+          "answerable": 90,
+          "answered": 0,
+          "wrong_answers": 0,
+          "correct_answerable": 0,
+          "correct_abstentions": 14,
+          "missed_answerable": 90
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 26,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 26,
+          "wrong_answers": 0,
+          "correct_answerable": 26,
+          "correct_abstentions": 0,
+          "missed_answerable": 78
+        },
+        "audit": {
+          "card_reads": 832,
+          "metadata_scans": 0,
+          "route_visits": 293,
+          "plans": 26,
+          "operations": 26,
+          "peer_supported_steps": 0
+        },
+        "seconds": 0.009836839999934455,
+        "relative_error_answered": 0,
+        "error_samples": 0,
+        "cluster": 1,
+        "condition": "drift"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 10,
+          "unsupported": 10,
+          "answerable": 94,
+          "answered": 0,
+          "wrong_answers": 0,
+          "correct_answerable": 0,
+          "correct_abstentions": 10,
+          "missed_answerable": 94
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 18,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 18,
+          "wrong_answers": 0,
+          "correct_answerable": 18,
+          "correct_abstentions": 0,
+          "missed_answerable": 86
+        },
+        "audit": {
+          "card_reads": 832,
+          "metadata_scans": 0,
+          "route_visits": 334,
+          "plans": 19,
+          "operations": 19,
+          "peer_supported_steps": 0
+        },
+        "seconds": 0.0058990049999465555,
+        "relative_error_answered": 0,
+        "error_samples": 0,
+        "cluster": 2,
+        "condition": "clean"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 14,
+          "unsupported": 13,
+          "answerable": 91,
+          "answered": 1,
+          "wrong_answers": 0,
+          "correct_answerable": 1,
+          "correct_abstentions": 13,
+          "missed_answerable": 90
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 26,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 26,
+          "wrong_answers": 0,
+          "correct_answerable": 26,
+          "correct_abstentions": 0,
+          "missed_answerable": 78
+        },
+        "audit": {
+          "card_reads": 832,
+          "metadata_scans": 0,
+          "route_visits": 319,
+          "plans": 27,
+          "operations": 28,
+          "peer_supported_steps": 0
+        },
+        "seconds": 0.008927786999947784,
+        "relative_error_answered": 0.0,
+        "error_samples": 1,
+        "cluster": 2,
+        "condition": "noise"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 11,
+          "unsupported": 9,
+          "answerable": 95,
+          "answered": 2,
+          "wrong_answers": 0,
+          "correct_answerable": 2,
+          "correct_abstentions": 9,
+          "missed_answerable": 93
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 23,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 23,
+          "wrong_answers": 0,
+          "correct_answerable": 23,
+          "correct_abstentions": 0,
+          "missed_answerable": 81
+        },
+        "audit": {
+          "card_reads": 832,
+          "metadata_scans": 0,
+          "route_visits": 294,
+          "plans": 25,
+          "operations": 28,
+          "peer_supported_steps": 0
+        },
+        "seconds": 0.010525718999815581,
+        "relative_error_answered": 2.220446049250313e-16,
+        "error_samples": 2,
+        "cluster": 2,
+        "condition": "drift"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 7,
+          "unsupported": 7,
+          "answerable": 97,
+          "answered": 0,
+          "wrong_answers": 0,
+          "correct_answerable": 0,
+          "correct_abstentions": 7,
+          "missed_answerable": 97
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 16,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 16,
+          "wrong_answers": 0,
+          "correct_answerable": 16,
+          "correct_abstentions": 0,
+          "missed_answerable": 88
+        },
+        "audit": {
+          "card_reads": 832,
+          "metadata_scans": 0,
+          "route_visits": 285,
+          "plans": 16,
+          "operations": 17,
+          "peer_supported_steps": 0
+        },
+        "seconds": 0.005588536999994176,
+        "relative_error_answered": 0,
+        "error_samples": 0,
+        "cluster": 3,
+        "condition": "clean"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 8,
+          "unsupported": 7,
+          "answerable": 97,
+          "answered": 1,
+          "wrong_answers": 0,
+          "correct_answerable": 1,
+          "correct_abstentions": 7,
+          "missed_answerable": 96
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 29,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 29,
+          "wrong_answers": 0,
+          "correct_answerable": 29,
+          "correct_abstentions": 0,
+          "missed_answerable": 75
+        },
+        "audit": {
+          "card_reads": 832,
+          "metadata_scans": 0,
+          "route_visits": 307,
+          "plans": 30,
+          "operations": 33,
+          "peer_supported_steps": 0
+        },
+        "seconds": 0.007952786000032575,
+        "relative_error_answered": 0.0,
+        "error_samples": 1,
+        "cluster": 3,
+        "condition": "noise"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 9,
+          "unsupported": 8,
+          "answerable": 96,
+          "answered": 1,
+          "wrong_answers": 0,
+          "correct_answerable": 1,
+          "correct_abstentions": 8,
+          "missed_answerable": 95
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 25,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 25,
+          "wrong_answers": 0,
+          "correct_answerable": 25,
+          "correct_abstentions": 0,
+          "missed_answerable": 79
+        },
+        "audit": {
+          "card_reads": 832,
+          "metadata_scans": 0,
+          "route_visits": 315,
+          "plans": 27,
+          "operations": 27,
+          "peer_supported_steps": 0
+        },
+        "seconds": 0.010400028999811184,
+        "relative_error_answered": 0.0,
+        "error_samples": 1,
+        "cluster": 3,
+        "condition": "drift"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 7,
+          "unsupported": 6,
+          "answerable": 98,
+          "answered": 1,
+          "wrong_answers": 0,
+          "correct_answerable": 1,
+          "correct_abstentions": 6,
+          "missed_answerable": 97
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 23,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 23,
+          "wrong_answers": 0,
+          "correct_answerable": 23,
+          "correct_abstentions": 0,
+          "missed_answerable": 81
+        },
+        "audit": {
+          "card_reads": 832,
+          "metadata_scans": 0,
+          "route_visits": 311,
+          "plans": 25,
+          "operations": 25,
+          "peer_supported_steps": 0
+        },
+        "seconds": 0.005425731000059386,
+        "relative_error_answered": 0.0,
+        "error_samples": 1,
+        "cluster": 4,
+        "condition": "clean"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 13,
+          "unsupported": 13,
+          "answerable": 91,
+          "answered": 0,
+          "wrong_answers": 0,
+          "correct_answerable": 0,
+          "correct_abstentions": 13,
+          "missed_answerable": 91
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 18,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 18,
+          "wrong_answers": 0,
+          "correct_answerable": 18,
+          "correct_abstentions": 0,
+          "missed_answerable": 86
+        },
+        "audit": {
+          "card_reads": 832,
+          "metadata_scans": 0,
+          "route_visits": 295,
+          "plans": 18,
+          "operations": 18,
+          "peer_supported_steps": 0
+        },
+        "seconds": 0.008461072000045533,
+        "relative_error_answered": 0,
+        "error_samples": 0,
+        "cluster": 4,
+        "condition": "noise"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 9,
+          "unsupported": 9,
+          "answerable": 95,
+          "answered": 0,
+          "wrong_answers": 0,
+          "correct_answerable": 0,
+          "correct_abstentions": 9,
+          "missed_answerable": 95
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 17,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 17,
+          "wrong_answers": 0,
+          "correct_answerable": 17,
+          "correct_abstentions": 0,
+          "missed_answerable": 87
+        },
+        "audit": {
+          "card_reads": 832,
+          "metadata_scans": 0,
+          "route_visits": 301,
+          "plans": 17,
+          "operations": 17,
+          "peer_supported_steps": 0
+        },
+        "seconds": 0.009947636999868337,
+        "relative_error_answered": 0,
+        "error_samples": 0,
+        "cluster": 4,
+        "condition": "drift"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 14,
+          "unsupported": 14,
+          "answerable": 90,
+          "answered": 0,
+          "wrong_answers": 0,
+          "correct_answerable": 0,
+          "correct_abstentions": 14,
+          "missed_answerable": 90
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 22,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 22,
+          "wrong_answers": 0,
+          "correct_answerable": 22,
+          "correct_abstentions": 0,
+          "missed_answerable": 82
+        },
+        "audit": {
+          "card_reads": 832,
+          "metadata_scans": 0,
+          "route_visits": 294,
+          "plans": 22,
+          "operations": 23,
+          "peer_supported_steps": 0
+        },
+        "seconds": 0.0053541820000191365,
+        "relative_error_answered": 0,
+        "error_samples": 0,
+        "cluster": 5,
+        "condition": "clean"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 10,
+          "unsupported": 8,
+          "answerable": 96,
+          "answered": 2,
+          "wrong_answers": 0,
+          "correct_answerable": 2,
+          "correct_abstentions": 8,
+          "missed_answerable": 94
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 29,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 29,
+          "wrong_answers": 0,
+          "correct_answerable": 29,
+          "correct_abstentions": 0,
+          "missed_answerable": 75
+        },
+        "audit": {
+          "card_reads": 832,
+          "metadata_scans": 0,
+          "route_visits": 300,
+          "plans": 31,
+          "operations": 33,
+          "peer_supported_steps": 0
+        },
+        "seconds": 0.008616758000016489,
+        "relative_error_answered": 2.1556375547006726e-16,
+        "error_samples": 2,
+        "cluster": 5,
+        "condition": "noise"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 14,
+          "unsupported": 13,
+          "answerable": 91,
+          "answered": 1,
+          "wrong_answers": 0,
+          "correct_answerable": 1,
+          "correct_abstentions": 13,
+          "missed_answerable": 90
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 25,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 25,
+          "wrong_answers": 0,
+          "correct_answerable": 25,
+          "correct_abstentions": 0,
+          "missed_answerable": 79
+        },
+        "audit": {
+          "card_reads": 832,
+          "metadata_scans": 0,
+          "route_visits": 316,
+          "plans": 28,
+          "operations": 28,
+          "peer_supported_steps": 0
+        },
+        "seconds": 0.010265035999964311,
+        "relative_error_answered": 0.0,
+        "error_samples": 1,
+        "cluster": 5,
+        "condition": "drift"
+      }
+    ],
+    "B_lexical": [
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 21,
+          "unsupported": 9,
+          "answerable": 95,
+          "answered": 12,
+          "wrong_answers": 0,
+          "correct_answerable": 12,
+          "correct_abstentions": 9,
+          "missed_answerable": 83
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 104,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 104,
+          "wrong_answers": 0,
+          "correct_answerable": 104,
+          "correct_abstentions": 0,
+          "missed_answerable": 0
+        },
+        "audit": {
+          "card_reads": 1248,
+          "metadata_scans": 7488,
+          "route_visits": 529,
+          "plans": 130,
+          "operations": 128,
+          "peer_supported_steps": 0
+        },
+        "seconds": 0.02823478300001625,
+        "relative_error_answered": 8.4081218125143065e-16,
+        "error_samples": 12,
+        "cluster": 0,
+        "condition": "clean"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 21,
+          "unsupported": 16,
+          "answerable": 88,
+          "answered": 14,
+          "wrong_answers": 9,
+          "correct_answerable": 5,
+          "correct_abstentions": 16,
+          "missed_answerable": 74
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 100,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 103,
+          "wrong_answers": 3,
+          "correct_answerable": 100,
+          "correct_abstentions": 0,
+          "missed_answerable": 1
+        },
+        "audit": {
+          "card_reads": 1248,
+          "metadata_scans": 16016,
+          "route_visits": 468,
+          "plans": 117,
+          "operations": 134,
+          "peer_supported_steps": 0
+        },
+        "seconds": 0.060810248000052525,
+        "relative_error_answered": 9.288399669728145,
+        "error_samples": 14,
+        "cluster": 0,
+        "condition": "noise"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 8,
+          "unsupported": 6,
+          "answerable": 98,
+          "answered": 12,
+          "wrong_answers": 10,
+          "correct_answerable": 2,
+          "correct_abstentions": 6,
+          "missed_answerable": 86
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 95,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 103,
+          "wrong_answers": 8,
+          "correct_answerable": 95,
+          "correct_abstentions": 0,
+          "missed_answerable": 1
+        },
+        "audit": {
+          "card_reads": 1248,
+          "metadata_scans": 17888,
+          "route_visits": 433,
+          "plans": 115,
+          "operations": 128,
+          "peer_supported_steps": 0
+        },
+        "seconds": 0.06494332699980987,
+        "relative_error_answered": 6.603439109377945,
+        "error_samples": 12,
+        "cluster": 0,
+        "condition": "drift"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 27,
+          "unsupported": 11,
+          "answerable": 93,
+          "answered": 16,
+          "wrong_answers": 0,
+          "correct_answerable": 16,
+          "correct_abstentions": 11,
+          "missed_answerable": 77
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 104,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 104,
+          "wrong_answers": 0,
+          "correct_answerable": 104,
+          "correct_abstentions": 0,
+          "missed_answerable": 0
+        },
+        "audit": {
+          "card_reads": 1248,
+          "metadata_scans": 7488,
+          "route_visits": 532,
+          "plans": 131,
+          "operations": 136,
+          "peer_supported_steps": 0
+        },
+        "seconds": 0.028068200999996407,
+        "relative_error_answered": 1.566263759655114e-15,
+        "error_samples": 16,
+        "cluster": 1,
+        "condition": "clean"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 12,
+          "unsupported": 10,
+          "answerable": 94,
+          "answered": 9,
+          "wrong_answers": 7,
+          "correct_answerable": 2,
+          "correct_abstentions": 10,
+          "missed_answerable": 85
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 90,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 103,
+          "wrong_answers": 13,
+          "correct_answerable": 90,
+          "correct_abstentions": 0,
+          "missed_answerable": 1
+        },
+        "audit": {
+          "card_reads": 1248,
+          "metadata_scans": 15600,
+          "route_visits": 455,
+          "plans": 117,
+          "operations": 122,
+          "peer_supported_steps": 0
+        },
+        "seconds": 0.05560092399991845,
+        "relative_error_answered": 5.482947731011953,
+        "error_samples": 9,
+        "cluster": 1,
+        "condition": "noise"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 22,
+          "unsupported": 14,
+          "answerable": 90,
+          "answered": 19,
+          "wrong_answers": 11,
+          "correct_answerable": 8,
+          "correct_abstentions": 14,
+          "missed_answerable": 71
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 93,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 104,
+          "wrong_answers": 11,
+          "correct_answerable": 93,
+          "correct_abstentions": 0,
+          "missed_answerable": 0
+        },
+        "audit": {
+          "card_reads": 1248,
+          "metadata_scans": 18512,
+          "route_visits": 485,
+          "plans": 128,
+          "operations": 143,
+          "peer_supported_steps": 0
+        },
+        "seconds": 0.06656645699990804,
+        "relative_error_answered": 8.224737145881551,
+        "error_samples": 19,
+        "cluster": 1,
+        "condition": "drift"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 29,
+          "unsupported": 10,
+          "answerable": 94,
+          "answered": 19,
+          "wrong_answers": 0,
+          "correct_answerable": 19,
+          "correct_abstentions": 10,
+          "missed_answerable": 75
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 104,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 104,
+          "wrong_answers": 0,
+          "correct_answerable": 104,
+          "correct_abstentions": 0,
+          "missed_answerable": 0
+        },
+        "audit": {
+          "card_reads": 1248,
+          "metadata_scans": 7488,
+          "route_visits": 576,
+          "plans": 133,
+          "operations": 142,
+          "peer_supported_steps": 0
+        },
+        "seconds": 0.027628276999848822,
+        "relative_error_answered": 2.154429836378286e-15,
+        "error_samples": 19,
+        "cluster": 2,
+        "condition": "clean"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 18,
+          "unsupported": 13,
+          "answerable": 91,
+          "answered": 12,
+          "wrong_answers": 7,
+          "correct_answerable": 5,
+          "correct_abstentions": 13,
+          "missed_answerable": 79
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 92,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 103,
+          "wrong_answers": 11,
+          "correct_answerable": 92,
+          "correct_abstentions": 0,
+          "missed_answerable": 1
+        },
+        "audit": {
+          "card_reads": 1248,
+          "metadata_scans": 16016,
+          "route_visits": 442,
+          "plans": 119,
+          "operations": 128,
+          "peer_supported_steps": 0
+        },
+        "seconds": 0.05810817900010079,
+        "relative_error_answered": 5.9138848737384375,
+        "error_samples": 12,
+        "cluster": 2,
+        "condition": "noise"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 10,
+          "unsupported": 9,
+          "answerable": 95,
+          "answered": 11,
+          "wrong_answers": 10,
+          "correct_answerable": 1,
+          "correct_abstentions": 9,
+          "missed_answerable": 84
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 93,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 104,
+          "wrong_answers": 11,
+          "correct_answerable": 93,
+          "correct_abstentions": 0,
+          "missed_answerable": 0
+        },
+        "audit": {
+          "card_reads": 1248,
+          "metadata_scans": 18304,
+          "route_visits": 446,
+          "plans": 119,
+          "operations": 127,
+          "peer_supported_steps": 0
+        },
+        "seconds": 0.065201388000105,
+        "relative_error_answered": 6.767267704234822,
+        "error_samples": 11,
+        "cluster": 2,
+        "condition": "drift"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 16,
+          "unsupported": 7,
+          "answerable": 97,
+          "answered": 9,
+          "wrong_answers": 0,
+          "correct_answerable": 9,
+          "correct_abstentions": 7,
+          "missed_answerable": 88
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 104,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 104,
+          "wrong_answers": 0,
+          "correct_answerable": 104,
+          "correct_abstentions": 0,
+          "missed_answerable": 0
+        },
+        "audit": {
+          "card_reads": 1248,
+          "metadata_scans": 7488,
+          "route_visits": 557,
+          "plans": 129,
+          "operations": 122,
+          "peer_supported_steps": 0
+        },
+        "seconds": 0.027677781999955187,
+        "relative_error_answered": 8.171060638443453e-16,
+        "error_samples": 9,
+        "cluster": 3,
+        "condition": "clean"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 11,
+          "unsupported": 7,
+          "answerable": 97,
+          "answered": 12,
+          "wrong_answers": 8,
+          "correct_answerable": 4,
+          "correct_abstentions": 7,
+          "missed_answerable": 85
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 95,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 102,
+          "wrong_answers": 7,
+          "correct_answerable": 95,
+          "correct_abstentions": 0,
+          "missed_answerable": 2
+        },
+        "audit": {
+          "card_reads": 1248,
+          "metadata_scans": 15392,
+          "route_visits": 455,
+          "plans": 118,
+          "operations": 131,
+          "peer_supported_steps": 0
+        },
+        "seconds": 0.0563277610001478,
+        "relative_error_answered": 8.046970789167792,
+        "error_samples": 12,
+        "cluster": 3,
+        "condition": "noise"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 10,
+          "unsupported": 8,
+          "answerable": 96,
+          "answered": 9,
+          "wrong_answers": 7,
+          "correct_answerable": 2,
+          "correct_abstentions": 8,
+          "missed_answerable": 87
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 87,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 102,
+          "wrong_answers": 15,
+          "correct_answerable": 87,
+          "correct_abstentions": 0,
+          "missed_answerable": 2
+        },
+        "audit": {
+          "card_reads": 1248,
+          "metadata_scans": 17680,
+          "route_visits": 441,
+          "plans": 119,
+          "operations": 121,
+          "peer_supported_steps": 0
+        },
+        "seconds": 0.06292428999995536,
+        "relative_error_answered": 4.645904813762922,
+        "error_samples": 9,
+        "cluster": 3,
+        "condition": "drift"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 19,
+          "unsupported": 6,
+          "answerable": 98,
+          "answered": 13,
+          "wrong_answers": 0,
+          "correct_answerable": 13,
+          "correct_abstentions": 6,
+          "missed_answerable": 85
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 104,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 104,
+          "wrong_answers": 0,
+          "correct_answerable": 104,
+          "correct_abstentions": 0,
+          "missed_answerable": 0
+        },
+        "audit": {
+          "card_reads": 1248,
+          "metadata_scans": 7488,
+          "route_visits": 542,
+          "plans": 130,
+          "operations": 130,
+          "peer_supported_steps": 0
+        },
+        "seconds": 0.027792103999900064,
+        "relative_error_answered": 2.1447278550967286e-15,
+        "error_samples": 13,
+        "cluster": 4,
+        "condition": "clean"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 19,
+          "unsupported": 13,
+          "answerable": 91,
+          "answered": 20,
+          "wrong_answers": 14,
+          "correct_answerable": 6,
+          "correct_abstentions": 13,
+          "missed_answerable": 71
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 102,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 104,
+          "wrong_answers": 2,
+          "correct_answerable": 102,
+          "correct_abstentions": 0,
+          "missed_answerable": 0
+        },
+        "audit": {
+          "card_reads": 1248,
+          "metadata_scans": 16224,
+          "route_visits": 490,
+          "plans": 129,
+          "operations": 149,
+          "peer_supported_steps": 0
+        },
+        "seconds": 0.058347671000092305,
+        "relative_error_answered": 15.13458719594882,
+        "error_samples": 20,
+        "cluster": 4,
+        "condition": "noise"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 12,
+          "unsupported": 9,
+          "answerable": 95,
+          "answered": 11,
+          "wrong_answers": 8,
+          "correct_answerable": 3,
+          "correct_abstentions": 9,
+          "missed_answerable": 84
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 103,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 104,
+          "wrong_answers": 1,
+          "correct_answerable": 103,
+          "correct_abstentions": 0,
+          "missed_answerable": 0
+        },
+        "audit": {
+          "card_reads": 1248,
+          "metadata_scans": 18200,
+          "route_visits": 452,
+          "plans": 120,
+          "operations": 126,
+          "peer_supported_steps": 0
+        },
+        "seconds": 0.0635155320001104,
+        "relative_error_answered": 7.013433626262517,
+        "error_samples": 11,
+        "cluster": 4,
+        "condition": "drift"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 26,
+          "unsupported": 14,
+          "answerable": 90,
+          "answered": 12,
+          "wrong_answers": 0,
+          "correct_answerable": 12,
+          "correct_abstentions": 14,
+          "missed_answerable": 78
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 104,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 104,
+          "wrong_answers": 0,
+          "correct_answerable": 104,
+          "correct_abstentions": 0,
+          "missed_answerable": 0
+        },
+        "audit": {
+          "card_reads": 1248,
+          "metadata_scans": 7488,
+          "route_visits": 551,
+          "plans": 123,
+          "operations": 128,
+          "peer_supported_steps": 0
+        },
+        "seconds": 0.02707958900009544,
+        "relative_error_answered": 1.373363452628635e-15,
+        "error_samples": 12,
+        "cluster": 5,
+        "condition": "clean"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 10,
+          "unsupported": 8,
+          "answerable": 96,
+          "answered": 12,
+          "wrong_answers": 10,
+          "correct_answerable": 2,
+          "correct_abstentions": 8,
+          "missed_answerable": 84
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 99,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 104,
+          "wrong_answers": 5,
+          "correct_answerable": 99,
+          "correct_abstentions": 0,
+          "missed_answerable": 0
+        },
+        "audit": {
+          "card_reads": 1248,
+          "metadata_scans": 16224,
+          "route_visits": 479,
+          "plans": 120,
+          "operations": 132,
+          "peer_supported_steps": 0
+        },
+        "seconds": 0.05795518800005084,
+        "relative_error_answered": 9.681791805805798,
+        "error_samples": 12,
+        "cluster": 5,
+        "condition": "noise"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 16,
+          "unsupported": 13,
+          "answerable": 91,
+          "answered": 21,
+          "wrong_answers": 18,
+          "correct_answerable": 3,
+          "correct_abstentions": 13,
+          "missed_answerable": 70
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 101,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 104,
+          "wrong_answers": 3,
+          "correct_answerable": 101,
+          "correct_abstentions": 0,
+          "missed_answerable": 0
+        },
+        "audit": {
+          "card_reads": 1248,
+          "metadata_scans": 18720,
+          "route_visits": 470,
+          "plans": 129,
+          "operations": 149,
+          "peer_supported_steps": 0
+        },
+        "seconds": 0.06650951100004932,
+        "relative_error_answered": 23.62403383411606,
+        "error_samples": 21,
+        "cluster": 5,
+        "condition": "drift"
+      }
+    ],
+    "C_grounded": [
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 21,
+          "unsupported": 9,
+          "answerable": 95,
+          "answered": 12,
+          "wrong_answers": 0,
+          "correct_answerable": 12,
+          "correct_abstentions": 9,
+          "missed_answerable": 83
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 104,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 104,
+          "wrong_answers": 0,
+          "correct_answerable": 104,
+          "correct_abstentions": 0,
+          "missed_answerable": 0
+        },
+        "audit": {
+          "card_reads": 1248,
+          "metadata_scans": 7488,
+          "route_visits": 529,
+          "plans": 130,
+          "operations": 128,
+          "peer_supported_steps": 0
+        },
+        "seconds": 0.029423977999840645,
+        "relative_error_answered": 8.4081218125143065e-16,
+        "error_samples": 12,
+        "cluster": 0,
+        "condition": "clean"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 23,
+          "unsupported": 16,
+          "answerable": 88,
+          "answered": 13,
+          "wrong_answers": 6,
+          "correct_answerable": 7,
+          "correct_abstentions": 16,
+          "missed_answerable": 75
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 103,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 104,
+          "wrong_answers": 1,
+          "correct_answerable": 103,
+          "correct_abstentions": 0,
+          "missed_answerable": 0
+        },
+        "audit": {
+          "card_reads": 1248,
+          "metadata_scans": 7904,
+          "route_visits": 482,
+          "plans": 120,
+          "operations": 130,
+          "peer_supported_steps": 0
+        },
+        "seconds": 0.036815716000091925,
+        "relative_error_answered": 4.057759912933002,
+        "error_samples": 13,
+        "cluster": 0,
+        "condition": "noise"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 9,
+          "unsupported": 6,
+          "answerable": 98,
+          "answered": 11,
+          "wrong_answers": 8,
+          "correct_answerable": 3,
+          "correct_abstentions": 6,
+          "missed_answerable": 87
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 97,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 104,
+          "wrong_answers": 7,
+          "correct_answerable": 97,
+          "correct_abstentions": 0,
+          "missed_answerable": 0
+        },
+        "audit": {
+          "card_reads": 1248,
+          "metadata_scans": 7904,
+          "route_visits": 500,
+          "plans": 118,
+          "operations": 127,
+          "peer_supported_steps": 0
+        },
+        "seconds": 0.03916962900007093,
+        "relative_error_answered": 2.193166698051742,
+        "error_samples": 11,
+        "cluster": 0,
+        "condition": "drift"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 27,
+          "unsupported": 11,
+          "answerable": 93,
+          "answered": 16,
+          "wrong_answers": 0,
+          "correct_answerable": 16,
+          "correct_abstentions": 11,
+          "missed_answerable": 77
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 104,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 104,
+          "wrong_answers": 0,
+          "correct_answerable": 104,
+          "correct_abstentions": 0,
+          "missed_answerable": 0
+        },
+        "audit": {
+          "card_reads": 1248,
+          "metadata_scans": 7488,
+          "route_visits": 532,
+          "plans": 131,
+          "operations": 136,
+          "peer_supported_steps": 0
+        },
+        "seconds": 0.03077582900004927,
+        "relative_error_answered": 1.566263759655114e-15,
+        "error_samples": 16,
+        "cluster": 1,
+        "condition": "clean"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 16,
+          "unsupported": 10,
+          "answerable": 94,
+          "answered": 8,
+          "wrong_answers": 2,
+          "correct_answerable": 6,
+          "correct_abstentions": 10,
+          "missed_answerable": 86
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 93,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 104,
+          "wrong_answers": 11,
+          "correct_answerable": 93,
+          "correct_abstentions": 0,
+          "missed_answerable": 0
+        },
+        "audit": {
+          "card_reads": 1248,
+          "metadata_scans": 8528,
+          "route_visits": 463,
+          "plans": 115,
+          "operations": 121,
+          "peer_supported_steps": 0
+        },
+        "seconds": 0.03875137800014272,
+        "relative_error_answered": 0.8521392569605588,
+        "error_samples": 8,
+        "cluster": 1,
+        "condition": "noise"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 28,
+          "unsupported": 14,
+          "answerable": 90,
+          "answered": 16,
+          "wrong_answers": 2,
+          "correct_answerable": 14,
+          "correct_abstentions": 14,
+          "missed_answerable": 74
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 92,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 104,
+          "wrong_answers": 12,
+          "correct_answerable": 92,
+          "correct_abstentions": 0,
+          "missed_answerable": 0
+        },
+        "audit": {
+          "card_reads": 1248,
+          "metadata_scans": 8528,
+          "route_visits": 507,
+          "plans": 122,
+          "operations": 136,
+          "peer_supported_steps": 0
+        },
+        "seconds": 0.040821333999929266,
+        "relative_error_answered": 0.7537173945065629,
+        "error_samples": 16,
+        "cluster": 1,
+        "condition": "drift"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 29,
+          "unsupported": 10,
+          "answerable": 94,
+          "answered": 19,
+          "wrong_answers": 0,
+          "correct_answerable": 19,
+          "correct_abstentions": 10,
+          "missed_answerable": 75
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 104,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 104,
+          "wrong_answers": 0,
+          "correct_answerable": 104,
+          "correct_abstentions": 0,
+          "missed_answerable": 0
+        },
+        "audit": {
+          "card_reads": 1248,
+          "metadata_scans": 7488,
+          "route_visits": 576,
+          "plans": 133,
+          "operations": 142,
+          "peer_supported_steps": 0
+        },
+        "seconds": 0.029450307999923098,
+        "relative_error_answered": 2.154429836378286e-15,
+        "error_samples": 19,
+        "cluster": 2,
+        "condition": "clean"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 20,
+          "unsupported": 13,
+          "answerable": 91,
+          "answered": 12,
+          "wrong_answers": 5,
+          "correct_answerable": 7,
+          "correct_abstentions": 13,
+          "missed_answerable": 79
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 91,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 104,
+          "wrong_answers": 13,
+          "correct_answerable": 91,
+          "correct_abstentions": 0,
+          "missed_answerable": 0
+        },
+        "audit": {
+          "card_reads": 1248,
+          "metadata_scans": 8112,
+          "route_visits": 454,
+          "plans": 127,
+          "operations": 130,
+          "peer_supported_steps": 0
+        },
+        "seconds": 0.03793854199989255,
+        "relative_error_answered": 3.0839623979950987,
+        "error_samples": 12,
+        "cluster": 2,
+        "condition": "noise"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 14,
+          "unsupported": 9,
+          "answerable": 95,
+          "answered": 8,
+          "wrong_answers": 3,
+          "correct_answerable": 5,
+          "correct_abstentions": 9,
+          "missed_answerable": 87
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 97,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 104,
+          "wrong_answers": 7,
+          "correct_answerable": 97,
+          "correct_abstentions": 0,
+          "missed_answerable": 0
+        },
+        "audit": {
+          "card_reads": 1248,
+          "metadata_scans": 8112,
+          "route_visits": 483,
+          "plans": 118,
+          "operations": 122,
+          "peer_supported_steps": 0
+        },
+        "seconds": 0.04028867900001387,
+        "relative_error_answered": 2.849917843828834,
+        "error_samples": 8,
+        "cluster": 2,
+        "condition": "drift"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 16,
+          "unsupported": 7,
+          "answerable": 97,
+          "answered": 9,
+          "wrong_answers": 0,
+          "correct_answerable": 9,
+          "correct_abstentions": 7,
+          "missed_answerable": 88
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 104,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 104,
+          "wrong_answers": 0,
+          "correct_answerable": 104,
+          "correct_abstentions": 0,
+          "missed_answerable": 0
+        },
+        "audit": {
+          "card_reads": 1248,
+          "metadata_scans": 7488,
+          "route_visits": 557,
+          "plans": 129,
+          "operations": 122,
+          "peer_supported_steps": 0
+        },
+        "seconds": 0.03110098999991351,
+        "relative_error_answered": 8.171060638443453e-16,
+        "error_samples": 9,
+        "cluster": 3,
+        "condition": "clean"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 11,
+          "unsupported": 7,
+          "answerable": 97,
+          "answered": 4,
+          "wrong_answers": 0,
+          "correct_answerable": 4,
+          "correct_abstentions": 7,
+          "missed_answerable": 93
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 95,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 104,
+          "wrong_answers": 9,
+          "correct_answerable": 95,
+          "correct_abstentions": 0,
+          "missed_answerable": 0
+        },
+        "audit": {
+          "card_reads": 1248,
+          "metadata_scans": 8112,
+          "route_visits": 461,
+          "plans": 113,
+          "operations": 112,
+          "peer_supported_steps": 0
+        },
+        "seconds": 0.03630893200011087,
+        "relative_error_answered": 1.9798951726730351e-16,
+        "error_samples": 4,
+        "cluster": 3,
+        "condition": "noise"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 13,
+          "unsupported": 8,
+          "answerable": 96,
+          "answered": 12,
+          "wrong_answers": 7,
+          "correct_answerable": 5,
+          "correct_abstentions": 8,
+          "missed_answerable": 84
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 89,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 104,
+          "wrong_answers": 15,
+          "correct_answerable": 89,
+          "correct_abstentions": 0,
+          "missed_answerable": 0
+        },
+        "audit": {
+          "card_reads": 1248,
+          "metadata_scans": 8112,
+          "route_visits": 496,
+          "plans": 125,
+          "operations": 129,
+          "peer_supported_steps": 0
+        },
+        "seconds": 0.039345826000044326,
+        "relative_error_answered": 2.879889585048851,
+        "error_samples": 12,
+        "cluster": 3,
+        "condition": "drift"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 19,
+          "unsupported": 6,
+          "answerable": 98,
+          "answered": 13,
+          "wrong_answers": 0,
+          "correct_answerable": 13,
+          "correct_abstentions": 6,
+          "missed_answerable": 85
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 104,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 104,
+          "wrong_answers": 0,
+          "correct_answerable": 104,
+          "correct_abstentions": 0,
+          "missed_answerable": 0
+        },
+        "audit": {
+          "card_reads": 1248,
+          "metadata_scans": 7488,
+          "route_visits": 542,
+          "plans": 130,
+          "operations": 130,
+          "peer_supported_steps": 0
+        },
+        "seconds": 0.029376016000014715,
+        "relative_error_answered": 2.1447278550967286e-15,
+        "error_samples": 13,
+        "cluster": 4,
+        "condition": "clean"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 25,
+          "unsupported": 13,
+          "answerable": 91,
+          "answered": 21,
+          "wrong_answers": 9,
+          "correct_answerable": 12,
+          "correct_abstentions": 13,
+          "missed_answerable": 70
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 104,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 104,
+          "wrong_answers": 0,
+          "correct_answerable": 104,
+          "correct_abstentions": 0,
+          "missed_answerable": 0
+        },
+        "audit": {
+          "card_reads": 1248,
+          "metadata_scans": 7696,
+          "route_visits": 495,
+          "plans": 132,
+          "operations": 150,
+          "peer_supported_steps": 0
+        },
+        "seconds": 0.03668590999996013,
+        "relative_error_answered": 6.771785227216686,
+        "error_samples": 21,
+        "cluster": 4,
+        "condition": "noise"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 17,
+          "unsupported": 9,
+          "answerable": 95,
+          "answered": 23,
+          "wrong_answers": 15,
+          "correct_answerable": 8,
+          "correct_abstentions": 9,
+          "missed_answerable": 72
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 104,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 104,
+          "wrong_answers": 0,
+          "correct_answerable": 104,
+          "correct_abstentions": 0,
+          "missed_answerable": 0
+        },
+        "audit": {
+          "card_reads": 1248,
+          "metadata_scans": 7696,
+          "route_visits": 549,
+          "plans": 133,
+          "operations": 152,
+          "peer_supported_steps": 0
+        },
+        "seconds": 0.03893703899984757,
+        "relative_error_answered": 6.754417076103837,
+        "error_samples": 23,
+        "cluster": 4,
+        "condition": "drift"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 26,
+          "unsupported": 14,
+          "answerable": 90,
+          "answered": 12,
+          "wrong_answers": 0,
+          "correct_answerable": 12,
+          "correct_abstentions": 14,
+          "missed_answerable": 78
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 104,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 104,
+          "wrong_answers": 0,
+          "correct_answerable": 104,
+          "correct_abstentions": 0,
+          "missed_answerable": 0
+        },
+        "audit": {
+          "card_reads": 1248,
+          "metadata_scans": 7488,
+          "route_visits": 551,
+          "plans": 123,
+          "operations": 128,
+          "peer_supported_steps": 0
+        },
+        "seconds": 0.029694997000206058,
+        "relative_error_answered": 1.373363452628635e-15,
+        "error_samples": 12,
+        "cluster": 5,
+        "condition": "clean"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 13,
+          "unsupported": 8,
+          "answerable": 96,
+          "answered": 10,
+          "wrong_answers": 5,
+          "correct_answerable": 5,
+          "correct_abstentions": 8,
+          "missed_answerable": 86
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 101,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 104,
+          "wrong_answers": 3,
+          "correct_answerable": 101,
+          "correct_abstentions": 0,
+          "missed_answerable": 0
+        },
+        "audit": {
+          "card_reads": 1248,
+          "metadata_scans": 7904,
+          "route_visits": 504,
+          "plans": 121,
+          "operations": 124,
+          "peer_supported_steps": 0
+        },
+        "seconds": 0.03679138999996212,
+        "relative_error_answered": 4.172252329566803,
+        "error_samples": 10,
+        "cluster": 5,
+        "condition": "noise"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 23,
+          "unsupported": 13,
+          "answerable": 91,
+          "answered": 14,
+          "wrong_answers": 4,
+          "correct_answerable": 10,
+          "correct_abstentions": 13,
+          "missed_answerable": 77
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 104,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 104,
+          "wrong_answers": 0,
+          "correct_answerable": 104,
+          "correct_abstentions": 0,
+          "missed_answerable": 0
+        },
+        "audit": {
+          "card_reads": 1248,
+          "metadata_scans": 7904,
+          "route_visits": 481,
+          "plans": 124,
+          "operations": 132,
+          "peer_supported_steps": 0
+        },
+        "seconds": 0.03817229399987809,
+        "relative_error_answered": 0.8258723344566011,
+        "error_samples": 14,
+        "cluster": 5,
+        "condition": "drift"
+      }
+    ],
+    "D_graph": [
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 104,
+          "unsupported": 9,
+          "answerable": 95,
+          "answered": 95,
+          "wrong_answers": 0,
+          "correct_answerable": 95,
+          "correct_abstentions": 9,
+          "missed_answerable": 0
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 104,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 104,
+          "wrong_answers": 0,
+          "correct_answerable": 104,
+          "correct_abstentions": 0,
+          "missed_answerable": 0
+        },
+        "audit": {
+          "card_reads": 577,
+          "metadata_scans": 7488,
+          "route_visits": 2456,
+          "plans": 297,
+          "operations": 347,
+          "peer_supported_steps": 0
+        },
+        "seconds": 0.014709865999975591,
+        "relative_error_answered": 1.0108092160222831e-14,
+        "error_samples": 95,
+        "cluster": 0,
+        "condition": "clean"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 103,
+          "unsupported": 16,
+          "answerable": 88,
+          "answered": 88,
+          "wrong_answers": 1,
+          "correct_answerable": 87,
+          "correct_abstentions": 16,
+          "missed_answerable": 0
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 103,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 104,
+          "wrong_answers": 1,
+          "correct_answerable": 103,
+          "correct_abstentions": 0,
+          "missed_answerable": 0
+        },
+        "audit": {
+          "card_reads": 568,
+          "metadata_scans": 7904,
+          "route_visits": 2501,
+          "plans": 296,
+          "operations": 325,
+          "peer_supported_steps": 0
+        },
+        "seconds": 0.019045601000016177,
+        "relative_error_answered": 0.6531695797233186,
+        "error_samples": 88,
+        "cluster": 0,
+        "condition": "noise"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 73,
+          "unsupported": 6,
+          "answerable": 98,
+          "answered": 98,
+          "wrong_answers": 31,
+          "correct_answerable": 67,
+          "correct_abstentions": 6,
+          "missed_answerable": 0
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 97,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 104,
+          "wrong_answers": 7,
+          "correct_answerable": 97,
+          "correct_abstentions": 0,
+          "missed_answerable": 0
+        },
+        "audit": {
+          "card_reads": 613,
+          "metadata_scans": 7904,
+          "route_visits": 2611,
+          "plans": 309,
+          "operations": 359,
+          "peer_supported_steps": 0
+        },
+        "seconds": 0.02266454400000839,
+        "relative_error_answered": 7.189757889392165,
+        "error_samples": 98,
+        "cluster": 0,
+        "condition": "drift"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 104,
+          "unsupported": 11,
+          "answerable": 93,
+          "answered": 93,
+          "wrong_answers": 0,
+          "correct_answerable": 93,
+          "correct_abstentions": 11,
+          "missed_answerable": 0
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 104,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 104,
+          "wrong_answers": 0,
+          "correct_answerable": 104,
+          "correct_abstentions": 0,
+          "missed_answerable": 0
+        },
+        "audit": {
+          "card_reads": 568,
+          "metadata_scans": 7488,
+          "route_visits": 2455,
+          "plans": 300,
+          "operations": 331,
+          "peer_supported_steps": 0
+        },
+        "seconds": 0.015124951999951008,
+        "relative_error_answered": 9.841301237989512e-15,
+        "error_samples": 93,
+        "cluster": 1,
+        "condition": "clean"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 74,
+          "unsupported": 10,
+          "answerable": 94,
+          "answered": 94,
+          "wrong_answers": 30,
+          "correct_answerable": 64,
+          "correct_abstentions": 10,
+          "missed_answerable": 0
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 90,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 104,
+          "wrong_answers": 14,
+          "correct_answerable": 90,
+          "correct_abstentions": 0,
+          "missed_answerable": 0
+        },
+        "audit": {
+          "card_reads": 586,
+          "metadata_scans": 8528,
+          "route_visits": 2492,
+          "plans": 307,
+          "operations": 335,
+          "peer_supported_steps": 0
+        },
+        "seconds": 0.020059731999936048,
+        "relative_error_answered": 24.657152575486418,
+        "error_samples": 94,
+        "cluster": 1,
+        "condition": "noise"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 92,
+          "unsupported": 14,
+          "answerable": 90,
+          "answered": 90,
+          "wrong_answers": 12,
+          "correct_answerable": 78,
+          "correct_abstentions": 14,
+          "missed_answerable": 0
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 88,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 104,
+          "wrong_answers": 16,
+          "correct_answerable": 88,
+          "correct_abstentions": 0,
+          "missed_answerable": 0
+        },
+        "audit": {
+          "card_reads": 568,
+          "metadata_scans": 8528,
+          "route_visits": 2533,
+          "plans": 301,
+          "operations": 320,
+          "peer_supported_steps": 0
+        },
+        "seconds": 0.022112570999979653,
+        "relative_error_answered": 2.375908020242848,
+        "error_samples": 90,
+        "cluster": 1,
+        "condition": "drift"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 104,
+          "unsupported": 10,
+          "answerable": 94,
+          "answered": 94,
+          "wrong_answers": 0,
+          "correct_answerable": 94,
+          "correct_abstentions": 10,
+          "missed_answerable": 0
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 104,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 104,
+          "wrong_answers": 0,
+          "correct_answerable": 104,
+          "correct_abstentions": 0,
+          "missed_answerable": 0
+        },
+        "audit": {
+          "card_reads": 605,
+          "metadata_scans": 7488,
+          "route_visits": 2615,
+          "plans": 307,
+          "operations": 346,
+          "peer_supported_steps": 0
+        },
+        "seconds": 0.015830238000035024,
+        "relative_error_answered": 1.1103154737468365e-14,
+        "error_samples": 94,
+        "cluster": 2,
+        "condition": "clean"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 77,
+          "unsupported": 13,
+          "answerable": 91,
+          "answered": 91,
+          "wrong_answers": 27,
+          "correct_answerable": 64,
+          "correct_abstentions": 13,
+          "missed_answerable": 0
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 88,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 104,
+          "wrong_answers": 16,
+          "correct_answerable": 88,
+          "correct_abstentions": 0,
+          "missed_answerable": 0
+        },
+        "audit": {
+          "card_reads": 613,
+          "metadata_scans": 8112,
+          "route_visits": 2528,
+          "plans": 312,
+          "operations": 337,
+          "peer_supported_steps": 0
+        },
+        "seconds": 0.020171229999959905,
+        "relative_error_answered": 18.060771124241164,
+        "error_samples": 91,
+        "cluster": 2,
+        "condition": "noise"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 77,
+          "unsupported": 9,
+          "answerable": 95,
+          "answered": 95,
+          "wrong_answers": 27,
+          "correct_answerable": 68,
+          "correct_abstentions": 9,
+          "missed_answerable": 0
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 95,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 104,
+          "wrong_answers": 9,
+          "correct_answerable": 95,
+          "correct_abstentions": 0,
+          "missed_answerable": 0
+        },
+        "audit": {
+          "card_reads": 609,
+          "metadata_scans": 8112,
+          "route_visits": 2493,
+          "plans": 312,
+          "operations": 346,
+          "peer_supported_steps": 0
+        },
+        "seconds": 0.022870465000096374,
+        "relative_error_answered": 17.846558065099945,
+        "error_samples": 95,
+        "cluster": 2,
+        "condition": "drift"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 104,
+          "unsupported": 7,
+          "answerable": 97,
+          "answered": 97,
+          "wrong_answers": 0,
+          "correct_answerable": 97,
+          "correct_abstentions": 7,
+          "missed_answerable": 0
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 104,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 104,
+          "wrong_answers": 0,
+          "correct_answerable": 104,
+          "correct_abstentions": 0,
+          "missed_answerable": 0
+        },
+        "audit": {
+          "card_reads": 620,
+          "metadata_scans": 7488,
+          "route_visits": 2602,
+          "plans": 320,
+          "operations": 356,
+          "peer_supported_steps": 0
+        },
+        "seconds": 0.016108976999930746,
+        "relative_error_answered": 9.103106060797235e-15,
+        "error_samples": 97,
+        "cluster": 3,
+        "condition": "clean"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 87,
+          "unsupported": 7,
+          "answerable": 97,
+          "answered": 97,
+          "wrong_answers": 17,
+          "correct_answerable": 80,
+          "correct_abstentions": 7,
+          "missed_answerable": 0
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 97,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 104,
+          "wrong_answers": 7,
+          "correct_answerable": 97,
+          "correct_abstentions": 0,
+          "missed_answerable": 0
+        },
+        "audit": {
+          "card_reads": 627,
+          "metadata_scans": 8112,
+          "route_visits": 2567,
+          "plans": 324,
+          "operations": 349,
+          "peer_supported_steps": 0
+        },
+        "seconds": 0.019839699999920413,
+        "relative_error_answered": 12.171316806815646,
+        "error_samples": 97,
+        "cluster": 3,
+        "condition": "noise"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 81,
+          "unsupported": 8,
+          "answerable": 96,
+          "answered": 96,
+          "wrong_answers": 23,
+          "correct_answerable": 73,
+          "correct_abstentions": 8,
+          "missed_answerable": 0
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 89,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 104,
+          "wrong_answers": 15,
+          "correct_answerable": 89,
+          "correct_abstentions": 0,
+          "missed_answerable": 0
+        },
+        "audit": {
+          "card_reads": 605,
+          "metadata_scans": 8112,
+          "route_visits": 2598,
+          "plans": 311,
+          "operations": 354,
+          "peer_supported_steps": 0
+        },
+        "seconds": 0.0214538759998959,
+        "relative_error_answered": 4.905202575190599,
+        "error_samples": 96,
+        "cluster": 3,
+        "condition": "drift"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 104,
+          "unsupported": 6,
+          "answerable": 98,
+          "answered": 98,
+          "wrong_answers": 0,
+          "correct_answerable": 98,
+          "correct_abstentions": 6,
+          "missed_answerable": 0
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 104,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 104,
+          "wrong_answers": 0,
+          "correct_answerable": 104,
+          "correct_abstentions": 0,
+          "missed_answerable": 0
+        },
+        "audit": {
+          "card_reads": 609,
+          "metadata_scans": 7488,
+          "route_visits": 2551,
+          "plans": 320,
+          "operations": 344,
+          "peer_supported_steps": 0
+        },
+        "seconds": 0.01585917099987455,
+        "relative_error_answered": 9.607796624913129e-15,
+        "error_samples": 98,
+        "cluster": 4,
+        "condition": "clean"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 104,
+          "unsupported": 13,
+          "answerable": 91,
+          "answered": 91,
+          "wrong_answers": 0,
+          "correct_answerable": 91,
+          "correct_abstentions": 13,
+          "missed_answerable": 0
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 104,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 104,
+          "wrong_answers": 0,
+          "correct_answerable": 104,
+          "correct_abstentions": 0,
+          "missed_answerable": 0
+        },
+        "audit": {
+          "card_reads": 604,
+          "metadata_scans": 7696,
+          "route_visits": 2542,
+          "plans": 314,
+          "operations": 328,
+          "peer_supported_steps": 0
+        },
+        "seconds": 0.02086440700009007,
+        "relative_error_answered": 8.369726147464379e-15,
+        "error_samples": 91,
+        "cluster": 4,
+        "condition": "noise"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 80,
+          "unsupported": 9,
+          "answerable": 95,
+          "answered": 95,
+          "wrong_answers": 24,
+          "correct_answerable": 71,
+          "correct_abstentions": 9,
+          "missed_answerable": 0
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 104,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 104,
+          "wrong_answers": 0,
+          "correct_answerable": 104,
+          "correct_abstentions": 0,
+          "missed_answerable": 0
+        },
+        "audit": {
+          "card_reads": 578,
+          "metadata_scans": 7696,
+          "route_visits": 2562,
+          "plans": 306,
+          "operations": 343,
+          "peer_supported_steps": 0
+        },
+        "seconds": 0.022555008999916026,
+        "relative_error_answered": 5.975926392313329,
+        "error_samples": 95,
+        "cluster": 4,
+        "condition": "drift"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 104,
+          "unsupported": 14,
+          "answerable": 90,
+          "answered": 90,
+          "wrong_answers": 0,
+          "correct_answerable": 90,
+          "correct_abstentions": 14,
+          "missed_answerable": 0
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 104,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 104,
+          "wrong_answers": 0,
+          "correct_answerable": 104,
+          "correct_abstentions": 0,
+          "missed_answerable": 0
+        },
+        "audit": {
+          "card_reads": 574,
+          "metadata_scans": 7488,
+          "route_visits": 2541,
+          "plans": 299,
+          "operations": 333,
+          "peer_supported_steps": 0
+        },
+        "seconds": 0.0151589330000661,
+        "relative_error_answered": 8.535365574346539e-15,
+        "error_samples": 90,
+        "cluster": 5,
+        "condition": "clean"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 104,
+          "unsupported": 8,
+          "answerable": 96,
+          "answered": 96,
+          "wrong_answers": 0,
+          "correct_answerable": 96,
+          "correct_abstentions": 8,
+          "missed_answerable": 0
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 104,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 104,
+          "wrong_answers": 0,
+          "correct_answerable": 104,
+          "correct_abstentions": 0,
+          "missed_answerable": 0
+        },
+        "audit": {
+          "card_reads": 586,
+          "metadata_scans": 7904,
+          "route_visits": 2525,
+          "plans": 305,
+          "operations": 343,
+          "peer_supported_steps": 0
+        },
+        "seconds": 0.01965319900000395,
+        "relative_error_answered": 1.1302572393285278e-14,
+        "error_samples": 96,
+        "cluster": 5,
+        "condition": "noise"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 76,
+          "unsupported": 13,
+          "answerable": 91,
+          "answered": 91,
+          "wrong_answers": 28,
+          "correct_answerable": 63,
+          "correct_abstentions": 13,
+          "missed_answerable": 0
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 104,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 104,
+          "wrong_answers": 0,
+          "correct_answerable": 104,
+          "correct_abstentions": 0,
+          "missed_answerable": 0
+        },
+        "audit": {
+          "card_reads": 574,
+          "metadata_scans": 7904,
+          "route_visits": 2447,
+          "plans": 303,
+          "operations": 327,
+          "peer_supported_steps": 0
+        },
+        "seconds": 0.022671355000056792,
+        "relative_error_answered": 5.127262604732117,
+        "error_samples": 91,
+        "cluster": 5,
+        "condition": "drift"
+      }
+    ],
+    "E_collective": [
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 104,
+          "unsupported": 9,
+          "answerable": 95,
+          "answered": 95,
+          "wrong_answers": 0,
+          "correct_answerable": 95,
+          "correct_abstentions": 9,
+          "missed_answerable": 0
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 104,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 104,
+          "wrong_answers": 0,
+          "correct_answerable": 104,
+          "correct_abstentions": 0,
+          "missed_answerable": 0
+        },
+        "audit": {
+          "card_reads": 577,
+          "metadata_scans": 7488,
+          "route_visits": 2456,
+          "plans": 297,
+          "operations": 350,
+          "peer_supported_steps": 254
+        },
+        "seconds": 0.029540765000092506,
+        "relative_error_answered": 1.0219114462685347e-14,
+        "error_samples": 95,
+        "cluster": 0,
+        "condition": "clean"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 103,
+          "unsupported": 16,
+          "answerable": 88,
+          "answered": 88,
+          "wrong_answers": 1,
+          "correct_answerable": 87,
+          "correct_abstentions": 16,
+          "missed_answerable": 0
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 103,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 104,
+          "wrong_answers": 1,
+          "correct_answerable": 103,
+          "correct_abstentions": 0,
+          "missed_answerable": 0
+        },
+        "audit": {
+          "card_reads": 568,
+          "metadata_scans": 7904,
+          "route_visits": 2501,
+          "plans": 296,
+          "operations": 326,
+          "peer_supported_steps": 228
+        },
+        "seconds": 0.032465149000017846,
+        "relative_error_answered": 0.6531695797233186,
+        "error_samples": 88,
+        "cluster": 0,
+        "condition": "noise"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 71,
+          "unsupported": 6,
+          "answerable": 98,
+          "answered": 98,
+          "wrong_answers": 33,
+          "correct_answerable": 65,
+          "correct_abstentions": 6,
+          "missed_answerable": 0
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 102,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 104,
+          "wrong_answers": 2,
+          "correct_answerable": 102,
+          "correct_abstentions": 0,
+          "missed_answerable": 0
+        },
+        "audit": {
+          "card_reads": 613,
+          "metadata_scans": 7904,
+          "route_visits": 2611,
+          "plans": 309,
+          "operations": 359,
+          "peer_supported_steps": 120
+        },
+        "seconds": 0.03747489199986376,
+        "relative_error_answered": 7.500103091045496,
+        "error_samples": 98,
+        "cluster": 0,
+        "condition": "drift"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 104,
+          "unsupported": 11,
+          "answerable": 93,
+          "answered": 93,
+          "wrong_answers": 0,
+          "correct_answerable": 93,
+          "correct_abstentions": 11,
+          "missed_answerable": 0
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 104,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 104,
+          "wrong_answers": 0,
+          "correct_answerable": 104,
+          "correct_abstentions": 0,
+          "missed_answerable": 0
+        },
+        "audit": {
+          "card_reads": 568,
+          "metadata_scans": 7488,
+          "route_visits": 2455,
+          "plans": 300,
+          "operations": 330,
+          "peer_supported_steps": 244
+        },
+        "seconds": 0.029426932999967903,
+        "relative_error_answered": 9.841301237989512e-15,
+        "error_samples": 93,
+        "cluster": 1,
+        "condition": "clean"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 90,
+          "unsupported": 10,
+          "answerable": 94,
+          "answered": 94,
+          "wrong_answers": 14,
+          "correct_answerable": 80,
+          "correct_abstentions": 10,
+          "missed_answerable": 0
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 95,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 104,
+          "wrong_answers": 9,
+          "correct_answerable": 95,
+          "correct_abstentions": 0,
+          "missed_answerable": 0
+        },
+        "audit": {
+          "card_reads": 586,
+          "metadata_scans": 8528,
+          "route_visits": 2492,
+          "plans": 307,
+          "operations": 336,
+          "peer_supported_steps": 242
+        },
+        "seconds": 0.03647132700007205,
+        "relative_error_answered": 7.372375244545959,
+        "error_samples": 94,
+        "cluster": 1,
+        "condition": "noise"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 91,
+          "unsupported": 14,
+          "answerable": 90,
+          "answered": 90,
+          "wrong_answers": 13,
+          "correct_answerable": 77,
+          "correct_abstentions": 14,
+          "missed_answerable": 0
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 89,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 104,
+          "wrong_answers": 15,
+          "correct_answerable": 89,
+          "correct_abstentions": 0,
+          "missed_answerable": 0
+        },
+        "audit": {
+          "card_reads": 568,
+          "metadata_scans": 8528,
+          "route_visits": 2533,
+          "plans": 301,
+          "operations": 321,
+          "peer_supported_steps": 66
+        },
+        "seconds": 0.0358947760000774,
+        "relative_error_answered": 2.51386842664714,
+        "error_samples": 90,
+        "cluster": 1,
+        "condition": "drift"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 104,
+          "unsupported": 10,
+          "answerable": 94,
+          "answered": 94,
+          "wrong_answers": 0,
+          "correct_answerable": 94,
+          "correct_abstentions": 10,
+          "missed_answerable": 0
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 104,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 104,
+          "wrong_answers": 0,
+          "correct_answerable": 104,
+          "correct_abstentions": 0,
+          "missed_answerable": 0
+        },
+        "audit": {
+          "card_reads": 605,
+          "metadata_scans": 7488,
+          "route_visits": 2615,
+          "plans": 307,
+          "operations": 348,
+          "peer_supported_steps": 268
+        },
+        "seconds": 0.03247810900006698,
+        "relative_error_answered": 1.0969240382039585e-14,
+        "error_samples": 94,
+        "cluster": 2,
+        "condition": "clean"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 104,
+          "unsupported": 13,
+          "answerable": 91,
+          "answered": 91,
+          "wrong_answers": 0,
+          "correct_answerable": 91,
+          "correct_abstentions": 13,
+          "missed_answerable": 0
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 92,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 104,
+          "wrong_answers": 12,
+          "correct_answerable": 92,
+          "correct_abstentions": 0,
+          "missed_answerable": 0
+        },
+        "audit": {
+          "card_reads": 613,
+          "metadata_scans": 8112,
+          "route_visits": 2528,
+          "plans": 312,
+          "operations": 337,
+          "peer_supported_steps": 257
+        },
+        "seconds": 0.03624915099999271,
+        "relative_error_answered": 8.714485952870676e-15,
+        "error_samples": 91,
+        "cluster": 2,
+        "condition": "noise"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 88,
+          "unsupported": 9,
+          "answerable": 95,
+          "answered": 95,
+          "wrong_answers": 16,
+          "correct_answerable": 79,
+          "correct_abstentions": 9,
+          "missed_answerable": 0
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 97,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 104,
+          "wrong_answers": 7,
+          "correct_answerable": 97,
+          "correct_abstentions": 0,
+          "missed_answerable": 0
+        },
+        "audit": {
+          "card_reads": 609,
+          "metadata_scans": 8112,
+          "route_visits": 2493,
+          "plans": 312,
+          "operations": 348,
+          "peer_supported_steps": 91
+        },
+        "seconds": 0.03837645299995529,
+        "relative_error_answered": 3.7136104942753088,
+        "error_samples": 95,
+        "cluster": 2,
+        "condition": "drift"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 104,
+          "unsupported": 7,
+          "answerable": 97,
+          "answered": 97,
+          "wrong_answers": 0,
+          "correct_answerable": 97,
+          "correct_abstentions": 7,
+          "missed_answerable": 0
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 104,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 104,
+          "wrong_answers": 0,
+          "correct_answerable": 104,
+          "correct_abstentions": 0,
+          "missed_answerable": 0
+        },
+        "audit": {
+          "card_reads": 620,
+          "metadata_scans": 7488,
+          "route_visits": 2602,
+          "plans": 320,
+          "operations": 357,
+          "peer_supported_steps": 248
+        },
+        "seconds": 0.030907056999922133,
+        "relative_error_answered": 9.259413723813175e-15,
+        "error_samples": 97,
+        "cluster": 3,
+        "condition": "clean"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 104,
+          "unsupported": 7,
+          "answerable": 97,
+          "answered": 97,
+          "wrong_answers": 0,
+          "correct_answerable": 97,
+          "correct_abstentions": 7,
+          "missed_answerable": 0
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 98,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 104,
+          "wrong_answers": 6,
+          "correct_answerable": 98,
+          "correct_abstentions": 0,
+          "missed_answerable": 0
+        },
+        "audit": {
+          "card_reads": 627,
+          "metadata_scans": 8112,
+          "route_visits": 2567,
+          "plans": 324,
+          "operations": 349,
+          "peer_supported_steps": 228
+        },
+        "seconds": 0.03333650400008992,
+        "relative_error_answered": 8.390059166075316e-15,
+        "error_samples": 97,
+        "cluster": 3,
+        "condition": "noise"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 81,
+          "unsupported": 8,
+          "answerable": 96,
+          "answered": 96,
+          "wrong_answers": 23,
+          "correct_answerable": 73,
+          "correct_abstentions": 8,
+          "missed_answerable": 0
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 98,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 104,
+          "wrong_answers": 6,
+          "correct_answerable": 98,
+          "correct_abstentions": 0,
+          "missed_answerable": 0
+        },
+        "audit": {
+          "card_reads": 605,
+          "metadata_scans": 8112,
+          "route_visits": 2598,
+          "plans": 311,
+          "operations": 353,
+          "peer_supported_steps": 114
+        },
+        "seconds": 0.038856828000007226,
+        "relative_error_answered": 4.905202575190599,
+        "error_samples": 96,
+        "cluster": 3,
+        "condition": "drift"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 104,
+          "unsupported": 6,
+          "answerable": 98,
+          "answered": 98,
+          "wrong_answers": 0,
+          "correct_answerable": 98,
+          "correct_abstentions": 6,
+          "missed_answerable": 0
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 104,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 104,
+          "wrong_answers": 0,
+          "correct_answerable": 104,
+          "correct_abstentions": 0,
+          "missed_answerable": 0
+        },
+        "audit": {
+          "card_reads": 609,
+          "metadata_scans": 7488,
+          "route_visits": 2551,
+          "plans": 320,
+          "operations": 348,
+          "peer_supported_steps": 285
+        },
+        "seconds": 0.03591748100006953,
+        "relative_error_answered": 9.607796624913129e-15,
+        "error_samples": 98,
+        "cluster": 4,
+        "condition": "clean"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 104,
+          "unsupported": 13,
+          "answerable": 91,
+          "answered": 91,
+          "wrong_answers": 0,
+          "correct_answerable": 91,
+          "correct_abstentions": 13,
+          "missed_answerable": 0
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 104,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 104,
+          "wrong_answers": 0,
+          "correct_answerable": 104,
+          "correct_abstentions": 0,
+          "missed_answerable": 0
+        },
+        "audit": {
+          "card_reads": 604,
+          "metadata_scans": 7696,
+          "route_visits": 2542,
+          "plans": 314,
+          "operations": 328,
+          "peer_supported_steps": 208
+        },
+        "seconds": 0.03379358400002275,
+        "relative_error_answered": 8.369726147464379e-15,
+        "error_samples": 91,
+        "cluster": 4,
+        "condition": "noise"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 80,
+          "unsupported": 9,
+          "answerable": 95,
+          "answered": 95,
+          "wrong_answers": 24,
+          "correct_answerable": 71,
+          "correct_abstentions": 9,
+          "missed_answerable": 0
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 104,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 104,
+          "wrong_answers": 0,
+          "correct_answerable": 104,
+          "correct_abstentions": 0,
+          "missed_answerable": 0
+        },
+        "audit": {
+          "card_reads": 578,
+          "metadata_scans": 7696,
+          "route_visits": 2562,
+          "plans": 306,
+          "operations": 343,
+          "peer_supported_steps": 123
+        },
+        "seconds": 0.03491494800005057,
+        "relative_error_answered": 5.975926392313329,
+        "error_samples": 95,
+        "cluster": 4,
+        "condition": "drift"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 104,
+          "unsupported": 14,
+          "answerable": 90,
+          "answered": 90,
+          "wrong_answers": 0,
+          "correct_answerable": 90,
+          "correct_abstentions": 14,
+          "missed_answerable": 0
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 104,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 104,
+          "wrong_answers": 0,
+          "correct_answerable": 104,
+          "correct_abstentions": 0,
+          "missed_answerable": 0
+        },
+        "audit": {
+          "card_reads": 574,
+          "metadata_scans": 7488,
+          "route_visits": 2541,
+          "plans": 299,
+          "operations": 333,
+          "peer_supported_steps": 261
+        },
+        "seconds": 0.030555166000112877,
+        "relative_error_answered": 8.535365574346539e-15,
+        "error_samples": 90,
+        "cluster": 5,
+        "condition": "clean"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 104,
+          "unsupported": 8,
+          "answerable": 96,
+          "answered": 96,
+          "wrong_answers": 0,
+          "correct_answerable": 96,
+          "correct_abstentions": 8,
+          "missed_answerable": 0
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 104,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 104,
+          "wrong_answers": 0,
+          "correct_answerable": 104,
+          "correct_abstentions": 0,
+          "missed_answerable": 0
+        },
+        "audit": {
+          "card_reads": 586,
+          "metadata_scans": 7904,
+          "route_visits": 2525,
+          "plans": 305,
+          "operations": 343,
+          "peer_supported_steps": 233
+        },
+        "seconds": 0.03512789799992788,
+        "relative_error_answered": 1.1425859195624598e-14,
+        "error_samples": 96,
+        "cluster": 5,
+        "condition": "noise"
+      },
+      {
+        "test": {
+          "tasks": 104,
+          "correct": 75,
+          "unsupported": 13,
+          "answerable": 91,
+          "answered": 91,
+          "wrong_answers": 29,
+          "correct_answerable": 62,
+          "correct_abstentions": 13,
+          "missed_answerable": 0
+        },
+        "train": {
+          "tasks": 104,
+          "correct": 104,
+          "unsupported": 0,
+          "answerable": 104,
+          "answered": 104,
+          "wrong_answers": 0,
+          "correct_answerable": 104,
+          "correct_abstentions": 0,
+          "missed_answerable": 0
+        },
+        "audit": {
+          "card_reads": 574,
+          "metadata_scans": 7904,
+          "route_visits": 2447,
+          "plans": 303,
+          "operations": 327,
+          "peer_supported_steps": 89
+        },
+        "seconds": 0.03720499400014887,
+        "relative_error_answered": 5.350003263928172,
+        "error_samples": 91,
+        "cluster": 5,
+        "condition": "drift"
+      }
+    ]
+  }
+}
