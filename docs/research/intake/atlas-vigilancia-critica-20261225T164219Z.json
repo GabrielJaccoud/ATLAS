@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261225T164219Z",
+  "producer": "atlas-vigilancia-critica",
+  "generated_at": "2026-12-25T16:42:19Z",
+  "report_path": "docs/research/reports/2026-12-25/atlas-vigilancia-critica-20261225T164219Z.md",
+  "report": "Triagem pública em 25/12/2026: DARPA, UAP, neurociência, organoides, quantum e consciência. Ponte KAIST e metrologia quântica já tratadas; retrospectiva UAP não constitui evidência nova. Dois sinais secundários de 23/12: plasticidade dendrítica em camundongos (https://stemsynapse.org/latest/2026-12-24/) e memória temporal em aves (https://stemsynapse.org/latest/2026-12-25/). Acesso aos artigos originais falhou; não promover nem importar como achados. RIA proposta: comparar memória com e sem informação temporal em tarefas civis, controlar recursos, medir retenção e generalização; H0 sem ganho, custo estimado baixo, rollback ao baseline; nenhum teste executado. Sem alerta confirmado na cobertura parcial; psi sem promoção. Deduplicação global, recuperação histórica e encaminhamento direto pendentes. ARQUIVO.md consultado, caminhos ausentes. Ingestão externa pausada.",
+  "findings": []
+}
