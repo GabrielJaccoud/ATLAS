@@ -1,0 +1,11 @@
+{
+  "progress": 0.35,
+  "personal_stability": 0.15,
+  "collective_benefit": 0.2,
+  "care": 0.2,
+  "fairness": 0.1,
+  "slots": 12,
+  "load_limit": 0.18,
+  "validation_margin": 0.002,
+  "cross_family_help": true
+}

@@ -1,0 +1,1850 @@
+{
+  "version": "0.14.0",
+  "seed": 864293,
+  "clusters": 4,
+  "sessions": 24,
+  "steps": 6,
+  "cases_per_step": 26,
+  "groups": {
+    "scheduled": {
+      "mode": "scheduled",
+      "charter": {
+        "progress": 0.35,
+        "personal_stability": 0.15,
+        "collective_benefit": 0.2,
+        "care": 0.2,
+        "fairness": 0.1,
+        "slots": 12,
+        "load_limit": 0.18,
+        "validation_margin": 0.002,
+        "cross_family_help": true
+      },
+      "metrics": {
+        "brier": 0.15218981804939255,
+        "accuracy": 0.7593482905982906,
+        "ece": 0.0861265970093338,
+        "log_loss": 0.46018916114784864
+      },
+      "transfer_brier": 0.13849928070042836,
+      "mean_load": 0.029263888888888888,
+      "max_load": 0.046,
+      "mean_research_coverage": 24,
+      "grant_gini": 0.0,
+      "predictions": 3744,
+      "audit": {
+        "proposals": 3456,
+        "help_proposals": 0,
+        "grants": 1728,
+        "help_grants": 0,
+        "labels": 331776,
+        "branches": 8640,
+        "negative_trials": 1224,
+        "confirmed": 597,
+        "rejected_parent_checks": 2859,
+        "applied": 597,
+        "help_applied": 0,
+        "load_sum_milli": 101136,
+        "load_samples": 3456,
+        "charter_checks": 144,
+        "max_load_milli": 46
+      }
+    },
+    "progress": {
+      "mode": "progress",
+      "charter": {
+        "progress": 0.35,
+        "personal_stability": 0.15,
+        "collective_benefit": 0.2,
+        "care": 0.2,
+        "fairness": 0.1,
+        "slots": 12,
+        "load_limit": 0.18,
+        "validation_margin": 0.002,
+        "cross_family_help": true
+      },
+      "metrics": {
+        "brier": 0.15198265488545665,
+        "accuracy": 0.7601495726495726,
+        "ece": 0.08222368271992922,
+        "log_loss": 0.45775205759523496
+      },
+      "transfer_brier": 0.13590722300477384,
+      "mean_load": 0.029263888888888888,
+      "max_load": 0.068,
+      "mean_research_coverage": 24,
+      "grant_gini": 0.17664930555555555,
+      "predictions": 3744,
+      "audit": {
+        "proposals": 3456,
+        "help_proposals": 0,
+        "grants": 1728,
+        "help_grants": 0,
+        "labels": 331776,
+        "branches": 8640,
+        "negative_trials": 1200,
+        "confirmed": 663,
+        "rejected_parent_checks": 2793,
+        "applied": 663,
+        "help_applied": 0,
+        "load_sum_milli": 101136,
+        "load_samples": 3456,
+        "charter_checks": 144,
+        "max_load_milli": 68
+      }
+    },
+    "no_help": {
+      "mode": "charter",
+      "charter": {
+        "progress": 0.35,
+        "personal_stability": 0.15,
+        "collective_benefit": 0.2,
+        "care": 0.2,
+        "fairness": 0.1,
+        "slots": 12,
+        "load_limit": 0.18,
+        "validation_margin": 0.002,
+        "cross_family_help": false
+      },
+      "metrics": {
+        "brier": 0.15209100680083987,
+        "accuracy": 0.7604166666666666,
+        "ece": 0.08239895851571957,
+        "log_loss": 0.4593937762925263
+      },
+      "transfer_brier": 0.13491060378714664,
+      "mean_load": 0.029263888888888888,
+      "max_load": 0.066,
+      "mean_research_coverage": 24,
+      "grant_gini": 0.11144868827160494,
+      "predictions": 3744,
+      "audit": {
+        "proposals": 3456,
+        "help_proposals": 0,
+        "grants": 1728,
+        "help_grants": 0,
+        "labels": 331776,
+        "branches": 8640,
+        "negative_trials": 1199,
+        "confirmed": 670,
+        "rejected_parent_checks": 2786,
+        "applied": 670,
+        "help_applied": 0,
+        "load_sum_milli": 101136,
+        "load_samples": 3456,
+        "charter_checks": 144,
+        "max_load_milli": 66
+      }
+    },
+    "charter": {
+      "mode": "charter",
+      "charter": {
+        "progress": 0.35,
+        "personal_stability": 0.15,
+        "collective_benefit": 0.2,
+        "care": 0.2,
+        "fairness": 0.1,
+        "slots": 12,
+        "load_limit": 0.18,
+        "validation_margin": 0.002,
+        "cross_family_help": true
+      },
+      "metrics": {
+        "brier": 0.15200453999519323,
+        "accuracy": 0.7609508547008547,
+        "ece": 0.08235184272258109,
+        "log_loss": 0.45800544981232905
+      },
+      "transfer_brier": 0.13449788844011112,
+      "mean_load": 0.031233506944444447,
+      "max_load": 0.067,
+      "mean_research_coverage": 24,
+      "grant_gini": 0.08449074074074074,
+      "predictions": 3744,
+      "audit": {
+        "proposals": 6660,
+        "help_proposals": 3204,
+        "grants": 1728,
+        "help_grants": 267,
+        "labels": 331776,
+        "branches": 8640,
+        "negative_trials": 1190,
+        "confirmed": 697,
+        "rejected_parent_checks": 2759,
+        "applied": 697,
+        "help_applied": 86,
+        "load_sum_milli": 107943,
+        "load_samples": 3456,
+        "charter_checks": 144,
+        "max_load_milli": 67
+      }
+    },
+    "shadow": {
+      "mode": "shadow",
+      "charter": {
+        "progress": 0.35,
+        "personal_stability": 0.15,
+        "collective_benefit": 0.2,
+        "care": 0.2,
+        "fairness": 0.1,
+        "slots": 12,
+        "load_limit": 0.18,
+        "validation_margin": 0.002,
+        "cross_family_help": true
+      },
+      "metrics": {
+        "brier": 0.15342173823659355,
+        "accuracy": 0.7574786324786325,
+        "ece": 0.08452641464334448,
+        "log_loss": 0.4628330707196478
+      },
+      "transfer_brier": 0.13742988422189717,
+      "mean_load": 0.031233506944444447,
+      "max_load": 0.067,
+      "mean_research_coverage": 24,
+      "grant_gini": 0.08449074074074074,
+      "predictions": 3744,
+      "audit": {
+        "proposals": 6660,
+        "help_proposals": 3204,
+        "grants": 1728,
+        "help_grants": 267,
+        "labels": 331776,
+        "branches": 8640,
+        "negative_trials": 1190,
+        "confirmed": 697,
+        "rejected_parent_checks": 2759,
+        "load_sum_milli": 107943,
+        "load_samples": 3456,
+        "charter_checks": 144,
+        "max_load_milli": 67
+      }
+    }
+  },
+  "comparisons": {
+    "scheduled->charter": {
+      "gain": 0.00018527805419930876,
+      "relative_loss_reduction": 0.0012174142565777794,
+      "cluster_ci95": [
+        -0.0016913244517914663,
+        0.002536745258005159
+      ],
+      "cluster_differences": [
+        -0.0001593457443297419,
+        -0.0004198275429017906,
+        0.003522269524974142,
+        -0.0022019840209453745
+      ]
+    },
+    "progress->charter": {
+      "gain": -2.188510973658714e-05,
+      "relative_loss_reduction": -0.0001439974170281542,
+      "cluster_ci95": [
+        -0.00021368249276425277,
+        0.00017953970102256578
+      ],
+      "cluster_differences": [
+        3.8651998594069203e-05,
+        -0.00018535883987400026,
+        0.0003011725479880878,
+        -0.0002420061456545053
+      ]
+    },
+    "no_help->charter": {
+      "gain": 8.646680564662612e-05,
+      "relative_loss_reduction": 0.0005685201739761818,
+      "cluster_ci95": [
+        -0.00014332488266578097,
+        0.0004027801431702241
+      ],
+      "cluster_differences": [
+        -6.090928617030755e-08,
+        -4.877784295920229e-08,
+        0.0005370604939890222,
+        -0.00019108358427338823
+      ]
+    },
+    "shadow->charter": {
+      "gain": 0.001417198241400304,
+      "relative_loss_reduction": 0.009237271443338916,
+      "cluster_ci95": [
+        -3.93806640331118e-05,
+        0.004258807852310635
+      ],
+      "cluster_differences": [
+        6.449549234924246e-05,
+        -1.6042050246523054e-07,
+        0.005678463943248335,
+        -7.400604949389655e-05
+      ]
+    }
+  },
+  "conditions": {
+    "low/stable": {
+      "scheduled": 0.12225042702648903,
+      "progress": 0.12071483246237004,
+      "no_help": 0.12047032916439859,
+      "charter": 0.12028109584970602,
+      "shadow": 0.12051739547799409
+    },
+    "low/shift": {
+      "scheduled": 0.1397371709105977,
+      "progress": 0.13848221352113949,
+      "no_help": 0.13855192529116772,
+      "charter": 0.13834523449153213,
+      "shadow": 0.14147749957874747
+    },
+    "high/stable": {
+      "scheduled": 0.16615677281255464,
+      "progress": 0.1661145323362677,
+      "no_help": 0.1662908556441079,
+      "charter": 0.16628814693021704,
+      "shadow": 0.16719092323634058
+    },
+    "high/shift": {
+      "scheduled": 0.17999092701829394,
+      "progress": 0.1794396884635633,
+      "no_help": 0.1803612656851902,
+      "charter": 0.17989313953478595,
+      "shadow": 0.18158131870031652
+    },
+    "ramp/stable": {
+      "scheduled": 0.1423176439926389,
+      "progress": 0.14247503804708483,
+      "no_help": 0.14209146163253142,
+      "charter": 0.1424617804855017,
+      "shadow": 0.14166362099559296
+    },
+    "ramp/shift": {
+      "scheduled": 0.16268596653578105,
+      "progress": 0.16466962448231456,
+      "no_help": 0.16478020338764338,
+      "charter": 0.16475784267941657,
+      "shadow": 0.1680996714305697
+    }
+  },
+  "sample": {
+    "report": {
+      "version": "0.14.0",
+      "mode": "charter",
+      "cycle": 5,
+      "charter": {
+        "progress": 0.35,
+        "personal_stability": 0.15,
+        "collective_benefit": 0.2,
+        "care": 0.2,
+        "fairness": 0.1,
+        "slots": 12,
+        "load_limit": 0.18,
+        "validation_margin": 0.002,
+        "cross_family_help": true
+      },
+      "charter_digest": "76d410b3031701e7a1cbbff27f9969919b4ae865cb810b2c97e508fa846d7fdf",
+      "audit": {
+        "proposals": 288,
+        "help_proposals": 144,
+        "grants": 72,
+        "help_grants": 12,
+        "labels": 13824,
+        "branches": 360,
+        "negative_trials": 48,
+        "confirmed": 30,
+        "rejected_parent_checks": 114,
+        "applied": 30,
+        "help_applied": 3,
+        "load_sum_milli": 4515,
+        "load_samples": 144,
+        "max_load_milli": 63,
+        "charter_checks": 6
+      },
+      "mean_load": 0.03135416666666667,
+      "coverage": 24,
+      "grants_by_node": {
+        "A:01": 3,
+        "A:02": 3,
+        "A:03": 3,
+        "A:04": 3,
+        "A:05": 3,
+        "A:06": 3,
+        "A:07": 3,
+        "A:08": 3,
+        "A:09": 3,
+        "A:10": 3,
+        "A:11": 3,
+        "A:12": 3,
+        "B:01": 3,
+        "B:02": 4,
+        "B:03": 2,
+        "B:04": 3,
+        "B:05": 2,
+        "B:06": 2,
+        "B:07": 3,
+        "B:08": 3,
+        "B:09": 3,
+        "B:10": 3,
+        "B:11": 4,
+        "B:12": 4
+      },
+      "capabilities": {
+        "A:01": 1,
+        "A:02": 1,
+        "A:03": 1,
+        "A:04": 1,
+        "A:05": 3,
+        "A:06": 1,
+        "A:07": 0,
+        "A:08": 2,
+        "A:09": 0,
+        "A:10": 0,
+        "A:11": 2,
+        "A:12": 0,
+        "B:01": 1,
+        "B:02": 4,
+        "B:03": 0,
+        "B:04": 1,
+        "B:05": 1,
+        "B:06": 0,
+        "B:07": 1,
+        "B:08": 0,
+        "B:09": 1,
+        "B:10": 1,
+        "B:11": 1,
+        "B:12": 1
+      },
+      "last_trials": [
+        {
+          "proposal": {
+            "actor": "B:05",
+            "target": "A:01",
+            "domain": 1,
+            "feature": 2,
+            "question": "validate a requested peer capability",
+            "baseline": 0.53,
+            "uncertainty": 0.2886751345948129,
+            "discrepancy": 0.13211709047900655,
+            "need": 0.45245681867445775,
+            "priority": 0.3856180982973788,
+            "kind": "help"
+          },
+          "origin": "70b465e188aa7e2e4d66534529a40d5a274f856c6d42de6de733e45f2edb18d2",
+          "cycle": 5,
+          "branches": {
+            "retained": 0.53,
+            "fresh": 0.6388888888888888,
+            "historical": 0.6574234180958014,
+            "recent": 0.6578707937286351,
+            "conservative": 0.593125
+          },
+          "selection_losses": {
+            "retained": 0.24715,
+            "fresh": 0.251929012345679,
+            "historical": 0.25510420530299033,
+            "recent": 0.25518933829642987,
+            "conservative": 0.247031640625
+          },
+          "winner": "retained",
+          "candidate": 0.53,
+          "confirmation": {
+            "A": {
+              "baseline": 0.53,
+              "gains": [
+                0.0,
+                0.0
+              ],
+              "passed": false
+            },
+            "B": {
+              "baseline": 0.6621170904790066,
+              "gains": [
+                -0.0076473215943732575,
+                0.02538195102537838
+              ],
+              "passed": false
+            }
+          },
+          "labels": 192,
+          "applied": []
+        },
+        {
+          "proposal": {
+            "actor": "A:03",
+            "target": "B:04",
+            "domain": 5,
+            "feature": 0,
+            "question": "validate a requested peer capability",
+            "baseline": 0.810538893818397,
+            "uncertainty": 0.25,
+            "discrepancy": 0.0,
+            "need": 0.4061628434375,
+            "priority": 0.33784552173567706,
+            "kind": "help"
+          },
+          "origin": "4bcc5750b179aa90006657dca07ebf2b6f97b5d0b2886755f55fb136b7539840",
+          "cycle": 5,
+          "branches": {
+            "retained": 0.810538893818397,
+            "fresh": 0.8055555555555556,
+            "historical": 0.8371077787636795,
+            "recent": 0.8538865086407232,
+            "conservative": 0.8271444469091985
+          },
+          "selection_losses": {
+            "retained": 0.11353023421015589,
+            "fresh": 0.11419753086419752,
+            "historical": 0.11081082043022226,
+            "recent": 0.10982077951737826,
+            "conservative": 0.11166515396162652
+          },
+          "winner": "recent",
+          "candidate": 0.8538865086407232,
+          "confirmation": {
+            "A": {
+              "baseline": 0.6966666666666667,
+              "gains": [
+                0.011704518013642445,
+                -0.007947962233114642
+              ],
+              "passed": false
+            },
+            "B": {
+              "baseline": 0.810538893818397,
+              "gains": [
+                -0.007127449012803905,
+                0.003709454692777628
+              ],
+              "passed": false
+            }
+          },
+          "labels": 192,
+          "applied": []
+        },
+        {
+          "proposal": {
+            "actor": "B:07",
+            "target": "B:07",
+            "domain": 8,
+            "feature": 2,
+            "question": "recalibrate under local uncertainty",
+            "baseline": 0.6115384615384616,
+            "uncertainty": 0.16666666666666666,
+            "discrepancy": 0.21604875856645323,
+            "need": 0.360648084859124,
+            "priority": 0.25789204832329865,
+            "kind": "self"
+          },
+          "origin": "a388a10705c86f69edfcd520dae7eb51b946cb5a4d8411891e4d3ff01952350c",
+          "cycle": 5,
+          "branches": {
+            "retained": 0.6115384615384616,
+            "fresh": 0.5833333333333334,
+            "historical": 0.640517444020983,
+            "recent": 0.6583073481961247,
+            "conservative": 0.6026442307692308
+          },
+          "selection_losses": {
+            "retained": 0.23455621301775148,
+            "fresh": 0.2361111111111111,
+            "historical": 0.23461579106894434,
+            "recent": 0.2354843794438579,
+            "conservative": 0.23487478041789941
+          },
+          "winner": "retained",
+          "candidate": 0.6115384615384616,
+          "confirmation": {
+            "A": {
+              "baseline": 0.8275872201049148,
+              "gains": [
+                0.02735732132168242,
+                0.02735732132168242
+              ],
+              "passed": false
+            },
+            "B": {
+              "baseline": 0.6115384615384616,
+              "gains": [
+                0.0,
+                0.0
+              ],
+              "passed": false
+            }
+          },
+          "labels": 192,
+          "applied": []
+        },
+        {
+          "proposal": {
+            "actor": "B:02",
+            "target": "B:02",
+            "domain": 8,
+            "feature": 2,
+            "question": "recalibrate under local uncertainty",
+            "baseline": 0.6318181818181818,
+            "uncertainty": 0.22941573387056174,
+            "discrepancy": 0.16284005276321833,
+            "need": 0.3814170386113621,
+            "priority": 0.2561921492086614,
+            "kind": "self"
+          },
+          "origin": "4b65d8b9a4153a94c3d84e04b3869e1dd429110b18e49b814be201546b13120f",
+          "cycle": 5,
+          "branches": {
+            "retained": 0.6318181818181818,
+            "fresh": 0.75,
+            "historical": 0.78393164691628,
+            "recent": 0.7853011490113582,
+            "conservative": 0.7065340909090909
+          },
+          "selection_losses": {
+            "retained": 0.1849896694214876,
+            "fresh": 0.15625,
+            "historical": 0.1531599007979161,
+            "recent": 0.15308352749510235,
+            "conservative": 0.1635725238894628
+          },
+          "winner": "recent",
+          "candidate": 0.7853011490113582,
+          "confirmation": {
+            "A": {
+              "baseline": 0.7966666666666666,
+              "gains": [
+                -0.0004890830506579236,
+                -0.001909772757571468
+              ],
+              "passed": false
+            },
+            "B": {
+              "baseline": 0.6318181818181818,
+              "gains": [
+                0.04149882737595875,
+                0.05109151282553229
+              ],
+              "passed": true
+            }
+          },
+          "labels": 192,
+          "applied": [
+            "B"
+          ]
+        },
+        {
+          "proposal": {
+            "actor": "B:11",
+            "target": "B:11",
+            "domain": 4,
+            "feature": 0,
+            "question": "recalibrate under local uncertainty",
+            "baseline": 0.6966666666666667,
+            "uncertainty": 0.2886751345948129,
+            "discrepancy": 0.04015479876160999,
+            "need": 0.3856094323622284,
+            "priority": 0.252441417863176,
+            "kind": "self"
+          },
+          "origin": "0ad9b88923604f4bd4c806d527c3d626d8897bbead1ac6b728dd20a2032ca168",
+          "cycle": 5,
+          "branches": {
+            "retained": 0.6966666666666667,
+            "fresh": 0.6388888888888888,
+            "historical": 0.6563023735810114,
+            "recent": 0.6651043899341113,
+            "conservative": 0.6764583333333334
+          },
+          "selection_losses": {
+            "retained": 0.25180277777777776,
+            "fresh": 0.24324845679012344,
+            "historical": 0.24512373694061843,
+            "recent": 0.2463023864628692,
+            "conservative": 0.2480516059027778
+          },
+          "winner": "fresh",
+          "candidate": 0.6388888888888888,
+          "confirmation": {
+            "A": {
+              "baseline": 0.6565118679050567,
+              "gains": [
+                -0.0025042119812336283,
+                0.003002968961318797
+              ],
+              "passed": false
+            },
+            "B": {
+              "baseline": 0.6966666666666667,
+              "gains": [
+                0.012165432098765416,
+                -0.009501234567901251
+              ],
+              "passed": false
+            }
+          },
+          "labels": 192,
+          "applied": []
+        },
+        {
+          "proposal": {
+            "actor": "A:08",
+            "target": "A:08",
+            "domain": 8,
+            "feature": 0,
+            "question": "recalibrate under local uncertainty",
+            "baseline": 0.5966666666666666,
+            "uncertainty": 0.2581988897471611,
+            "discrepancy": 0.021515151515151598,
+            "need": 0.36664739841254834,
+            "priority": 0.2517954075936582,
+            "kind": "self"
+          },
+          "origin": "4adef4495aa53998ab2cf51c764c2b3ad26ceaf184e596b78462180b46e94d65",
+          "cycle": 5,
+          "branches": {
+            "retained": 0.5966666666666666,
+            "fresh": 0.5555555555555556,
+            "historical": 0.5736363636363636,
+            "recent": 0.5538802660753881,
+            "conservative": 0.5795833333333333
+          },
+          "selection_losses": {
+            "retained": 0.22913611111111112,
+            "fresh": 0.23572530864197533,
+            "historical": 0.23241095041322313,
+            "recent": 0.23606549992379583,
+            "conservative": 0.2314637152777778
+          },
+          "winner": "retained",
+          "candidate": 0.5966666666666666,
+          "confirmation": {
+            "A": {
+              "baseline": 0.5966666666666666,
+              "gains": [
+                0.0,
+                0.0
+              ],
+              "passed": false
+            },
+            "B": {
+              "baseline": 0.7633333333333333,
+              "gains": [
+                0.007916666666666655,
+                0.07041666666666668
+              ],
+              "passed": false
+            }
+          },
+          "labels": 192,
+          "applied": []
+        },
+        {
+          "proposal": {
+            "actor": "A:09",
+            "target": "A:09",
+            "domain": 6,
+            "feature": 1,
+            "question": "recalibrate under local uncertainty",
+            "baseline": 0.63,
+            "uncertainty": 0.18569533817705186,
+            "discrepancy": 0.12946953777184433,
+            "need": 0.3528465764553948,
+            "priority": 0.25019937035809886,
+            "kind": "self"
+          },
+          "origin": "17ccc3cdb694105e545824ca3b691bf29c6ca2479b3fe82514f7b32d5a66d879",
+          "cycle": 5,
+          "branches": {
+            "retained": 0.63,
+            "fresh": 0.5555555555555556,
+            "historical": 0.6018939075543688,
+            "recent": 0.6323051720626445,
+            "conservative": 0.59625
+          },
+          "selection_losses": {
+            "retained": 0.2344,
+            "fresh": 0.23919753086419754,
+            "historical": 0.23490889150810607,
+            "recent": 0.23442836553886484,
+            "conservative": 0.23520156250000002
+          },
+          "winner": "retained",
+          "candidate": 0.63,
+          "confirmation": {
+            "A": {
+              "baseline": 0.63,
+              "gains": [
+                0.0,
+                0.0
+              ],
+              "passed": false
+            },
+            "B": {
+              "baseline": 0.6633333333333333,
+              "gains": [
+                -0.006888888888888889,
+                -0.004805555555555563
+              ],
+              "passed": false
+            }
+          },
+          "labels": 192,
+          "applied": []
+        },
+        {
+          "proposal": {
+            "actor": "A:11",
+            "target": "A:11",
+            "domain": 9,
+            "feature": 2,
+            "question": "recalibrate under local uncertainty",
+            "baseline": 0.7633333333333333,
+            "uncertainty": 0.25,
+            "discrepancy": 0.104194764286059,
+            "need": 0.4275448309470556,
+            "priority": 0.2484875941028648,
+            "kind": "self"
+          },
+          "origin": "e6a7aa5b459490a3b1ee8da356b3b69e1650051cfd05b09c23ade27fa9b5b8a9",
+          "cycle": 5,
+          "branches": {
+            "retained": 0.7633333333333333,
+            "fresh": 0.8333333333333334,
+            "historical": 0.831827713809455,
+            "recent": 0.8129030561461313,
+            "conservative": 0.8191666666666666
+          },
+          "selection_losses": {
+            "retained": 0.15476111111111113,
+            "fresh": 0.1527777777777778,
+            "historical": 0.1527173105211002,
+            "recent": 0.15234391245425694,
+            "conservative": 0.15238819444444443
+          },
+          "winner": "recent",
+          "candidate": 0.8129030561461313,
+          "confirmation": {
+            "A": {
+              "baseline": 0.7633333333333333,
+              "gains": [
+                0.0024171986568541914,
+                0.011711521684253823
+              ],
+              "passed": true
+            },
+            "B": {
+              "baseline": 0.7966666666666666,
+              "gains": [
+                0.00025053199018748584,
+                -0.00279379103721214
+              ],
+              "passed": false
+            }
+          },
+          "labels": 192,
+          "applied": [
+            "A"
+          ]
+        },
+        {
+          "proposal": {
+            "actor": "A:07",
+            "target": "A:07",
+            "domain": 7,
+            "feature": 1,
+            "question": "recalibrate under local uncertainty",
+            "baseline": 0.7633333333333333,
+            "uncertainty": 0.25,
+            "discrepancy": 0.03923208298763248,
+            "need": 0.38429850271471394,
+            "priority": 0.24700729598366733,
+            "kind": "self"
+          },
+          "origin": "63cb77f30e8e6dd4f3c7c58dbae7378b9cac45083e9727854008d8a5d03f9bb1",
+          "cycle": 5,
+          "branches": {
+            "retained": 0.7633333333333333,
+            "fresh": 0.6944444444444444,
+            "historical": 0.7198202500691402,
+            "recent": 0.7157221341969318,
+            "conservative": 0.7410416666666666
+          },
+          "selection_losses": {
+            "retained": 0.2041361111111111,
+            "fresh": 0.2027391975308642,
+            "historical": 0.20214958293521051,
+            "recent": 0.2021576054713214,
+            "conservative": 0.20264535590277777
+          },
+          "winner": "retained",
+          "candidate": 0.7633333333333333,
+          "confirmation": {
+            "A": {
+              "baseline": 0.7633333333333333,
+              "gains": [
+                0.0,
+                0.0
+              ],
+              "passed": false
+            },
+            "B": {
+              "baseline": 0.7241012503457008,
+              "gains": [
+                0.00784898301605938,
+                0.00784898301605938
+              ],
+              "passed": false
+            }
+          },
+          "labels": 192,
+          "applied": []
+        },
+        {
+          "proposal": {
+            "actor": "B:12",
+            "target": "B:12",
+            "domain": 7,
+            "feature": 2,
+            "question": "recalibrate under local uncertainty",
+            "baseline": 0.6192234848484848,
+            "uncertainty": 0.2886751345948129,
+            "discrepancy": 0.007232164765059501,
+            "need": 0.37990105383323086,
+            "priority": 0.24600833285764276,
+            "kind": "self"
+          },
+          "origin": "ae0ac8e9619f0e4d223c72573a9d5b9a442fa6ba1712678f3f7afb496e88f583",
+          "cycle": 5,
+          "branches": {
+            "retained": 0.6192234848484848,
+            "fresh": 0.75,
+            "historical": 0.7502911299227089,
+            "recent": 0.7502130218946651,
+            "conservative": 0.7002367424242424
+          },
+          "selection_losses": {
+            "retained": 0.23440836812729568,
+            "fresh": 0.25,
+            "historical": 0.25007286723730915,
+            "recent": 0.2500533008519939,
+            "conservative": 0.2400355674106118
+          },
+          "winner": "retained",
+          "candidate": 0.6192234848484848,
+          "confirmation": {
+            "A": {
+              "baseline": 0.6264556496135443,
+              "gains": [
+                -3.124921149827431e-05,
+                -3.124921149827431e-05
+              ],
+              "passed": false
+            },
+            "B": {
+              "baseline": 0.6192234848484848,
+              "gains": [
+                0.0,
+                0.0
+              ],
+              "passed": false
+            }
+          },
+          "labels": 192,
+          "applied": []
+        },
+        {
+          "proposal": {
+            "actor": "A:12",
+            "target": "A:12",
+            "domain": 10,
+            "feature": 1,
+            "question": "recalibrate under local uncertainty",
+            "baseline": 0.6551093643198908,
+            "uncertainty": 0.2581988897471611,
+            "discrepancy": 0.003891028668171481,
+            "need": 0.38078107932205857,
+            "priority": 0.24419643598735208,
+            "kind": "self"
+          },
+          "origin": "57a1a75cadf1246850fb058e63100cf38bdebff4b698c3d9e4a99eb9bf0f9dd4",
+          "cycle": 5,
+          "branches": {
+            "retained": 0.6551093643198908,
+            "fresh": 0.6388888888888888,
+            "historical": 0.6568000785976125,
+            "recent": 0.6574146916567896,
+            "conservative": 0.6556796821599453
+          },
+          "selection_losses": {
+            "retained": 0.18680989746978205,
+            "fresh": 0.19116512345679013,
+            "historical": 0.18638622043706043,
+            "recent": 0.186233621092458,
+            "conservative": 0.18666634222245235
+          },
+          "winner": "retained",
+          "candidate": 0.6551093643198908,
+          "confirmation": {
+            "A": {
+              "baseline": 0.6551093643198908,
+              "gains": [
+                0.0,
+                0.0
+              ],
+              "passed": false
+            },
+            "B": {
+              "baseline": 0.63,
+              "gains": [
+                -0.0008815738197479328,
+                -0.004020244359734304
+              ],
+              "passed": false
+            }
+          },
+          "labels": 192,
+          "applied": []
+        },
+        {
+          "proposal": {
+            "actor": "B:10",
+            "target": "B:10",
+            "domain": 11,
+            "feature": 1,
+            "question": "recalibrate under local uncertainty",
+            "baseline": 0.5966666666666666,
+            "uncertainty": 0.25,
+            "discrepancy": 0.01628950360900905,
+            "need": 0.3791631662016456,
+            "priority": 0.24360723552584418,
+            "kind": "self"
+          },
+          "origin": "d1aa0654433ccc798ba61786797ea9b4335db2dec1cdcc3244e85d16c6b77f87",
+          "cycle": 5,
+          "branches": {
+            "retained": 0.5966666666666666,
+            "fresh": 0.6666666666666666,
+            "historical": 0.6725912340551352,
+            "recent": 0.6994570005281476,
+            "conservative": 0.6420833333333333
+          },
+          "selection_losses": {
+            "retained": 0.21705277777777782,
+            "fresh": 0.20486111111111113,
+            "historical": 0.20427906917355282,
+            "recent": 0.2025206573286209,
+            "conservative": 0.2080262152777778
+          },
+          "winner": "recent",
+          "candidate": 0.6994570005281476,
+          "confirmation": {
+            "A": {
+              "baseline": 0.6499999999999999,
+              "gains": [
+                0.0012632801383698766,
+                -0.0080099074606578
+              ],
+              "passed": false
+            },
+            "B": {
+              "baseline": 0.5966666666666666,
+              "gains": [
+                0.02738091218184205,
+                0.020956516315499496
+              ],
+              "passed": true
+            }
+          },
+          "labels": 192,
+          "applied": [
+            "B"
+          ]
+        }
+      ],
+      "digest": "69d9023cd7c564c99bb51b11b5c26715f8b7922afec159954be22d82e274b62e"
+    },
+    "example_proposals": {
+      "cycle": 5,
+      "proposed": [
+        {
+          "actor": "A:01",
+          "target": "A:01",
+          "domain": 1,
+          "feature": 2,
+          "question": "recalibrate under local uncertainty",
+          "baseline": 0.53,
+          "uncertainty": 0.2886751345948129,
+          "discrepancy": 0.13211709047900655,
+          "need": 0.45245681867445775,
+          "priority": 0.2515597493766279,
+          "kind": "self"
+        },
+        {
+          "actor": "A:01",
+          "target": "B:04",
+          "domain": 5,
+          "feature": 0,
+          "question": "validate a requested peer capability",
+          "baseline": 0.810538893818397,
+          "uncertainty": 0.25,
+          "discrepancy": 0.0,
+          "need": 0.4061628434375,
+          "priority": 0.30125784573437503,
+          "kind": "help"
+        },
+        {
+          "actor": "A:02",
+          "target": "A:02",
+          "domain": 0,
+          "feature": 1,
+          "question": "recalibrate under local uncertainty",
+          "baseline": 0.73,
+          "uncertainty": 0.1796053020267749,
+          "discrepancy": 0.06549777542075363,
+          "need": 0.35383175131472566,
+          "priority": 0.22368320271261075,
+          "kind": "self"
+        },
+        {
+          "actor": "A:02",
+          "target": "B:04",
+          "domain": 5,
+          "feature": 0,
+          "question": "validate a requested peer capability",
+          "baseline": 0.810538893818397,
+          "uncertainty": 0.25,
+          "discrepancy": 0.0,
+          "need": 0.4061628434375,
+          "priority": 0.31844567726640627,
+          "kind": "help"
+        },
+        {
+          "actor": "A:03",
+          "target": "A:03",
+          "domain": 1,
+          "feature": 2,
+          "question": "recalibrate under local uncertainty",
+          "baseline": 0.6499999999999999,
+          "uncertainty": 0.1111111111111111,
+          "discrepancy": 0.16302288400202813,
+          "need": 0.32117540530127364,
+          "priority": 0.23771076871118024,
+          "kind": "self"
+        },
+        {
+          "actor": "A:03",
+          "target": "B:04",
+          "domain": 5,
+          "feature": 0,
+          "question": "validate a requested peer capability",
+          "baseline": 0.810538893818397,
+          "uncertainty": 0.25,
+          "discrepancy": 0.0,
+          "need": 0.4061628434375,
+          "priority": 0.33784552173567706,
+          "kind": "help"
+        },
+        {
+          "actor": "A:04",
+          "target": "A:04",
+          "domain": 5,
+          "feature": 2,
+          "question": "recalibrate under local uncertainty",
+          "baseline": 0.63,
+          "uncertainty": 0.2,
+          "discrepancy": 0.041999999999999926,
+          "need": 0.33530214886093745,
+          "priority": 0.23213716784171876,
+          "kind": "self"
+        },
+        {
+          "actor": "A:04",
+          "target": "B:04",
+          "domain": 5,
+          "feature": 0,
+          "question": "validate a requested peer capability",
+          "baseline": 0.810538893818397,
+          "uncertainty": 0.25,
+          "discrepancy": 0.0,
+          "need": 0.4061628434375,
+          "priority": 0.3302718754445313,
+          "kind": "help"
+        },
+        {
+          "actor": "A:05",
+          "target": "A:05",
+          "domain": 4,
+          "feature": 0,
+          "question": "recalibrate under local uncertainty",
+          "baseline": 0.5633333333333332,
+          "uncertainty": 0.15249857033260467,
+          "discrepancy": 0.193105906259191,
+          "need": 0.34302235906545303,
+          "priority": 0.24310096133357048,
+          "kind": "self"
+        },
+        {
+          "actor": "A:05",
+          "target": "B:04",
+          "domain": 5,
+          "feature": 0,
+          "question": "validate a requested peer capability",
+          "baseline": 0.810538893818397,
+          "uncertainty": 0.25,
+          "discrepancy": 0.0,
+          "need": 0.4061628434375,
+          "priority": 0.32866262855134376,
+          "kind": "help"
+        },
+        {
+          "actor": "A:06",
+          "target": "A:06",
+          "domain": 4,
+          "feature": 1,
+          "question": "recalibrate under local uncertainty",
+          "baseline": 0.7227272727272728,
+          "uncertainty": 0.20412414523193154,
+          "discrepancy": 0.008262855096147437,
+          "need": 0.3854138251859765,
+          "priority": 0.21071523938511197,
+          "kind": "self"
+        },
+        {
+          "actor": "A:06",
+          "target": "B:04",
+          "domain": 5,
+          "feature": 0,
+          "question": "validate a requested peer capability",
+          "baseline": 0.810538893818397,
+          "uncertainty": 0.25,
+          "discrepancy": 0.0,
+          "need": 0.4061628434375,
+          "priority": 0.3023108590996094,
+          "kind": "help"
+        },
+        {
+          "actor": "A:07",
+          "target": "A:07",
+          "domain": 7,
+          "feature": 1,
+          "question": "recalibrate under local uncertainty",
+          "baseline": 0.7633333333333333,
+          "uncertainty": 0.25,
+          "discrepancy": 0.03923208298763248,
+          "need": 0.38429850271471394,
+          "priority": 0.24700729598366733,
+          "kind": "self"
+        },
+        {
+          "actor": "A:07",
+          "target": "B:04",
+          "domain": 5,
+          "feature": 0,
+          "question": "validate a requested peer capability",
+          "baseline": 0.810538893818397,
+          "uncertainty": 0.25,
+          "discrepancy": 0.0,
+          "need": 0.4061628434375,
+          "priority": 0.3278068026497396,
+          "kind": "help"
+        },
+        {
+          "actor": "A:08",
+          "target": "A:08",
+          "domain": 8,
+          "feature": 0,
+          "question": "recalibrate under local uncertainty",
+          "baseline": 0.5966666666666666,
+          "uncertainty": 0.2581988897471611,
+          "discrepancy": 0.021515151515151598,
+          "need": 0.36664739841254834,
+          "priority": 0.2517954075936582,
+          "kind": "self"
+        },
+        {
+          "actor": "A:08",
+          "target": "B:04",
+          "domain": 5,
+          "feature": 0,
+          "question": "validate a requested peer capability",
+          "baseline": 0.810538893818397,
+          "uncertainty": 0.25,
+          "discrepancy": 0.0,
+          "need": 0.4061628434375,
+          "priority": 0.33700413409036456,
+          "kind": "help"
+        },
+        {
+          "actor": "A:09",
+          "target": "A:09",
+          "domain": 6,
+          "feature": 1,
+          "question": "recalibrate under local uncertainty",
+          "baseline": 0.63,
+          "uncertainty": 0.18569533817705186,
+          "discrepancy": 0.12946953777184433,
+          "need": 0.3528465764553948,
+          "priority": 0.25019937035809886,
+          "kind": "self"
+        },
+        {
+          "actor": "A:09",
+          "target": "B:04",
+          "domain": 5,
+          "feature": 0,
+          "question": "validate a requested peer capability",
+          "baseline": 0.810538893818397,
+          "uncertainty": 0.25,
+          "discrepancy": 0.0,
+          "need": 0.4061628434375,
+          "priority": 0.3363631583020833,
+          "kind": "help"
+        },
+        {
+          "actor": "A:10",
+          "target": "A:10",
+          "domain": 11,
+          "feature": 0,
+          "question": "recalibrate under local uncertainty",
+          "baseline": 0.73,
+          "uncertainty": 0.1690308509457033,
+          "discrepancy": 0.0960755336617406,
+          "need": 0.33591676858019975,
+          "priority": 0.23021622242605144,
+          "kind": "self"
+        },
+        {
+          "actor": "A:10",
+          "target": "B:04",
+          "domain": 5,
+          "feature": 0,
+          "question": "validate a requested peer capability",
+          "baseline": 0.810538893818397,
+          "uncertainty": 0.25,
+          "discrepancy": 0.0,
+          "need": 0.4061628434375,
+          "priority": 0.32648139418750005,
+          "kind": "help"
+        },
+        {
+          "actor": "A:11",
+          "target": "A:11",
+          "domain": 9,
+          "feature": 2,
+          "question": "recalibrate under local uncertainty",
+          "baseline": 0.7633333333333333,
+          "uncertainty": 0.25,
+          "discrepancy": 0.104194764286059,
+          "need": 0.4275448309470556,
+          "priority": 0.2484875941028648,
+          "kind": "self"
+        },
+        {
+          "actor": "A:11",
+          "target": "B:04",
+          "domain": 5,
+          "feature": 0,
+          "question": "validate a requested peer capability",
+          "baseline": 0.810538893818397,
+          "uncertainty": 0.25,
+          "discrepancy": 0.0,
+          "need": 0.4061628434375,
+          "priority": 0.31267990666341144,
+          "kind": "help"
+        },
+        {
+          "actor": "A:12",
+          "target": "A:12",
+          "domain": 10,
+          "feature": 1,
+          "question": "recalibrate under local uncertainty",
+          "baseline": 0.6551093643198908,
+          "uncertainty": 0.2581988897471611,
+          "discrepancy": 0.003891028668171481,
+          "need": 0.38078107932205857,
+          "priority": 0.24419643598735208,
+          "kind": "self"
+        },
+        {
+          "actor": "A:12",
+          "target": "B:04",
+          "domain": 5,
+          "feature": 0,
+          "question": "validate a requested peer capability",
+          "baseline": 0.810538893818397,
+          "uncertainty": 0.25,
+          "discrepancy": 0.0,
+          "need": 0.4061628434375,
+          "priority": 0.32873738135091146,
+          "kind": "help"
+        },
+        {
+          "actor": "B:01",
+          "target": "B:01",
+          "domain": 2,
+          "feature": 0,
+          "question": "recalibrate under local uncertainty",
+          "baseline": 0.7633333333333333,
+          "uncertainty": 0.20412414523193154,
+          "discrepancy": 0.033407775020678265,
+          "need": 0.3417589005654139,
+          "priority": 0.22964083645448882,
+          "kind": "self"
+        },
+        {
+          "actor": "B:01",
+          "target": "A:01",
+          "domain": 1,
+          "feature": 2,
+          "question": "validate a requested peer capability",
+          "baseline": 0.53,
+          "uncertainty": 0.2886751345948129,
+          "discrepancy": 0.13211709047900655,
+          "need": 0.45245681867445775,
+          "priority": 0.36768045577948816,
+          "kind": "help"
+        },
+        {
+          "actor": "B:02",
+          "target": "B:02",
+          "domain": 8,
+          "feature": 2,
+          "question": "recalibrate under local uncertainty",
+          "baseline": 0.6318181818181818,
+          "uncertainty": 0.22941573387056174,
+          "discrepancy": 0.16284005276321833,
+          "need": 0.3814170386113621,
+          "priority": 0.2561921492086614,
+          "kind": "self"
+        },
+        {
+          "actor": "B:02",
+          "target": "A:01",
+          "domain": 1,
+          "feature": 2,
+          "question": "validate a requested peer capability",
+          "baseline": 0.53,
+          "uncertainty": 0.2886751345948129,
+          "discrepancy": 0.13211709047900655,
+          "need": 0.45245681867445775,
+          "priority": 0.3664612616904257,
+          "kind": "help"
+        },
+        {
+          "actor": "B:03",
+          "target": "B:03",
+          "domain": 11,
+          "feature": 1,
+          "question": "recalibrate under local uncertainty",
+          "baseline": 0.7966666666666666,
+          "uncertainty": 0.16012815380508713,
+          "discrepancy": 0.05746292608992831,
+          "need": 0.31974313186896675,
+          "priority": 0.23446374250322538,
+          "kind": "self"
+        },
+        {
+          "actor": "B:03",
+          "target": "A:01",
+          "domain": 1,
+          "feature": 2,
+          "question": "validate a requested peer capability",
+          "baseline": 0.53,
+          "uncertainty": 0.2886751345948129,
+          "discrepancy": 0.13211709047900655,
+          "need": 0.45245681867445775,
+          "priority": 0.380889128211259,
+          "kind": "help"
+        },
+        {
+          "actor": "B:04",
+          "target": "B:04",
+          "domain": 5,
+          "feature": 0,
+          "question": "recalibrate under local uncertainty",
+          "baseline": 0.810538893818397,
+          "uncertainty": 0.25,
+          "discrepancy": 0.0,
+          "need": 0.4061628434375,
+          "priority": 0.22158083446875002,
+          "kind": "self"
+        },
+        {
+          "actor": "B:04",
+          "target": "A:01",
+          "domain": 1,
+          "feature": 2,
+          "question": "validate a requested peer capability",
+          "baseline": 0.53,
+          "uncertainty": 0.2886751345948129,
+          "discrepancy": 0.13211709047900655,
+          "need": 0.45245681867445775,
+          "priority": 0.34360667053339444,
+          "kind": "help"
+        },
+        {
+          "actor": "B:05",
+          "target": "B:05",
+          "domain": 10,
+          "feature": 1,
+          "question": "recalibrate under local uncertainty",
+          "baseline": 0.7966666666666666,
+          "uncertainty": 0.1690308509457033,
+          "discrepancy": 0.14821812596006145,
+          "need": 0.36561153857439516,
+          "priority": 0.2608860807141692,
+          "kind": "self"
+        },
+        {
+          "actor": "B:05",
+          "target": "A:01",
+          "domain": 1,
+          "feature": 2,
+          "question": "validate a requested peer capability",
+          "baseline": 0.53,
+          "uncertainty": 0.2886751345948129,
+          "discrepancy": 0.13211709047900655,
+          "need": 0.45245681867445775,
+          "priority": 0.3856180982973788,
+          "kind": "help"
+        },
+        {
+          "actor": "B:06",
+          "target": "B:06",
+          "domain": 0,
+          "feature": 1,
+          "question": "recalibrate under local uncertainty",
+          "baseline": 0.842713915298185,
+          "uncertainty": 0.22941573387056174,
+          "discrepancy": 0.0,
+          "need": 0.3477977584587184,
+          "priority": 0.24109810484797173,
+          "kind": "self"
+        },
+        {
+          "actor": "B:06",
+          "target": "A:01",
+          "domain": 1,
+          "feature": 2,
+          "question": "validate a requested peer capability",
+          "baseline": 0.53,
+          "uncertainty": 0.2886751345948129,
+          "discrepancy": 0.13211709047900655,
+          "need": 0.45245681867445775,
+          "priority": 0.378038979823759,
+          "kind": "help"
+        },
+        {
+          "actor": "B:07",
+          "target": "B:07",
+          "domain": 8,
+          "feature": 2,
+          "question": "recalibrate under local uncertainty",
+          "baseline": 0.6115384615384616,
+          "uncertainty": 0.16666666666666666,
+          "discrepancy": 0.21604875856645323,
+          "need": 0.360648084859124,
+          "priority": 0.25789204832329865,
+          "kind": "self"
+        },
+        {
+          "actor": "B:07",
+          "target": "A:01",
+          "domain": 1,
+          "feature": 2,
+          "question": "validate a requested peer capability",
+          "baseline": 0.53,
+          "uncertainty": 0.2886751345948129,
+          "discrepancy": 0.13211709047900655,
+          "need": 0.45245681867445775,
+          "priority": 0.37567986317922775,
+          "kind": "help"
+        },
+        {
+          "actor": "B:08",
+          "target": "B:08",
+          "domain": 1,
+          "feature": 2,
+          "question": "recalibrate under local uncertainty",
+          "baseline": 0.8038461538461538,
+          "uncertainty": 0.2672612419124244,
+          "discrepancy": 0.007843544583270523,
+          "need": 0.3633544598184913,
+          "priority": 0.24191343180354322,
+          "kind": "self"
+        },
+        {
+          "actor": "B:08",
+          "target": "A:01",
+          "domain": 1,
+          "feature": 2,
+          "question": "validate a requested peer capability",
+          "baseline": 0.53,
+          "uncertainty": 0.2886751345948129,
+          "discrepancy": 0.13211709047900655,
+          "need": 0.45245681867445775,
+          "priority": 0.368821464779332,
+          "kind": "help"
+        },
+        {
+          "actor": "B:09",
+          "target": "B:09",
+          "domain": 5,
+          "feature": 0,
+          "question": "recalibrate under local uncertainty",
+          "baseline": 0.7633333333333333,
+          "uncertainty": 0.06900655593423542,
+          "discrepancy": 0.15364115085410102,
+          "need": 0.3469273414191879,
+          "priority": 0.20085993768248203,
+          "kind": "self"
+        },
+        {
+          "actor": "B:09",
+          "target": "A:01",
+          "domain": 1,
+          "feature": 2,
+          "question": "validate a requested peer capability",
+          "baseline": 0.53,
+          "uncertainty": 0.2886751345948129,
+          "discrepancy": 0.13211709047900655,
+          "need": 0.45245681867445775,
+          "priority": 0.34441830061151946,
+          "kind": "help"
+        },
+        {
+          "actor": "B:10",
+          "target": "B:10",
+          "domain": 11,
+          "feature": 1,
+          "question": "recalibrate under local uncertainty",
+          "baseline": 0.5966666666666666,
+          "uncertainty": 0.25,
+          "discrepancy": 0.01628950360900905,
+          "need": 0.3791631662016456,
+          "priority": 0.24360723552584418,
+          "kind": "self"
+        },
+        {
+          "actor": "B:10",
+          "target": "A:01",
+          "domain": 1,
+          "feature": 2,
+          "question": "validate a requested peer capability",
+          "baseline": 0.53,
+          "uncertainty": 0.2886751345948129,
+          "discrepancy": 0.13211709047900655,
+          "need": 0.45245681867445775,
+          "priority": 0.3690375428455559,
+          "kind": "help"
+        },
+        {
+          "actor": "B:11",
+          "target": "B:11",
+          "domain": 4,
+          "feature": 0,
+          "question": "recalibrate under local uncertainty",
+          "baseline": 0.6966666666666667,
+          "uncertainty": 0.2886751345948129,
+          "discrepancy": 0.04015479876160999,
+          "need": 0.3856094323622284,
+          "priority": 0.252441417863176,
+          "kind": "self"
+        },
+        {
+          "actor": "B:11",
+          "target": "A:01",
+          "domain": 1,
+          "feature": 2,
+          "question": "validate a requested peer capability",
+          "baseline": 0.53,
+          "uncertainty": 0.2886751345948129,
+          "discrepancy": 0.13211709047900655,
+          "need": 0.45245681867445775,
+          "priority": 0.36756763959589445,
+          "kind": "help"
+        },
+        {
+          "actor": "B:12",
+          "target": "B:12",
+          "domain": 7,
+          "feature": 2,
+          "question": "recalibrate under local uncertainty",
+          "baseline": 0.6192234848484848,
+          "uncertainty": 0.2886751345948129,
+          "discrepancy": 0.007232164765059501,
+          "need": 0.37990105383323086,
+          "priority": 0.24600833285764276,
+          "kind": "self"
+        },
+        {
+          "actor": "B:12",
+          "target": "A:01",
+          "domain": 1,
+          "feature": 2,
+          "question": "validate a requested peer capability",
+          "baseline": 0.53,
+          "uncertainty": 0.2886751345948129,
+          "discrepancy": 0.13211709047900655,
+          "need": 0.45245681867445775,
+          "priority": 0.36630925296073824,
+          "kind": "help"
+        }
+      ],
+      "granted": [
+        {
+          "actor": "B:05",
+          "target": "A:01",
+          "domain": 1,
+          "feature": 2,
+          "question": "validate a requested peer capability",
+          "baseline": 0.53,
+          "uncertainty": 0.2886751345948129,
+          "discrepancy": 0.13211709047900655,
+          "need": 0.45245681867445775,
+          "priority": 0.3856180982973788,
+          "kind": "help"
+        },
+        {
+          "actor": "A:03",
+          "target": "B:04",
+          "domain": 5,
+          "feature": 0,
+          "question": "validate a requested peer capability",
+          "baseline": 0.810538893818397,
+          "uncertainty": 0.25,
+          "discrepancy": 0.0,
+          "need": 0.4061628434375,
+          "priority": 0.33784552173567706,
+          "kind": "help"
+        },
+        {
+          "actor": "B:07",
+          "target": "B:07",
+          "domain": 8,
+          "feature": 2,
+          "question": "recalibrate under local uncertainty",
+          "baseline": 0.6115384615384616,
+          "uncertainty": 0.16666666666666666,
+          "discrepancy": 0.21604875856645323,
+          "need": 0.360648084859124,
+          "priority": 0.25789204832329865,
+          "kind": "self"
+        },
+        {
+          "actor": "B:02",
+          "target": "B:02",
+          "domain": 8,
+          "feature": 2,
+          "question": "recalibrate under local uncertainty",
+          "baseline": 0.6318181818181818,
+          "uncertainty": 0.22941573387056174,
+          "discrepancy": 0.16284005276321833,
+          "need": 0.3814170386113621,
+          "priority": 0.2561921492086614,
+          "kind": "self"
+        },
+        {
+          "actor": "B:11",
+          "target": "B:11",
+          "domain": 4,
+          "feature": 0,
+          "question": "recalibrate under local uncertainty",
+          "baseline": 0.6966666666666667,
+          "uncertainty": 0.2886751345948129,
+          "discrepancy": 0.04015479876160999,
+          "need": 0.3856094323622284,
+          "priority": 0.252441417863176,
+          "kind": "self"
+        },
+        {
+          "actor": "A:08",
+          "target": "A:08",
+          "domain": 8,
+          "feature": 0,
+          "question": "recalibrate under local uncertainty",
+          "baseline": 0.5966666666666666,
+          "uncertainty": 0.2581988897471611,
+          "discrepancy": 0.021515151515151598,
+          "need": 0.36664739841254834,
+          "priority": 0.2517954075936582,
+          "kind": "self"
+        },
+        {
+          "actor": "A:09",
+          "target": "A:09",
+          "domain": 6,
+          "feature": 1,
+          "question": "recalibrate under local uncertainty",
+          "baseline": 0.63,
+          "uncertainty": 0.18569533817705186,
+          "discrepancy": 0.12946953777184433,
+          "need": 0.3528465764553948,
+          "priority": 0.25019937035809886,
+          "kind": "self"
+        },
+        {
+          "actor": "A:11",
+          "target": "A:11",
+          "domain": 9,
+          "feature": 2,
+          "question": "recalibrate under local uncertainty",
+          "baseline": 0.7633333333333333,
+          "uncertainty": 0.25,
+          "discrepancy": 0.104194764286059,
+          "need": 0.4275448309470556,
+          "priority": 0.2484875941028648,
+          "kind": "self"
+        },
+        {
+          "actor": "A:07",
+          "target": "A:07",
+          "domain": 7,
+          "feature": 1,
+          "question": "recalibrate under local uncertainty",
+          "baseline": 0.7633333333333333,
+          "uncertainty": 0.25,
+          "discrepancy": 0.03923208298763248,
+          "need": 0.38429850271471394,
+          "priority": 0.24700729598366733,
+          "kind": "self"
+        },
+        {
+          "actor": "B:12",
+          "target": "B:12",
+          "domain": 7,
+          "feature": 2,
+          "question": "recalibrate under local uncertainty",
+          "baseline": 0.6192234848484848,
+          "uncertainty": 0.2886751345948129,
+          "discrepancy": 0.007232164765059501,
+          "need": 0.37990105383323086,
+          "priority": 0.24600833285764276,
+          "kind": "self"
+        },
+        {
+          "actor": "A:12",
+          "target": "A:12",
+          "domain": 10,
+          "feature": 1,
+          "question": "recalibrate under local uncertainty",
+          "baseline": 0.6551093643198908,
+          "uncertainty": 0.2581988897471611,
+          "discrepancy": 0.003891028668171481,
+          "need": 0.38078107932205857,
+          "priority": 0.24419643598735208,
+          "kind": "self"
+        },
+        {
+          "actor": "B:10",
+          "target": "B:10",
+          "domain": 11,
+          "feature": 1,
+          "question": "recalibrate under local uncertainty",
+          "baseline": 0.5966666666666666,
+          "uncertainty": 0.25,
+          "discrepancy": 0.01628950360900905,
+          "need": 0.3791631662016456,
+          "priority": 0.24360723552584418,
+          "kind": "self"
+        }
+      ]
+    }
+  },
+  "synthetic": true,
+  "label_budget_per_session": 13824,
+  "nodes": 24
+}
