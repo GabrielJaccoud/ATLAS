@@ -1,0 +1,275 @@
+{
+  "version": "0.22.0",
+  "synthetic": true,
+  "seed": 22967383,
+  "fit_records": 768,
+  "calibration_records": 1024,
+  "heldout_records": 2048,
+  "regimes": {
+    "quiet": {
+      "matched": {
+        "n": 512,
+        "neg": 256,
+        "pos": 256,
+        "fp": 1,
+        "tp": 83,
+        "fpr": 0.00390625,
+        "tpr": 0.32421875,
+        "balanced_accuracy": 0.66015625
+      },
+      "reference": {
+        "n": 512,
+        "neg": 256,
+        "pos": 256,
+        "fp": 10,
+        "tp": 126,
+        "fpr": 0.0390625,
+        "tpr": 0.4921875,
+        "balanced_accuracy": 0.7265625
+      },
+      "robust": {
+        "n": 512,
+        "neg": 256,
+        "pos": 256,
+        "fp": 7,
+        "tp": 109,
+        "fpr": 0.02734375,
+        "tpr": 0.42578125,
+        "balanced_accuracy": 0.69921875
+      },
+      "adaptive": {
+        "n": 512,
+        "neg": 256,
+        "pos": 256,
+        "fp": 7,
+        "tp": 130,
+        "fpr": 0.02734375,
+        "tpr": 0.5078125,
+        "balanced_accuracy": 0.740234375
+      }
+    },
+    "drift": {
+      "matched": {
+        "n": 512,
+        "neg": 256,
+        "pos": 256,
+        "fp": 7,
+        "tp": 95,
+        "fpr": 0.02734375,
+        "tpr": 0.37109375,
+        "balanced_accuracy": 0.671875
+      },
+      "reference": {
+        "n": 512,
+        "neg": 256,
+        "pos": 256,
+        "fp": 5,
+        "tp": 134,
+        "fpr": 0.01953125,
+        "tpr": 0.5234375,
+        "balanced_accuracy": 0.751953125
+      },
+      "robust": {
+        "n": 512,
+        "neg": 256,
+        "pos": 256,
+        "fp": 7,
+        "tp": 108,
+        "fpr": 0.02734375,
+        "tpr": 0.421875,
+        "balanced_accuracy": 0.697265625
+      },
+      "adaptive": {
+        "n": 512,
+        "neg": 256,
+        "pos": 256,
+        "fp": 4,
+        "tp": 122,
+        "fpr": 0.015625,
+        "tpr": 0.4765625,
+        "balanced_accuracy": 0.73046875
+      }
+    },
+    "spikes": {
+      "matched": {
+        "n": 512,
+        "neg": 256,
+        "pos": 256,
+        "fp": 11,
+        "tp": 120,
+        "fpr": 0.04296875,
+        "tpr": 0.46875,
+        "balanced_accuracy": 0.712890625
+      },
+      "reference": {
+        "n": 512,
+        "neg": 256,
+        "pos": 256,
+        "fp": 27,
+        "tp": 135,
+        "fpr": 0.10546875,
+        "tpr": 0.52734375,
+        "balanced_accuracy": 0.7109375
+      },
+      "robust": {
+        "n": 512,
+        "neg": 256,
+        "pos": 256,
+        "fp": 13,
+        "tp": 107,
+        "fpr": 0.05078125,
+        "tpr": 0.41796875,
+        "balanced_accuracy": 0.68359375
+      },
+      "adaptive": {
+        "n": 512,
+        "neg": 256,
+        "pos": 256,
+        "fp": 10,
+        "tp": 137,
+        "fpr": 0.0390625,
+        "tpr": 0.53515625,
+        "balanced_accuracy": 0.748046875
+      }
+    },
+    "weak": {
+      "matched": {
+        "n": 512,
+        "neg": 256,
+        "pos": 256,
+        "fp": 12,
+        "tp": 31,
+        "fpr": 0.046875,
+        "tpr": 0.12109375,
+        "balanced_accuracy": 0.537109375
+      },
+      "reference": {
+        "n": 512,
+        "neg": 256,
+        "pos": 256,
+        "fp": 4,
+        "tp": 38,
+        "fpr": 0.015625,
+        "tpr": 0.1484375,
+        "balanced_accuracy": 0.56640625
+      },
+      "robust": {
+        "n": 512,
+        "neg": 256,
+        "pos": 256,
+        "fp": 2,
+        "tp": 30,
+        "fpr": 0.0078125,
+        "tpr": 0.1171875,
+        "balanced_accuracy": 0.5546875
+      },
+      "adaptive": {
+        "n": 512,
+        "neg": 256,
+        "pos": 256,
+        "fp": 5,
+        "tp": 39,
+        "fpr": 0.01953125,
+        "tpr": 0.15234375,
+        "balanced_accuracy": 0.56640625
+      }
+    }
+  },
+  "alpha": 0.557042469046517,
+  "target_fpr": 0.05,
+  "methods": {
+    "matched": {
+      "threshold": 4,
+      "calibration": {
+        "n": 1024,
+        "neg": 512,
+        "pos": 512,
+        "fp": 23,
+        "tp": 154,
+        "fpr": 0.044921875,
+        "tpr": 0.30078125,
+        "balanced_accuracy": 0.6279296875
+      },
+      "heldout": {
+        "n": 2048,
+        "neg": 1024,
+        "pos": 1024,
+        "fp": 31,
+        "tp": 329,
+        "fpr": 0.0302734375,
+        "tpr": 0.3212890625,
+        "balanced_accuracy": 0.6455078125
+      }
+    },
+    "reference": {
+      "threshold": 3.125,
+      "calibration": {
+        "n": 1024,
+        "neg": 512,
+        "pos": 512,
+        "fp": 25,
+        "tp": 211,
+        "fpr": 0.048828125,
+        "tpr": 0.412109375,
+        "balanced_accuracy": 0.681640625
+      },
+      "heldout": {
+        "n": 2048,
+        "neg": 1024,
+        "pos": 1024,
+        "fp": 46,
+        "tp": 433,
+        "fpr": 0.044921875,
+        "tpr": 0.4228515625,
+        "balanced_accuracy": 0.68896484375
+      }
+    },
+    "robust": {
+      "threshold": 3.5,
+      "calibration": {
+        "n": 1024,
+        "neg": 512,
+        "pos": 512,
+        "fp": 17,
+        "tp": 175,
+        "fpr": 0.033203125,
+        "tpr": 0.341796875,
+        "balanced_accuracy": 0.654296875
+      },
+      "heldout": {
+        "n": 2048,
+        "neg": 1024,
+        "pos": 1024,
+        "fp": 29,
+        "tp": 354,
+        "fpr": 0.0283203125,
+        "tpr": 0.345703125,
+        "balanced_accuracy": 0.65869140625
+      }
+    },
+    "adaptive": {
+      "threshold": 3.1644362964302246,
+      "calibration": {
+        "n": 1024,
+        "neg": 512,
+        "pos": 512,
+        "fp": 25,
+        "tp": 210,
+        "fpr": 0.048828125,
+        "tpr": 0.41015625,
+        "balanced_accuracy": 0.6806640625
+      },
+      "heldout": {
+        "n": 2048,
+        "neg": 1024,
+        "pos": 1024,
+        "fp": 26,
+        "tp": 428,
+        "fpr": 0.025390625,
+        "tpr": 0.41796875,
+        "balanced_accuracy": 0.6962890625
+      }
+    }
+  },
+  "status": "virtual_instrument_no_biological_or_physical_claim"
+}

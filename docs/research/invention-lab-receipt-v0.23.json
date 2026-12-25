@@ -1,0 +1,76 @@
+{
+  "version": "0.23.0",
+  "mode": "archive_review_and_gate_replay",
+  "archives": [
+    {
+      "file": "invention-pilot-v0.20.json",
+      "digest": "51179739ed3610d24b929ec46994095e82095a0e20e69536565053e8176fdbc1",
+      "version": "0.20.0"
+    },
+    {
+      "file": "invention-confirmation-v0.20.json",
+      "digest": "f8424e1d44ee9e9ae1bb1f612000b162de20907037e04845432d7612b3b08065",
+      "version": "0.20.0"
+    },
+    {
+      "file": "invention-portfolio-pilot-v0.21.json",
+      "digest": "fe638054739bff16901dda4a47678839b99e140ddfb30ba3ca1dbb7933b27a0e",
+      "version": "0.21.0"
+    },
+    {
+      "file": "invention-portfolio-confirmation-v0.21.json",
+      "digest": "e2b819c076ad513b8412c0b72023aed4796bfbec887090f9bc798e23ef8bcbe0",
+      "version": "0.21.0"
+    },
+    {
+      "file": "invention-instrument-pilot-v0.22.json",
+      "digest": "aedc4481cb34f60b875153be62e6799cc49481acea6590fd8912a5f472b17a61",
+      "version": "0.22.0"
+    },
+    {
+      "file": "invention-instrument-confirmation-v0.22.json",
+      "digest": "80f0d3f78aa1a2808c6c67e01511e50ac44cc462e810bede9010de413a256933",
+      "version": "0.22.0"
+    }
+  ],
+  "checkpoint": {
+    "id": "811aaad76789b0b0892419ac3395561ff2a4542c97a5c1d1ef969441b5ed28b8",
+    "cycles": 6,
+    "actors": 26,
+    "studies": 156,
+    "idempotent": true
+  },
+  "handoff": {
+    "review_candidates": 0,
+    "rejected": 10,
+    "receipts": [
+      "22a00d6d9ef10fec0cfc8decedde4d88995c3c4f00c7c7a02f1f9c99dda27e73",
+      "5c3841f904ba8cd6291fd15a85d3ec3f8120bc62e04050de955834973fa9966d",
+      "fac5a798007acb267cb4d7c425b2706cbf457577e0559fa5b5830e18f3981233",
+      "ba859e346fb36b1952bc70c659a1faaeb0d4fb27694be2fe86620e540fcb79c1",
+      "f4d5747fc8f4d90e858404c21816e7ab03fe7957a96e90f1e4717fea94cad15f",
+      "bd1d445af76c99d155d3d48544813c53386c729f0f86fca63e935f35243216b7",
+      "9e68fddd70c24f4a0fccf6ecf08edb9e35934ae66a705d2c0022a139c9dc875a",
+      "e8507a25d873051adc3290e3f3089771e784be58dad8ae0eb27aaeb0ff7f3298",
+      "a819d60f0ed4ddade3f8f9657f74dc5ec40fcdeb51a31e62c002f81510b7ee16",
+      "5e79f3a8d3c3feec8d93f8e77652c9c7ab0f007da2e882e012fe2f861c207ee7"
+    ],
+    "deployment": "not_authorized"
+  },
+  "local_services": {
+    "ollama": {
+      "status": "unavailable",
+      "error": "<urlopen error [Errno 111] Connection refused>"
+    },
+    "qdrant": {
+      "status": "unavailable",
+      "error": "<urlopen error [Errno 111] Connection refused>"
+    },
+    "model": {
+      "name": "embeddinggemma",
+      "status": "unverified"
+    },
+    "ready": false
+  },
+  "scope": "computational experiments; no deployment, no physical validation"
+}
