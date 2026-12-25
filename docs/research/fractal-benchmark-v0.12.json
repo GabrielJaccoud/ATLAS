@@ -1,0 +1,2463 @@
+{
+  "version": "0.12.0",
+  "seed": 12250701,
+  "repeats": 4,
+  "sessions": 64,
+  "cycles": 5,
+  "test_per_cycle": 32,
+  "groups": {
+    "dyad": {
+      "config": {
+        "fractals": 1,
+        "topology": "flat",
+        "gate": true,
+        "cross": true,
+        "temporal": true,
+        "collective": true,
+        "detailed": false,
+        "focus": false
+      },
+      "metrics": {
+        "brier": 0.11957622371072704,
+        "accuracy": 0.816015625,
+        "ece": 0.13743653766430705,
+        "log_loss": 0.3666312279996922
+      },
+      "no_training_brier": 0.1355942215109861,
+      "transfer_brier": 0.09075104963473177,
+      "post_drift_brier": 0.1392801386303776,
+      "predictions": 10240,
+      "audit": {
+        "accepted_revisions": 1143,
+        "conflicting_lineages": 376,
+        "cross_fractal_messages": 17242,
+        "cross_messages": 19875,
+        "cycles": 320,
+        "duplicate_reports": 768,
+        "peer_messages": 17242,
+        "planning_evaluations": 122880,
+        "rejected_peer_estimates": 626,
+        "route_evaluations": 122880,
+        "test_probes": 40960,
+        "training_probes": 28672,
+        "verification_probes": 53760
+      },
+      "top_links": [
+        [
+          "A:01->A",
+          11429
+        ],
+        [
+          "A:01->B:01",
+          10905
+        ],
+        [
+          "A:01->B",
+          10824
+        ],
+        [
+          "B:01->B",
+          9656
+        ],
+        [
+          "B:01->A",
+          9051
+        ],
+        [
+          "B:01->A:01",
+          6337
+        ]
+      ],
+      "top_coalitions": [
+        [
+          "A:01|B:01",
+          9248
+        ]
+      ],
+      "wall_seconds": 1.9850844509978742,
+      "restore_checks": 320
+    },
+    "flat12": {
+      "config": {
+        "fractals": 12,
+        "topology": "flat",
+        "gate": true,
+        "cross": true,
+        "temporal": true,
+        "collective": true,
+        "detailed": false,
+        "focus": false
+      },
+      "metrics": {
+        "brier": 0.14604640064613675,
+        "accuracy": 0.7830078125,
+        "ece": 0.15384557712842342,
+        "log_loss": 0.45692119076235177
+      },
+      "no_training_brier": 0.15372182129620166,
+      "transfer_brier": 0.11179301327415649,
+      "post_drift_brier": 0.1766681742938209,
+      "predictions": 10240,
+      "audit": {
+        "accepted_revisions": 15403,
+        "conflicting_lineages": 1182,
+        "cross_fractal_messages": 12450,
+        "cross_messages": 18679,
+        "cycles": 320,
+        "duplicate_reports": 3072,
+        "peer_messages": 19413,
+        "planning_evaluations": 1474560,
+        "rejected_peer_estimates": 9279,
+        "route_evaluations": 1474560,
+        "test_probes": 40960,
+        "training_probes": 28672,
+        "verification_probes": 53760,
+        "rejected_duplicate_observations": 525
+      },
+      "top_links": [
+        [
+          "A:01->A",
+          3210
+        ],
+        [
+          "A:02->A",
+          2594
+        ],
+        [
+          "A:02->B",
+          2494
+        ],
+        [
+          "A:12->B",
+          1827
+        ],
+        [
+          "B:01->B",
+          1779
+        ],
+        [
+          "A:11->B",
+          1644
+        ],
+        [
+          "A:12->A",
+          1628
+        ],
+        [
+          "A:04->A",
+          1500
+        ],
+        [
+          "A:04->B",
+          1480
+        ],
+        [
+          "A:11->A",
+          1381
+        ],
+        [
+          "A:07->A",
+          1226
+        ],
+        [
+          "B:01->A",
+          1211
+        ],
+        [
+          "B:10->B",
+          1164
+        ],
+        [
+          "B:04->B",
+          1084
+        ],
+        [
+          "A:07->B",
+          1029
+        ],
+        [
+          "B:07->B",
+          972
+        ],
+        [
+          "B:10->A",
+          856
+        ],
+        [
+          "A:01->B",
+          847
+        ],
+        [
+          "B:04->A",
+          770
+        ],
+        [
+          "B:08->B",
+          738
+        ]
+      ],
+      "top_coalitions": [
+        [
+          "A:01|A:02",
+          784
+        ],
+        [
+          "A:01|B:01",
+          464
+        ],
+        [
+          "A:01|A:12",
+          462
+        ],
+        [
+          "A:06|B:01",
+          432
+        ],
+        [
+          "A:01|A:07",
+          432
+        ],
+        [
+          "A:01|A:11",
+          432
+        ],
+        [
+          "A:01|A:04",
+          429
+        ],
+        [
+          "A:04|A:11",
+          400
+        ],
+        [
+          "A:12|B:01",
+          336
+        ],
+        [
+          "A:11|B:10",
+          336
+        ],
+        [
+          "A:01|B:08",
+          272
+        ],
+        [
+          "A:12|B:03",
+          272
+        ]
+      ],
+      "wall_seconds": 5.625472315000934,
+      "restore_checks": 320
+    },
+    "hier12": {
+      "config": {
+        "fractals": 12,
+        "topology": "hierarchy",
+        "gate": true,
+        "cross": true,
+        "temporal": true,
+        "collective": true,
+        "detailed": false,
+        "focus": false
+      },
+      "metrics": {
+        "brier": 0.1454442832685802,
+        "accuracy": 0.7837890625,
+        "ece": 0.14950202991577313,
+        "log_loss": 0.4561158357118315
+      },
+      "no_training_brier": 0.15126129465634636,
+      "transfer_brier": 0.11179301327415649,
+      "post_drift_brier": 0.17668837978935537,
+      "predictions": 10240,
+      "audit": {
+        "accepted_revisions": 15403,
+        "conflicting_lineages": 1182,
+        "cross_fractal_messages": 12348,
+        "cross_messages": 18988,
+        "cycles": 320,
+        "duplicate_reports": 3072,
+        "peer_messages": 19158,
+        "planning_evaluations": 245760,
+        "rejected_peer_estimates": 9279,
+        "route_evaluations": 245760,
+        "test_probes": 40960,
+        "training_probes": 28672,
+        "verification_probes": 53760,
+        "rejected_duplicate_observations": 205
+      },
+      "top_links": [
+        [
+          "A:02->A",
+          2964
+        ],
+        [
+          "A:02->B",
+          2494
+        ],
+        [
+          "A:12->B",
+          1827
+        ],
+        [
+          "B:01->B",
+          1779
+        ],
+        [
+          "A:04->A",
+          1718
+        ],
+        [
+          "A:11->B",
+          1644
+        ],
+        [
+          "A:12->A",
+          1637
+        ],
+        [
+          "A:04->B",
+          1480
+        ],
+        [
+          "A:11->A",
+          1453
+        ],
+        [
+          "A:07->A",
+          1373
+        ],
+        [
+          "B:01->A",
+          1296
+        ],
+        [
+          "A:01->A",
+          1230
+        ],
+        [
+          "B:10->B",
+          1164
+        ],
+        [
+          "B:04->B",
+          1084
+        ],
+        [
+          "A:07->B",
+          1029
+        ],
+        [
+          "B:07->B",
+          972
+        ],
+        [
+          "A:06->A",
+          925
+        ],
+        [
+          "B:10->A",
+          905
+        ],
+        [
+          "A:01->B",
+          847
+        ],
+        [
+          "B:04->A",
+          819
+        ]
+      ],
+      "top_coalitions": [
+        [
+          "A:06|B:01",
+          464
+        ],
+        [
+          "A:04|A:11",
+          408
+        ],
+        [
+          "A:12|B:01",
+          336
+        ],
+        [
+          "A:11|B:10",
+          336
+        ],
+        [
+          "A:11|A:12",
+          296
+        ],
+        [
+          "A:12|B:03",
+          272
+        ],
+        [
+          "A:01|A:02",
+          264
+        ],
+        [
+          "A:04|B:10",
+          264
+        ],
+        [
+          "A:02|B:04",
+          264
+        ],
+        [
+          "A:02|A:12",
+          259
+        ],
+        [
+          "A:02|B:07",
+          254
+        ],
+        [
+          "A:02|B:06",
+          248
+        ]
+      ],
+      "wall_seconds": 4.442848715996206,
+      "restore_checks": 320
+    },
+    "ring12": {
+      "config": {
+        "fractals": 12,
+        "topology": "ring",
+        "gate": true,
+        "cross": true,
+        "temporal": true,
+        "collective": true,
+        "detailed": false,
+        "focus": false
+      },
+      "metrics": {
+        "brier": 0.14285715547807756,
+        "accuracy": 0.78798828125,
+        "ece": 0.15731655621445076,
+        "log_loss": 0.4386622451030738
+      },
+      "no_training_brier": 0.1472182376317164,
+      "transfer_brier": 0.1108495131759027,
+      "post_drift_brier": 0.1585623450113205,
+      "predictions": 10240,
+      "audit": {
+        "accepted_revisions": 15403,
+        "conflicting_lineages": 1182,
+        "cross_fractal_messages": 10558,
+        "cross_messages": 18405,
+        "cycles": 320,
+        "duplicate_reports": 3072,
+        "peer_messages": 17914,
+        "planning_evaluations": 368640,
+        "rejected_peer_estimates": 9279,
+        "route_evaluations": 368640,
+        "test_probes": 40960,
+        "training_probes": 28672,
+        "verification_probes": 53760,
+        "rejected_duplicate_observations": 349
+      },
+      "top_links": [
+        [
+          "A:04->A",
+          1876
+        ],
+        [
+          "A:02->B",
+          1737
+        ],
+        [
+          "A:12->A",
+          1629
+        ],
+        [
+          "A:08->A",
+          1363
+        ],
+        [
+          "A:02->A",
+          1309
+        ],
+        [
+          "A:01->A",
+          1266
+        ],
+        [
+          "A:07->B",
+          1265
+        ],
+        [
+          "A:04->B",
+          1230
+        ],
+        [
+          "A:01->B",
+          1228
+        ],
+        [
+          "B:05->B",
+          1160
+        ],
+        [
+          "B:11->B",
+          1106
+        ],
+        [
+          "B:10->B",
+          1104
+        ],
+        [
+          "A:07->A",
+          1097
+        ],
+        [
+          "B:07->B",
+          1097
+        ],
+        [
+          "A:12->B",
+          1038
+        ],
+        [
+          "B:04->B",
+          1022
+        ],
+        [
+          "A:09->B",
+          998
+        ],
+        [
+          "A:06->A",
+          965
+        ],
+        [
+          "A:11->A",
+          960
+        ],
+        [
+          "A:06->B",
+          941
+        ]
+      ],
+      "top_coalitions": [
+        [
+          "A:01|A:02",
+          617
+        ],
+        [
+          "A:01|A:12",
+          528
+        ],
+        [
+          "A:04|B:05",
+          453
+        ],
+        [
+          "A:12|B:01",
+          430
+        ],
+        [
+          "A:08|A:09",
+          412
+        ],
+        [
+          "A:01|B:01",
+          355
+        ],
+        [
+          "A:08|B:10",
+          350
+        ],
+        [
+          "A:04|B:04",
+          334
+        ],
+        [
+          "A:08|B:09",
+          323
+        ],
+        [
+          "A:08|A:10",
+          311
+        ],
+        [
+          "A:04|A:06",
+          295
+        ],
+        [
+          "A:04|A:05",
+          286
+        ]
+      ],
+      "wall_seconds": 4.169598395998946,
+      "restore_checks": 320
+    },
+    "isolated12": {
+      "config": {
+        "fractals": 12,
+        "topology": "adaptive",
+        "gate": true,
+        "cross": false,
+        "temporal": true,
+        "collective": true,
+        "detailed": false,
+        "focus": false
+      },
+      "metrics": {
+        "brier": 0.1581636711298242,
+        "accuracy": 0.76220703125,
+        "ece": 0.16591699464333057,
+        "log_loss": 0.4840818794521866
+      },
+      "no_training_brier": 0.15965802706587268,
+      "transfer_brier": 0.11658625630718474,
+      "post_drift_brier": 0.1788782676561018,
+      "predictions": 10240,
+      "audit": {
+        "accepted_revisions": 7757,
+        "conflicting_lineages": 1182,
+        "cross_fractal_messages": 0,
+        "cross_messages": 0,
+        "cycles": 320,
+        "duplicate_reports": 3072,
+        "peer_messages": 17636,
+        "planning_evaluations": 122880,
+        "route_evaluations": 122880,
+        "test_probes": 40960,
+        "training_probes": 28672,
+        "verification_probes": 53760,
+        "rejected_duplicate_observations": 189
+      },
+      "top_links": [
+        [
+          "A:02->A",
+          4024
+        ],
+        [
+          "B:04->B",
+          3200
+        ],
+        [
+          "B:01->B",
+          3082
+        ],
+        [
+          "B:07->B",
+          2651
+        ],
+        [
+          "A:11->A",
+          2390
+        ],
+        [
+          "B:05->B",
+          2243
+        ],
+        [
+          "A:04->A",
+          2203
+        ],
+        [
+          "A:03->A",
+          1978
+        ],
+        [
+          "A:12->A",
+          1966
+        ],
+        [
+          "A:07->A",
+          1936
+        ],
+        [
+          "B:09->B",
+          1834
+        ],
+        [
+          "B:03->B",
+          1770
+        ],
+        [
+          "B:10->B",
+          1755
+        ],
+        [
+          "A:01->A",
+          1415
+        ],
+        [
+          "B:11->B",
+          1321
+        ],
+        [
+          "A:10->A",
+          1239
+        ],
+        [
+          "A:06->A",
+          1124
+        ],
+        [
+          "B:06->B",
+          1024
+        ],
+        [
+          "A:09->A",
+          1020
+        ],
+        [
+          "B:08->B",
+          993
+        ]
+      ],
+      "top_coalitions": [
+        [
+          "B:01|B:05",
+          496
+        ],
+        [
+          "A:02|A:04",
+          487
+        ],
+        [
+          "B:04|B:09",
+          368
+        ],
+        [
+          "A:11|A:12",
+          346
+        ],
+        [
+          "A:02|A:10",
+          344
+        ],
+        [
+          "B:04|B:07",
+          320
+        ],
+        [
+          "A:04|A:11",
+          315
+        ],
+        [
+          "A:03|A:12",
+          283
+        ],
+        [
+          "A:02|A:12",
+          275
+        ],
+        [
+          "A:01|A:07",
+          253
+        ],
+        [
+          "A:02|A:08",
+          248
+        ],
+        [
+          "A:01|A:02",
+          232
+        ]
+      ],
+      "wall_seconds": 3.718879374999233,
+      "restore_checks": 320
+    },
+    "ungated12": {
+      "config": {
+        "fractals": 12,
+        "topology": "adaptive",
+        "gate": false,
+        "cross": true,
+        "temporal": true,
+        "collective": true,
+        "detailed": false,
+        "focus": false
+      },
+      "metrics": {
+        "brier": 0.1534825300495031,
+        "accuracy": 0.7806640625,
+        "ece": 0.16114048413010917,
+        "log_loss": 0.4854330514354135
+      },
+      "no_training_brier": 0.16296866892797013,
+      "transfer_brier": 0.11598685330274006,
+      "post_drift_brier": 0.2006138470446968,
+      "predictions": 10240,
+      "audit": {
+        "conflicting_lineages": 1182,
+        "cross_fractal_messages": 24021,
+        "cross_messages": 19602,
+        "cycles": 320,
+        "duplicate_reports": 3072,
+        "peer_messages": 26002,
+        "planning_evaluations": 245760,
+        "route_evaluations": 245760,
+        "test_probes": 40960,
+        "training_probes": 28672,
+        "verification_probes": 53760
+      },
+      "top_links": [
+        [
+          "A:02->B",
+          3570
+        ],
+        [
+          "A:02->A",
+          3525
+        ],
+        [
+          "B:01->B",
+          2832
+        ],
+        [
+          "B:01->A",
+          2435
+        ],
+        [
+          "B:10->B",
+          2050
+        ],
+        [
+          "B:10->A",
+          1517
+        ],
+        [
+          "B:08->B",
+          1492
+        ],
+        [
+          "B:08->A",
+          1456
+        ],
+        [
+          "A:04->A",
+          1392
+        ],
+        [
+          "A:02->B:01",
+          1352
+        ],
+        [
+          "A:01->A",
+          1341
+        ],
+        [
+          "A:12->B",
+          1209
+        ],
+        [
+          "A:07->A",
+          1162
+        ],
+        [
+          "B:07->B",
+          1073
+        ],
+        [
+          "B:01->A:02",
+          1071
+        ],
+        [
+          "A:04->B",
+          951
+        ],
+        [
+          "A:06->B:01",
+          942
+        ],
+        [
+          "A:12->A",
+          885
+        ],
+        [
+          "A:07->B",
+          873
+        ],
+        [
+          "B:07->A",
+          862
+        ]
+      ],
+      "top_coalitions": [
+        [
+          "A:02|B:01",
+          1286
+        ],
+        [
+          "A:06|B:01",
+          832
+        ],
+        [
+          "A:02|B:07",
+          683
+        ],
+        [
+          "A:02|B:10",
+          615
+        ],
+        [
+          "A:02|B:05",
+          612
+        ],
+        [
+          "A:07|B:10",
+          587
+        ],
+        [
+          "A:04|B:08",
+          517
+        ],
+        [
+          "A:04|B:10",
+          512
+        ],
+        [
+          "A:11|B:01",
+          445
+        ],
+        [
+          "A:01|B:01",
+          434
+        ],
+        [
+          "A:12|B:01",
+          431
+        ],
+        [
+          "A:08|B:08",
+          424
+        ]
+      ],
+      "wall_seconds": 4.53868856300187,
+      "restore_checks": 320
+    },
+    "full7": {
+      "config": {
+        "fractals": 7,
+        "topology": "adaptive",
+        "gate": true,
+        "cross": true,
+        "temporal": true,
+        "collective": true,
+        "detailed": false,
+        "focus": false
+      },
+      "metrics": {
+        "brier": 0.13269410098039944,
+        "accuracy": 0.8033203125,
+        "ece": 0.14865779559091985,
+        "log_loss": 0.4069069067999344
+      },
+      "no_training_brier": 0.14517912844123493,
+      "transfer_brier": 0.10705022534499091,
+      "post_drift_brier": 0.15759608921763787,
+      "predictions": 10240,
+      "audit": {
+        "accepted_revisions": 8233,
+        "conflicting_lineages": 930,
+        "cross_fractal_messages": 19779,
+        "cross_messages": 19541,
+        "cycles": 320,
+        "duplicate_reports": 2304,
+        "peer_messages": 23683,
+        "planning_evaluations": 245760,
+        "rejected_peer_estimates": 5604,
+        "route_evaluations": 245760,
+        "test_probes": 40960,
+        "training_probes": 28672,
+        "verification_probes": 53760,
+        "rejected_duplicate_observations": 236
+      },
+      "top_links": [
+        [
+          "A:01->A",
+          3485
+        ],
+        [
+          "A:02->B",
+          3120
+        ],
+        [
+          "A:02->A",
+          3040
+        ],
+        [
+          "B:06->B",
+          2485
+        ],
+        [
+          "B:01->B",
+          2432
+        ],
+        [
+          "A:01->B",
+          2340
+        ],
+        [
+          "A:07->B",
+          2277
+        ],
+        [
+          "B:01->A",
+          2271
+        ],
+        [
+          "B:06->A",
+          2164
+        ],
+        [
+          "A:07->A",
+          1979
+        ],
+        [
+          "B:04->B",
+          1666
+        ],
+        [
+          "B:05->A",
+          1613
+        ],
+        [
+          "B:05->B",
+          1533
+        ],
+        [
+          "B:04->A",
+          1360
+        ],
+        [
+          "A:01->B:01",
+          1158
+        ],
+        [
+          "B:03->B",
+          1108
+        ],
+        [
+          "B:03->A",
+          1088
+        ],
+        [
+          "B:06->A:07",
+          1002
+        ],
+        [
+          "B:07->B",
+          883
+        ],
+        [
+          "B:06->A:02",
+          882
+        ]
+      ],
+      "top_coalitions": [
+        [
+          "A:01|B:06",
+          1044
+        ],
+        [
+          "A:07|B:06",
+          1021
+        ],
+        [
+          "A:02|B:01",
+          1017
+        ],
+        [
+          "A:02|B:06",
+          1012
+        ],
+        [
+          "A:01|B:01",
+          1012
+        ],
+        [
+          "A:01|A:02",
+          884
+        ],
+        [
+          "A:02|B:04",
+          870
+        ],
+        [
+          "A:01|B:05",
+          716
+        ],
+        [
+          "A:07|B:01",
+          714
+        ],
+        [
+          "A:01|B:04",
+          691
+        ],
+        [
+          "A:01|A:07",
+          617
+        ],
+        [
+          "B:01|B:06",
+          551
+        ]
+      ],
+      "wall_seconds": 4.392659773996456,
+      "restore_checks": 320
+    },
+    "full12": {
+      "config": {
+        "fractals": 12,
+        "topology": "adaptive",
+        "gate": true,
+        "cross": true,
+        "temporal": true,
+        "collective": true,
+        "detailed": false,
+        "focus": false
+      },
+      "metrics": {
+        "brier": 0.1475258199872454,
+        "accuracy": 0.780078125,
+        "ece": 0.15387616924341369,
+        "log_loss": 0.46047807139356084
+      },
+      "no_training_brier": 0.15640671314066046,
+      "transfer_brier": 0.11352520781388596,
+      "post_drift_brier": 0.18199735001728795,
+      "predictions": 10240,
+      "audit": {
+        "accepted_revisions": 15403,
+        "conflicting_lineages": 1182,
+        "cross_fractal_messages": 21531,
+        "cross_messages": 19664,
+        "cycles": 320,
+        "duplicate_reports": 3072,
+        "peer_messages": 24252,
+        "planning_evaluations": 245760,
+        "rejected_peer_estimates": 9279,
+        "route_evaluations": 245760,
+        "test_probes": 40960,
+        "training_probes": 28672,
+        "verification_probes": 53760,
+        "rejected_duplicate_observations": 184
+      },
+      "top_links": [
+        [
+          "A:02->A",
+          2198
+        ],
+        [
+          "A:02->B",
+          2010
+        ],
+        [
+          "B:01->B",
+          1831
+        ],
+        [
+          "A:12->B",
+          1760
+        ],
+        [
+          "B:01->A",
+          1577
+        ],
+        [
+          "A:12->A",
+          1539
+        ],
+        [
+          "A:04->A",
+          1461
+        ],
+        [
+          "A:11->B",
+          1379
+        ],
+        [
+          "B:04->B",
+          1292
+        ],
+        [
+          "A:04->B",
+          1178
+        ],
+        [
+          "A:11->A",
+          1134
+        ],
+        [
+          "B:07->B",
+          1120
+        ],
+        [
+          "B:10->B",
+          1078
+        ],
+        [
+          "B:07->A",
+          1045
+        ],
+        [
+          "A:01->A",
+          1039
+        ],
+        [
+          "B:03->B",
+          993
+        ],
+        [
+          "B:04->A",
+          991
+        ],
+        [
+          "A:07->A",
+          966
+        ],
+        [
+          "B:10->A",
+          945
+        ],
+        [
+          "B:03->A",
+          934
+        ]
+      ],
+      "top_coalitions": [
+        [
+          "A:02|B:06",
+          558
+        ],
+        [
+          "A:12|B:04",
+          494
+        ],
+        [
+          "A:06|B:01",
+          493
+        ],
+        [
+          "A:04|B:01",
+          462
+        ],
+        [
+          "A:02|B:04",
+          457
+        ],
+        [
+          "A:11|B:10",
+          435
+        ],
+        [
+          "A:01|B:07",
+          390
+        ],
+        [
+          "A:12|B:03",
+          377
+        ],
+        [
+          "A:02|B:07",
+          377
+        ],
+        [
+          "A:08|B:01",
+          336
+        ],
+        [
+          "A:02|B:01",
+          321
+        ],
+        [
+          "A:11|B:01",
+          317
+        ]
+      ],
+      "wall_seconds": 5.645562499992138,
+      "restore_checks": 320
+    },
+    "full13": {
+      "config": {
+        "fractals": 13,
+        "topology": "adaptive",
+        "gate": true,
+        "cross": true,
+        "temporal": true,
+        "collective": true,
+        "detailed": false,
+        "focus": false
+      },
+      "metrics": {
+        "brier": 0.13867102625700758,
+        "accuracy": 0.79365234375,
+        "ece": 0.14932054509416146,
+        "log_loss": 0.4312692685360953
+      },
+      "no_training_brier": 0.15089594255511768,
+      "transfer_brier": 0.10017723417910035,
+      "post_drift_brier": 0.16992526807155925,
+      "predictions": 10240,
+      "audit": {
+        "accepted_revisions": 15862,
+        "conflicting_lineages": 1356,
+        "cross_fractal_messages": 22286,
+        "cross_messages": 19694,
+        "cycles": 320,
+        "duplicate_reports": 3840,
+        "peer_messages": 25316,
+        "planning_evaluations": 245760,
+        "rejected_peer_estimates": 9901,
+        "route_evaluations": 245760,
+        "test_probes": 40960,
+        "training_probes": 28672,
+        "verification_probes": 53760,
+        "rejected_duplicate_observations": 210
+      },
+      "top_links": [
+        [
+          "A:01->A",
+          1924
+        ],
+        [
+          "A:02->A",
+          1704
+        ],
+        [
+          "A:02->B",
+          1678
+        ],
+        [
+          "A:12->B",
+          1553
+        ],
+        [
+          "B:07->B",
+          1460
+        ],
+        [
+          "B:04->B",
+          1456
+        ],
+        [
+          "B:03->B",
+          1363
+        ],
+        [
+          "A:01->B",
+          1351
+        ],
+        [
+          "A:12->A",
+          1339
+        ],
+        [
+          "B:01->B",
+          1326
+        ],
+        [
+          "B:01->A",
+          1308
+        ],
+        [
+          "B:09->A",
+          1267
+        ],
+        [
+          "B:03->A",
+          1258
+        ],
+        [
+          "A:10->A",
+          1235
+        ],
+        [
+          "A:10->B",
+          1169
+        ],
+        [
+          "B:07->A",
+          1165
+        ],
+        [
+          "B:02->B",
+          1011
+        ],
+        [
+          "A:01->B:01",
+          998
+        ],
+        [
+          "A:03->B",
+          986
+        ],
+        [
+          "B:09->B",
+          948
+        ]
+      ],
+      "top_coalitions": [
+        [
+          "A:01|B:01",
+          763
+        ],
+        [
+          "A:12|B:09",
+          616
+        ],
+        [
+          "A:12|B:03",
+          590
+        ],
+        [
+          "A:02|B:07",
+          530
+        ],
+        [
+          "A:02|B:02",
+          422
+        ],
+        [
+          "A:01|B:07",
+          378
+        ],
+        [
+          "A:01|B:02",
+          342
+        ],
+        [
+          "B:02|B:07",
+          322
+        ],
+        [
+          "A:10|B:07",
+          279
+        ],
+        [
+          "A:08|A:12",
+          278
+        ],
+        [
+          "A:04|B:03",
+          277
+        ],
+        [
+          "A:01|B:04",
+          275
+        ]
+      ],
+      "wall_seconds": 5.963114847002089,
+      "restore_checks": 320
+    },
+    "full14": {
+      "config": {
+        "fractals": 14,
+        "topology": "adaptive",
+        "gate": true,
+        "cross": true,
+        "temporal": true,
+        "collective": true,
+        "detailed": false,
+        "focus": false
+      },
+      "metrics": {
+        "brier": 0.14350857177547313,
+        "accuracy": 0.78642578125,
+        "ece": 0.15292626318486427,
+        "log_loss": 0.44343406313132305
+      },
+      "no_training_brier": 0.15280583801277262,
+      "transfer_brier": 0.11638402638054884,
+      "post_drift_brier": 0.18504927485075076,
+      "predictions": 10240,
+      "audit": {
+        "accepted_revisions": 15141,
+        "conflicting_lineages": 1400,
+        "cross_fractal_messages": 21086,
+        "cross_messages": 19655,
+        "cycles": 320,
+        "duplicate_reports": 3840,
+        "peer_messages": 24819,
+        "planning_evaluations": 245760,
+        "rejected_peer_estimates": 10828,
+        "route_evaluations": 245760,
+        "test_probes": 40960,
+        "training_probes": 28672,
+        "verification_probes": 53760,
+        "rejected_duplicate_observations": 112
+      },
+      "top_links": [
+        [
+          "A:01->A",
+          3436
+        ],
+        [
+          "A:01->B",
+          2692
+        ],
+        [
+          "B:01->B",
+          2049
+        ],
+        [
+          "B:01->A",
+          1941
+        ],
+        [
+          "A:10->A",
+          1937
+        ],
+        [
+          "A:02->B",
+          1872
+        ],
+        [
+          "A:01->B:01",
+          1850
+        ],
+        [
+          "A:02->A",
+          1802
+        ],
+        [
+          "A:10->B",
+          1554
+        ],
+        [
+          "B:02->B",
+          1434
+        ],
+        [
+          "B:03->A",
+          1398
+        ],
+        [
+          "B:07->B",
+          1368
+        ],
+        [
+          "B:03->B",
+          1337
+        ],
+        [
+          "B:02->A",
+          1329
+        ],
+        [
+          "B:01->A:01",
+          1096
+        ],
+        [
+          "B:07->A",
+          1093
+        ],
+        [
+          "A:02->B:02",
+          764
+        ],
+        [
+          "A:06->B",
+          730
+        ],
+        [
+          "A:07->A",
+          726
+        ],
+        [
+          "A:05->B",
+          718
+        ]
+      ],
+      "top_coalitions": [
+        [
+          "A:01|B:01",
+          1472
+        ],
+        [
+          "A:02|B:02",
+          882
+        ],
+        [
+          "A:01|B:02",
+          655
+        ],
+        [
+          "A:02|B:03",
+          595
+        ],
+        [
+          "A:01|A:02",
+          547
+        ],
+        [
+          "A:02|A:10",
+          538
+        ],
+        [
+          "A:10|B:02",
+          482
+        ],
+        [
+          "A:12|B:03",
+          459
+        ],
+        [
+          "A:10|B:07",
+          459
+        ],
+        [
+          "A:10|B:01",
+          387
+        ],
+        [
+          "B:01|B:02",
+          365
+        ],
+        [
+          "A:01|B:06",
+          333
+        ]
+      ],
+      "wall_seconds": 6.184636247000526,
+      "restore_checks": 320
+    },
+    "focus12": {
+      "config": {
+        "fractals": 12,
+        "topology": "adaptive",
+        "gate": true,
+        "cross": true,
+        "temporal": true,
+        "collective": true,
+        "detailed": false,
+        "focus": true
+      },
+      "metrics": {
+        "brier": 0.12675143390070337,
+        "accuracy": 0.80625,
+        "ece": 0.14156501578716835,
+        "log_loss": 0.3891365189961993
+      },
+      "no_training_brier": 0.13658688189891027,
+      "transfer_brier": 0.09798927732718601,
+      "post_drift_brier": 0.16363584797383945,
+      "predictions": 10240,
+      "audit": {
+        "accepted_revisions": 20302,
+        "conflicting_lineages": 1448,
+        "cross_fractal_messages": 21015,
+        "cross_messages": 19875,
+        "cycles": 320,
+        "duplicate_reports": 3072,
+        "peer_messages": 22887,
+        "planning_evaluations": 245760,
+        "rejected_peer_estimates": 8953,
+        "route_evaluations": 245760,
+        "test_probes": 40960,
+        "training_probes": 28672,
+        "verification_probes": 53760,
+        "rejected_duplicate_observations": 72
+      },
+      "top_links": [
+        [
+          "B:01->B",
+          8360
+        ],
+        [
+          "B:01->A",
+          8002
+        ],
+        [
+          "A:01->B:01",
+          7730
+        ],
+        [
+          "A:01->A",
+          6742
+        ],
+        [
+          "A:01->B",
+          6028
+        ],
+        [
+          "B:01->A:01",
+          4441
+        ],
+        [
+          "A:05->B",
+          889
+        ],
+        [
+          "A:05->A",
+          824
+        ],
+        [
+          "A:03->B",
+          746
+        ],
+        [
+          "A:03->B:01",
+          614
+        ],
+        [
+          "A:03->A",
+          602
+        ],
+        [
+          "A:06->A",
+          601
+        ],
+        [
+          "B:01->A:03",
+          598
+        ],
+        [
+          "B:08->B",
+          541
+        ],
+        [
+          "A:06->B",
+          513
+        ],
+        [
+          "A:06->B:01",
+          482
+        ],
+        [
+          "B:12->A",
+          452
+        ],
+        [
+          "B:08->A",
+          415
+        ],
+        [
+          "B:12->B",
+          402
+        ],
+        [
+          "A:12->B",
+          398
+        ]
+      ],
+      "top_coalitions": [
+        [
+          "A:01|B:01",
+          6218
+        ],
+        [
+          "A:03|B:01",
+          804
+        ],
+        [
+          "A:06|B:01",
+          485
+        ],
+        [
+          "B:01|B:02",
+          429
+        ],
+        [
+          "A:05|B:01",
+          390
+        ],
+        [
+          "A:01|A:05",
+          348
+        ],
+        [
+          "A:08|B:01",
+          348
+        ],
+        [
+          "A:02|B:01",
+          340
+        ],
+        [
+          "A:12|B:01",
+          306
+        ],
+        [
+          "A:01|B:02",
+          286
+        ],
+        [
+          "A:01|B:12",
+          280
+        ],
+        [
+          "B:01|B:06",
+          268
+        ]
+      ],
+      "wall_seconds": 5.6510250549990815,
+      "restore_checks": 320
+    }
+  },
+  "conditions": {
+    "low/stable": {
+      "dyad": 0.04551386253362454,
+      "flat12": 0.08598366804998082,
+      "hier12": 0.08960952261618806,
+      "ring12": 0.08572615538220331,
+      "isolated12": 0.1021903903433991,
+      "ungated12": 0.09145275641285074,
+      "full7": 0.055251216302455795,
+      "full12": 0.09381038210691424,
+      "full13": 0.06453247422025953,
+      "full14": 0.07310638369331689,
+      "focus12": 0.05014501399117107
+    },
+    "low/drift": {
+      "dyad": 0.06047131060628575,
+      "flat12": 0.09660328436015513,
+      "hier12": 0.09483845068639438,
+      "ring12": 0.1012105648453395,
+      "isolated12": 0.10600142519787639,
+      "ungated12": 0.1275357346665572,
+      "full7": 0.0825916196631967,
+      "full12": 0.1077904279742661,
+      "full13": 0.0941689343988839,
+      "full14": 0.10041149270387882,
+      "focus12": 0.07810943682588244
+    },
+    "low/poison": {
+      "dyad": 0.04713307301908724,
+      "flat12": 0.09310505868217797,
+      "hier12": 0.09392814313829541,
+      "ring12": 0.09002643468035484,
+      "isolated12": 0.1021903903433991,
+      "ungated12": 0.09812722744433168,
+      "full7": 0.05247098244682318,
+      "full12": 0.09621149812412315,
+      "full13": 0.0716985332377925,
+      "full14": 0.07678580351761947,
+      "focus12": 0.049757119517105056
+    },
+    "low/echo": {
+      "dyad": 0.09696274176298492,
+      "flat12": 0.10454377303879993,
+      "hier12": 0.10026935162825211,
+      "ring12": 0.10531798593993824,
+      "isolated12": 0.17632785368972145,
+      "ungated12": 0.10093540153406089,
+      "full7": 0.1055036214953521,
+      "full12": 0.09769570229560687,
+      "full13": 0.10376081534522397,
+      "full14": 0.098301594015602,
+      "focus12": 0.09604964724178734
+    },
+    "medium/stable": {
+      "dyad": 0.11957804291432368,
+      "flat12": 0.15025187023413328,
+      "hier12": 0.14668569815570012,
+      "ring12": 0.14315124922236316,
+      "isolated12": 0.14722805653342333,
+      "ungated12": 0.16202549338830413,
+      "full7": 0.13865709205893506,
+      "full12": 0.1491486802369514,
+      "full13": 0.13089112724244598,
+      "full14": 0.13373400918115075,
+      "focus12": 0.12765724277571963
+    },
+    "medium/drift": {
+      "dyad": 0.12140216787696968,
+      "flat12": 0.1520851906402425,
+      "hier12": 0.1520067527296367,
+      "ring12": 0.14794337803064775,
+      "isolated12": 0.16489737799063553,
+      "ungated12": 0.1667544251458293,
+      "full7": 0.13714976086299757,
+      "full12": 0.15615349936903364,
+      "full13": 0.14931673294645728,
+      "full14": 0.14876118109624908,
+      "focus12": 0.13148242242446254
+    },
+    "medium/poison": {
+      "dyad": 0.11924855995540685,
+      "flat12": 0.15349168686534126,
+      "hier12": 0.1507727370245562,
+      "ring12": 0.14420039702904702,
+      "isolated12": 0.14722805653342333,
+      "ungated12": 0.15417860282008436,
+      "full7": 0.13714046305198205,
+      "full12": 0.14943085155399877,
+      "full13": 0.12933991436038497,
+      "full14": 0.1359276398733058,
+      "focus12": 0.1237991474182482
+    },
+    "medium/echo": {
+      "dyad": 0.14843899625841211,
+      "flat12": 0.1549180141372843,
+      "hier12": 0.15274829825275393,
+      "ring12": 0.1494844839835758,
+      "isolated12": 0.18925987320588264,
+      "ungated12": 0.15200989581540766,
+      "full7": 0.1570820283744774,
+      "full12": 0.14224482962643684,
+      "full13": 0.14780866741490603,
+      "full14": 0.15134397213658884,
+      "focus12": 0.14895171615540873
+    },
+    "high/stable": {
+      "dyad": 0.16754999848814112,
+      "flat12": 0.18675066180853467,
+      "hier12": 0.18542231100081036,
+      "ring12": 0.19127541825359623,
+      "isolated12": 0.1909625115696251,
+      "ungated12": 0.2080227780762686,
+      "full7": 0.18191002906402584,
+      "full12": 0.18667006170081182,
+      "full13": 0.1865822783071552,
+      "full14": 0.1969255033418129,
+      "focus12": 0.18295529294098367
+    },
+    "high/drift": {
+      "dyad": 0.16848841331306852,
+      "flat12": 0.18958541115736013,
+      "hier12": 0.18895195726210443,
+      "ring12": 0.19162398975633027,
+      "isolated12": 0.1926949962942466,
+      "ungated12": 0.2043476844338821,
+      "full7": 0.17898185984955586,
+      "full12": 0.1927952847880294,
+      "full13": 0.19294391169928868,
+      "full14": 0.2041925378471165,
+      "focus12": 0.1859849939670324
+    },
+    "high/poison": {
+      "dyad": 0.16759388553481486,
+      "flat12": 0.18727428651198139,
+      "hier12": 0.1870142041408395,
+      "ring12": 0.18704750644639212,
+      "isolated12": 0.1909625115696251,
+      "ungated12": 0.20687812398166464,
+      "full7": 0.17928161126008757,
+      "full12": 0.18657971252009453,
+      "full13": 0.18424530491222538,
+      "full14": 0.19196597875142143,
+      "focus12": 0.18591577557798966
+    },
+    "high/echo": {
+      "dyad": 0.1855654650327403,
+      "flat12": 0.18721048274473437,
+      "hier12": 0.18788299516454898,
+      "ring12": 0.18678937125993417,
+      "isolated12": 0.20998751449154582,
+      "ungated12": 0.19386225967358112,
+      "full7": 0.1840180319878048,
+      "full12": 0.19116278629595213,
+      "full13": 0.20537042810752765,
+      "full14": 0.19955999856233722,
+      "focus12": 0.18229030096587734
+    },
+    "ramp/stable": {
+      "dyad": 0.10179627513609815,
+      "flat12": 0.13598182816125584,
+      "hier12": 0.13856727098926108,
+      "ring12": 0.13659125146925122,
+      "isolated12": 0.13289721146666222,
+      "ungated12": 0.13449613269148267,
+      "full7": 0.1266664595626489,
+      "full12": 0.14460519004127817,
+      "full13": 0.13180625075948316,
+      "full14": 0.14139609801540395,
+      "focus12": 0.10976771849081791
+    },
+    "ramp/drift": {
+      "dyad": 0.11165386815500282,
+      "flat12": 0.16743167858380745,
+      "hier12": 0.16760056822597288,
+      "ring12": 0.1430355001602042,
+      "isolated12": 0.15135742936056082,
+      "ungated12": 0.1617995071776472,
+      "full7": 0.12264674221645012,
+      "full12": 0.17356165211255936,
+      "full13": 0.13863946980058847,
+      "full14": 0.1581375896636245,
+      "focus12": 0.12058520838121392
+    },
+    "ramp/poison": {
+      "dyad": 0.10031423005207096,
+      "flat12": 0.13397697756548146,
+      "hier12": 0.13500555622081803,
+      "ring12": 0.13629858491145508,
+      "isolated12": 0.13289721146666222,
+      "ungated12": 0.1356286463895212,
+      "full7": 0.12536724432389174,
+      "full12": 0.13953261543395537,
+      "full13": 0.1311185327645711,
+      "full14": 0.13756618967106057,
+      "focus12": 0.10938810718689489
+    },
+    "ramp/echo": {
+      "dyad": 0.15150868873260112,
+      "flat12": 0.15754853779691758,
+      "hier12": 0.15580471506115096,
+      "ring12": 0.1459922162786081,
+      "isolated12": 0.1935359280204988,
+      "ungated12": 0.15766581114057593,
+      "full7": 0.15838685316570608,
+      "full12": 0.1530199456159144,
+      "full13": 0.15651304459492765,
+      "full14": 0.14802117633708142,
+      "focus12": 0.1451837985506589
+    }
+  },
+  "comparisons": {
+    "dyad->full12": {
+      "brier_gain": -0.027949596276518343,
+      "relative_reduction": -0.2337387434489706,
+      "seed_cluster_ci95": [
+        -0.04878983466855133,
+        -0.013951010467560601
+      ],
+      "cluster_differences": [
+        -0.011433522722902906,
+        -0.05814897499628427,
+        -0.02071241368535251,
+        -0.021503473701533687
+      ]
+    },
+    "flat12->full12": {
+      "brier_gain": -0.00147941934110863,
+      "relative_reduction": -0.010129789810384923,
+      "seed_cluster_ci95": [
+        -0.00828310271142868,
+        0.00532426402921142
+      ],
+      "cluster_differences": [
+        -0.005869629518691494,
+        -0.010696575904165867,
+        0.0017902935386510943,
+        0.008858234519771746
+      ]
+    },
+    "hier12->full12": {
+      "brier_gain": -0.0020815367186651917,
+      "relative_reduction": -0.014311574658602335,
+      "seed_cluster_ci95": [
+        -0.00850763729334228,
+        0.004855232246921637
+      ],
+      "cluster_differences": [
+        -0.003348970344604324,
+        -0.010731703099607859,
+        -0.0018354398745455414,
+        0.007589966444096957
+      ]
+    },
+    "ring12->full12": {
+      "brier_gain": -0.004668664509167829,
+      "relative_reduction": -0.03268064867695247,
+      "seed_cluster_ci95": [
+        -0.012547261752405885,
+        0.0031028744148394044
+      ],
+      "cluster_differences": [
+        -0.007646267561107867,
+        -0.017234139305242258,
+        0.001513370906103234,
+        0.004692377923575575
+      ]
+    },
+    "isolated12->full12": {
+      "brier_gain": 0.010637851142578834,
+      "relative_reduction": 0.06725849916474848,
+      "seed_cluster_ci95": [
+        -0.0011617951296168522,
+        0.02243749741477452
+      ],
+      "cluster_differences": [
+        0.023507347220245556,
+        -0.002754597823230509,
+        0.00043100756399680473,
+        0.021367647609303486
+      ]
+    },
+    "ungated12->full12": {
+      "brier_gain": 0.00595671006225771,
+      "relative_reduction": 0.0388103457790048,
+      "seed_cluster_ci95": [
+        -0.0015316406509876257,
+        0.01489685783472574
+      ],
+      "cluster_differences": [
+        0.004951162864708286,
+        -0.0036925751562195963,
+        0.018509589399180404,
+        0.004058663141361746
+      ]
+    },
+    "full7->full12": {
+      "brier_gain": -0.014831719006845958,
+      "relative_reduction": -0.11177376309318217,
+      "seed_cluster_ci95": [
+        -0.021850383254486468,
+        -0.007813054759205448
+      ],
+      "cluster_differences": [
+        -0.011521696998539332,
+        -0.0219145834283887,
+        -0.004104412519871564,
+        -0.021786183080584234
+      ]
+    },
+    "full13->full12": {
+      "brier_gain": -0.0088547937302378,
+      "relative_reduction": -0.0638546780048102,
+      "seed_cluster_ci95": [
+        -0.025279480367598306,
+        0.007569892907122705
+      ],
+      "cluster_differences": [
+        0.00828342198742954,
+        -0.03336037690431545,
+        -0.01719858383088116,
+        0.00685636382681587
+      ]
+    },
+    "full14->full12": {
+      "brier_gain": -0.004017248211772247,
+      "relative_reduction": -0.027993088928913928,
+      "seed_cluster_ci95": [
+        -0.030069233407070656,
+        0.018185933403934602
+      ],
+      "cluster_differences": [
+        -0.0010156121222855141,
+        -0.04031855216206892,
+        0.024586448579341308,
+        0.0006787228579241411
+      ]
+    },
+    "full12->focus12": {
+      "brier_gain": 0.02077438608654203,
+      "relative_reduction": 0.1408186450909957,
+      "seed_cluster_ci95": [
+        0.002573090377179555,
+        0.04517025161036979
+      ],
+      "cluster_differences": [
+        0.014421035641413532,
+        0.05541999026668855,
+        -0.0014820784646739082,
+        0.014738596902739945
+      ]
+    },
+    "dyad->focus12": {
+      "brier_gain": -0.007175210189976314,
+      "relative_reduction": -0.060005325200219,
+      "seed_cluster_ci95": [
+        -0.017328115294918744,
+        0.0005494154891845342
+      ],
+      "cluster_differences": [
+        0.0029875129185106264,
+        -0.002728984729595721,
+        -0.022194492150026418,
+        -0.0067648767987937425
+      ]
+    }
+  },
+  "timeline": {
+    "dyad": [
+      {
+        "cycle": 0,
+        "brier": 0.09635110507353621,
+        "drift_brier": 0.09129848072586728
+      },
+      {
+        "cycle": 1,
+        "brier": 0.11159294286679632,
+        "drift_brier": 0.09672878580427097
+      },
+      {
+        "cycle": 2,
+        "brier": 0.11637497210544981,
+        "drift_brier": 0.11093215614826496
+      },
+      {
+        "cycle": 3,
+        "brier": 0.11874862759133045,
+        "drift_brier": 0.12817439508170303
+      },
+      {
+        "cycle": 4,
+        "brier": 0.15481347091652242,
+        "drift_brier": 0.1503858821790522
+      }
+    ],
+    "flat12": [
+      {
+        "cycle": 0,
+        "brier": 0.144222089933147,
+        "drift_brier": 0.14803543869916133
+      },
+      {
+        "cycle": 1,
+        "brier": 0.12764292416482,
+        "drift_brier": 0.11609056053121966
+      },
+      {
+        "cycle": 2,
+        "brier": 0.1447753133359669,
+        "drift_brier": 0.13966960810893378
+      },
+      {
+        "cycle": 3,
+        "brier": 0.15092334654031342,
+        "drift_brier": 0.18991386555648923
+      },
+      {
+        "cycle": 4,
+        "brier": 0.1626683292564364,
+        "drift_brier": 0.16342248303115253
+      }
+    ],
+    "hier12": [
+      {
+        "cycle": 0,
+        "brier": 0.1456952584587526,
+        "drift_brier": 0.15028294921979454
+      },
+      {
+        "cycle": 1,
+        "brier": 0.12701512851270902,
+        "drift_brier": 0.11647304966821437
+      },
+      {
+        "cycle": 2,
+        "brier": 0.13932805464410034,
+        "drift_brier": 0.13411440266341587
+      },
+      {
+        "cycle": 3,
+        "brier": 0.15198844005874665,
+        "drift_brier": 0.19083286161097718
+      },
+      {
+        "cycle": 4,
+        "brier": 0.16319453466859238,
+        "drift_brier": 0.16254389796773352
+      }
+    ],
+    "ring12": [
+      {
+        "cycle": 0,
+        "brier": 0.12760052290436968,
+        "drift_brier": 0.1290823083170737
+      },
+      {
+        "cycle": 1,
+        "brier": 0.14878506792709453,
+        "drift_brier": 0.1464438171773753
+      },
+      {
+        "cycle": 2,
+        "brier": 0.13805817020922911,
+        "drift_brier": 0.1371159754735621
+      },
+      {
+        "cycle": 3,
+        "brier": 0.14346371129549076,
+        "drift_brier": 0.15592092638348293
+      },
+      {
+        "cycle": 4,
+        "brier": 0.1563783050542037,
+        "drift_brier": 0.16120376363915806
+      }
+    ],
+    "isolated12": [
+      {
+        "cycle": 0,
+        "brier": 0.15278133740303199,
+        "drift_brier": 0.14900318377131555
+      },
+      {
+        "cycle": 1,
+        "brier": 0.15120781030345112,
+        "drift_brier": 0.1308914279603844
+      },
+      {
+        "cycle": 2,
+        "brier": 0.14223210713012707,
+        "drift_brier": 0.13103788901024568
+      },
+      {
+        "cycle": 3,
+        "brier": 0.16751315381089266,
+        "drift_brier": 0.1784422131275693
+      },
+      {
+        "cycle": 4,
+        "brier": 0.17708394700161825,
+        "drift_brier": 0.17931432218463425
+      }
+    ],
+    "ungated12": [
+      {
+        "cycle": 0,
+        "brier": 0.13108398866494175,
+        "drift_brier": 0.13574129121096695
+      },
+      {
+        "cycle": 1,
+        "brier": 0.15064029778020815,
+        "drift_brier": 0.15312269074641177
+      },
+      {
+        "cycle": 2,
+        "brier": 0.14082243281966794,
+        "drift_brier": 0.13545501323312242
+      },
+      {
+        "cycle": 3,
+        "brier": 0.1597510259464253,
+        "drift_brier": 0.19047043752420817
+      },
+      {
+        "cycle": 4,
+        "brier": 0.18511490503627231,
+        "drift_brier": 0.21075725656518546
+      }
+    ],
+    "full7": [
+      {
+        "cycle": 0,
+        "brier": 0.10235043135894914,
+        "drift_brier": 0.09910941388040127
+      },
+      {
+        "cycle": 1,
+        "brier": 0.12115739017615312,
+        "drift_brier": 0.10665196285716894
+      },
+      {
+        "cycle": 2,
+        "brier": 0.13392799673608768,
+        "drift_brier": 0.13075892306740436
+      },
+      {
+        "cycle": 3,
+        "brier": 0.14960442648442504,
+        "drift_brier": 0.15850456722032527
+      },
+      {
+        "cycle": 4,
+        "brier": 0.15643026014638217,
+        "drift_brier": 0.15668761121495048
+      }
+    ],
+    "full12": [
+      {
+        "cycle": 0,
+        "brier": 0.14620798046584293,
+        "drift_brier": 0.155168935147606
+      },
+      {
+        "cycle": 1,
+        "brier": 0.12868573644409,
+        "drift_brier": 0.11955080412055077
+      },
+      {
+        "cycle": 2,
+        "brier": 0.1488022414526455,
+        "drift_brier": 0.14916164100212795
+      },
+      {
+        "cycle": 3,
+        "brier": 0.14992195674497308,
+        "drift_brier": 0.19369268316562033
+      },
+      {
+        "cycle": 4,
+        "brier": 0.16401118482867538,
+        "drift_brier": 0.1703020168689556
+      }
+    ],
+    "full13": [
+      {
+        "cycle": 0,
+        "brier": 0.1070101369329816,
+        "drift_brier": 0.10213572653581474
+      },
+      {
+        "cycle": 1,
+        "brier": 0.14738617301836038,
+        "drift_brier": 0.14532321566891795
+      },
+      {
+        "cycle": 2,
+        "brier": 0.13902433185554247,
+        "drift_brier": 0.13152683270867171
+      },
+      {
+        "cycle": 3,
+        "brier": 0.1371669362234606,
+        "drift_brier": 0.15159398339671817
+      },
+      {
+        "cycle": 4,
+        "brier": 0.1627675532546929,
+        "drift_brier": 0.18825655274640035
+      }
+    ],
+    "full14": [
+      {
+        "cycle": 0,
+        "brier": 0.1245004161083115,
+        "drift_brier": 0.12686954534056585
+      },
+      {
+        "cycle": 1,
+        "brier": 0.1426371453697259,
+        "drift_brier": 0.1347275605433596
+      },
+      {
+        "cycle": 2,
+        "brier": 0.12997403520493456,
+        "drift_brier": 0.1326828460531592
+      },
+      {
+        "cycle": 3,
+        "brier": 0.14479362137378307,
+        "drift_brier": 0.15932384405341832
+      },
+      {
+        "cycle": 4,
+        "brier": 0.17563764082061065,
+        "drift_brier": 0.21077470564808323
+      }
+    ],
+    "focus12": [
+      {
+        "cycle": 0,
+        "brier": 0.10655224445170214,
+        "drift_brier": 0.10181331091502052
+      },
+      {
+        "cycle": 1,
+        "brier": 0.11689879174741716,
+        "drift_brier": 0.10292413873406533
+      },
+      {
+        "cycle": 2,
+        "brier": 0.11938781319426436,
+        "drift_brier": 0.11319343140147435
+      },
+      {
+        "cycle": 3,
+        "brier": 0.13713236950657695,
+        "drift_brier": 0.16327725013049424
+      },
+      {
+        "cycle": 4,
+        "brier": 0.15378595060355618,
+        "drift_brier": 0.1639944458171847
+      }
+    ]
+  },
+  "external_validation": false
+}

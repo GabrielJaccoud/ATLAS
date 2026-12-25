@@ -1,0 +1,241 @@
+{
+  "first": {
+    "parent": {
+      "completed": 1,
+      "rounds": 5,
+      "state_hash": "693d2b7efce9f8c2af68e102920f26d5483b33c2bf38a82bb54e23945fb92568",
+      "private_counts": {
+        "A": 3,
+        "B": 3
+      },
+      "shared_count": 54,
+      "full": true
+    },
+    "fractals": {
+      "version": "0.12.0",
+      "config": {
+        "fractals": 12,
+        "topology": "adaptive",
+        "gate": true,
+        "cross": true,
+        "temporal": true,
+        "collective": true,
+        "detailed": true,
+        "focus": true
+      },
+      "cycle": 0,
+      "fractals": 24,
+      "layers": 312,
+      "electrical_networks": 24,
+      "substates": 15288,
+      "decisions": 32,
+      "audit": {
+        "duplicate_reports": 0,
+        "conflicting_lineages": 0,
+        "accepted_revisions": 46,
+        "rejected_peer_estimates": 25,
+        "training_probes": 168,
+        "verification_probes": 168,
+        "cycles": 1,
+        "route_evaluations": 768,
+        "planning_evaluations": 768,
+        "cross_messages": 66,
+        "peer_messages": 66,
+        "cross_fractal_messages": 66,
+        "test_probes": 128
+      },
+      "top_coalitions": [
+        [
+          "A:01|B:01",
+          32
+        ]
+      ],
+      "sample_fractal": {
+        "identity": "A:01",
+        "bodies": {
+          "monada": 0.8772686709112485,
+          "celeste": 0.9742192346163555,
+          "atmico": 0.9523805293330487,
+          "co_criador": 0.9763824470622904,
+          "budico": 0.9027725372866549,
+          "transcendental": 0.4740946323131365,
+          "mental_superior": 0.651908820770876,
+          "integrativo": 0.7178190056780572,
+          "mental_inferior": 0.6949015263354251,
+          "emocional": 0.3101646355294994,
+          "sutil": 0.5965484901688228,
+          "astral": 0.42983148016014133,
+          "fisico": 0.5195755919212943
+        },
+        "rays": {
+          "direcao": 0.9523805293330487,
+          "sabedoria": 0.651908820770876,
+          "cooperacao": 0.9763824470622904,
+          "equilibrio": 0.6898353644705006,
+          "verificacao": 0.6949015263354251,
+          "servico": 0.9027725372866549,
+          "adaptacao": 0.4740946323131365,
+          "comunicacao": 0.9742192346163555,
+          "harmonia": 0.9027725372866549,
+          "integracao": 0.7178190056780572,
+          "antecipacao": 0.42983148016014133,
+          "unidade": 0.8772686709112485
+        },
+        "centers": {
+          "raiz": 0.5195755919212943,
+          "sacral": 0.9763824470622904,
+          "plexo": 0.3101646355294994,
+          "cardiaco": 0.9027725372866549,
+          "laringe": 0.9742192346163555,
+          "ajna_inferior": 0.6949015263354251,
+          "ajna_superior": 0.651908820770876,
+          "coronario": 0.7178190056780572,
+          "alta_coroa": 0.4740946323131365,
+          "estrela_alma": 0.9523805293330487,
+          "estrela_monada": 0.8772686709112485,
+          "estrela_terra": 0.5195755919212943,
+          "maos": 0.9763824470622904,
+          "pes": 0.5965484901688228,
+          "umbigo": 0.7178190056780572,
+          "timo": 0.9027725372866549,
+          "juntas": 0.6982975078528346,
+          "boca_estomago": 0.42983148016014133,
+          "escapulas": 0.9742192346163555,
+          "nuca": 0.9742192346163555,
+          "causa": 0.6949015263354251,
+          "portal_estelar": 0.4740946323131365,
+          "cosmico": 0.8772686709112485,
+          "joelhos": 0.5195755919212943,
+          "coracao_estelar": 0.9027725372866549
+        }
+      },
+      "state_hash": "e8ce9a3978fe01c2a1933ac75feb8727e836b6f5c759761d9d1b80ad585bca7b"
+    },
+    "inherited_shared_records": 4,
+    "parent_public_feedback": 48,
+    "parent_full": true,
+    "parent_weights_changed_by_children": false,
+    "same_physical_system": false
+  },
+  "second": {
+    "parent": {
+      "completed": 2,
+      "rounds": 5,
+      "state_hash": "13c96eb746c46d36860b6ffd08ad8a94f66c826a8140f0bc1f447a0783cd1458",
+      "private_counts": {
+        "A": 6,
+        "B": 6
+      },
+      "shared_count": 108,
+      "full": true
+    },
+    "fractals": {
+      "version": "0.12.0",
+      "config": {
+        "fractals": 12,
+        "topology": "adaptive",
+        "gate": true,
+        "cross": true,
+        "temporal": true,
+        "collective": true,
+        "detailed": true,
+        "focus": true
+      },
+      "cycle": 1,
+      "fractals": 24,
+      "layers": 312,
+      "electrical_networks": 24,
+      "substates": 15288,
+      "decisions": 64,
+      "audit": {
+        "accepted_revisions": 116,
+        "conflicting_lineages": 0,
+        "cross_fractal_messages": 132,
+        "cross_messages": 129,
+        "cycles": 2,
+        "duplicate_reports": 0,
+        "peer_messages": 132,
+        "planning_evaluations": 1536,
+        "rejected_peer_estimates": 49,
+        "route_evaluations": 1536,
+        "test_probes": 256,
+        "training_probes": 280,
+        "verification_probes": 336
+      },
+      "top_coalitions": [
+        [
+          "A:01|B:01",
+          64
+        ]
+      ],
+      "sample_fractal": {
+        "identity": "A:01",
+        "bodies": {
+          "monada": 0.90822709317232,
+          "celeste": 0.9694210228834965,
+          "atmico": 0.9036665269072154,
+          "co_criador": 0.9708392951310506,
+          "budico": 0.9145140744008413,
+          "transcendental": 0.6655911152126448,
+          "mental_superior": 0.45114483744921724,
+          "integrativo": 0.6007389513293031,
+          "mental_inferior": 0.7006790882654207,
+          "emocional": 0.4370111438172346,
+          "sutil": 0.6353536769679928,
+          "astral": 0.55103373935839,
+          "fisico": 0.7148994209236113
+        },
+        "rays": {
+          "direcao": 0.9036665269072154,
+          "sabedoria": 0.45114483744921724,
+          "cooperacao": 0.9708392951310506,
+          "equilibrio": 0.5629888561827654,
+          "verificacao": 0.7006790882654207,
+          "servico": 0.9145140744008413,
+          "adaptacao": 0.6655911152126448,
+          "comunicacao": 0.9694210228834965,
+          "harmonia": 0.9145140744008413,
+          "integracao": 0.6007389513293031,
+          "antecipacao": 0.55103373935839,
+          "unidade": 0.90822709317232
+        },
+        "centers": {
+          "raiz": 0.7148994209236113,
+          "sacral": 0.9708392951310506,
+          "plexo": 0.4370111438172346,
+          "cardiaco": 0.9145140744008413,
+          "laringe": 0.9694210228834965,
+          "ajna_inferior": 0.7006790882654207,
+          "ajna_superior": 0.45114483744921724,
+          "coronario": 0.6007389513293031,
+          "alta_coroa": 0.6655911152126448,
+          "estrela_alma": 0.9036665269072154,
+          "estrela_monada": 0.90822709317232,
+          "estrela_terra": 0.7148994209236113,
+          "maos": 0.9708392951310506,
+          "pes": 0.6353536769679928,
+          "umbigo": 0.6007389513293031,
+          "timo": 0.9145140744008413,
+          "juntas": 0.7248553835245183,
+          "boca_estomago": 0.55103373935839,
+          "escapulas": 0.9694210228834965,
+          "nuca": 0.9694210228834965,
+          "causa": 0.7006790882654207,
+          "portal_estelar": 0.6655911152126448,
+          "cosmico": 0.90822709317232,
+          "joelhos": 0.7148994209236113,
+          "coracao_estelar": 0.9145140744008413
+        }
+      },
+      "state_hash": "65f93698e2d968a4f69b7d939a1027aec2943c74e746c5a4d4c5f3f5c49771f2"
+    },
+    "inherited_shared_records": 8,
+    "parent_public_feedback": 96,
+    "parent_full": true,
+    "parent_weights_changed_by_children": false,
+    "same_physical_system": false
+  },
+  "uninterrupted_state_hash": "65f93698e2d968a4f69b7d939a1027aec2943c74e746c5a4d4c5f3f5c49771f2",
+  "exact_fractal_resume": true,
+  "exact_parent_resume": true
+}
