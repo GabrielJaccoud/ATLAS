@@ -1,0 +1,7 @@
+# ATLAS — Vigilância Crítica
+
+25/12/2026 10:42:20 UTC — pesquisa civil
+
+Triagem de DARPA e neurotecnologia. Altered B: evento oficial 16/12 e solicitação de pesquisa, não capacidade demonstrada: https://www.darpa.mil/events/2026/proposers-day-altered-b . Revisão de 22/12 sobre interfaces cerebrais de linguagem, DOI 10.1088/1741-2552/aec8af: decodificação articulatória mais madura que semântica; revisão, não novo ensaio. https://iopscience.iop.org/article/10.1088/1741-2552/aec8af/meta . KAIST anunciou 24/12 ponte neural experimental; artigo primário e preparação biológica não verificados: https://www.kaist.ac.kr/newsen/html/news/?GotoPage=0&list_e_date=&list_s_date=&skey=keyword&sval=brain . RIA: avaliar transferência semântica em tarefas inéditas contra baseline de compartilhamento integral, com controle de recursos e dependência, métricas de precisão, retenção e custo; H0 sem ganho; rollback retorno ao baseline; proposta não testada, compatibilidade pendente. Sem alerta confirmado na cobertura parcial; deduplicação global pendente, nenhum achado promovido. Programa Anímico-Parapsicológico sem alteração. ARQUIVO.md consultado, caminhos novos verificados ausentes. Ingestão pausada; sem backend. Encaminhamento e recuperação histórica pendentes.
+
+Glossário: altermagnetismo = ordem magnética distinta; interface cérebro-computador = sistema de comunicação por sinais neurais; baseline = referência comparativa; H0 = hipótese nula.
