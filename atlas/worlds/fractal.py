@@ -300,7 +300,7 @@ class Network:
         for a in range(2):
             who="AB"[a]
             for f in range(2):
-                def quality(n):
+                def quality(n, f=f, who=who):
                     support=sum(row[3] for row in self.nodes[n].history if row[1]==f)
                     return abs(self.received[who][n][f]-.5)*math.sqrt(support/(support+8))
                 candidates=[n for n in self.nodes if identity(n)==a]
@@ -354,7 +354,7 @@ class Network:
                     if self.config.temporal:
                         options["recent"] = recent
                     v = checks[(n,f)]
-                    def loss(rate):
+                    def loss(rate, v=v):
                         return mean((posterior(.5,b,rate)-y)**2 for b,y in v)
                     if self.config.gate and v:
                         selected, name, scores = verified_choice(options, loss, "retained", MARGIN)
@@ -504,8 +504,8 @@ class Network:
                 "audit":dict(self.audit),
                 "top_coalitions":self.coalitions.most_common(12),
                 "sample_fractal":{"identity":next(iter(self.nodes)),
-                                  "bodies":dict(zip(BODIES,next(iter(self.nodes.values())).state)),
-                                  "rays":dict(zip(RAYS,next(iter(self.nodes.values())).rays)),
+                                  "bodies":dict(zip(BODIES,next(iter(self.nodes.values())).state,strict=True)),
+                                  "rays":dict(zip(RAYS,next(iter(self.nodes.values())).rays,strict=True)),
                                   "centers":next(iter(self.nodes.values())).centers()},
                 "state_hash":hash_obj(self.snapshot())}
 

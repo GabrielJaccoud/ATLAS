@@ -1,0 +1,2481 @@
+{
+  "version": "0.13.0",
+  "seed": 132501,
+  "clusters": 3,
+  "sessions": 18,
+  "steps": 6,
+  "cases_per_step": 26,
+  "groups": {
+    "uniform": {
+      "policy": {
+        "diverse": false,
+        "coalition": true,
+        "homeostasis": true,
+        "ascent": true,
+        "multiscale": true,
+        "cocreate": true,
+        "channel": "direct",
+        "detailed": false
+      },
+      "metrics": {
+        "brier": 0.14764844540250838,
+        "accuracy": 0.7688746438746439,
+        "ece": 0.16420961267063658,
+        "log_loss": 0.4381141104092914
+      },
+      "transfer_brier": 0.14290614463379217,
+      "retention_brier": 0.16143452519798784,
+      "post_shift_brier": 0.15648937503247012,
+      "predictions": 2808,
+      "audit": {
+        "ascending_updates": 49710,
+        "channel_direct": 16848,
+        "checksum_reject": 0,
+        "counterfactuals": 16848,
+        "cross_delivered": 6914,
+        "decisions": 2808,
+        "duplicate_reports": 7776,
+        "multi_agent_decisions": 2791,
+        "packet_attempt": 16848,
+        "packet_delay_ticks": 16848,
+        "packet_delivered": 16848,
+        "plan_candidates": 808704,
+        "probe": 16848,
+        "quarantined_lineages": 3888,
+        "stress_after_milli": 1208079,
+        "stress_before_milli": 1219683,
+        "stress_samples": 2592,
+        "train": 248832,
+        "verify": 2239488,
+        "support_events": 261
+      },
+      "delivery": 1.0,
+      "mean_latency_ticks": 1.0,
+      "mean_stress_after": 0.4660798611111111,
+      "top_coalitions": [
+        [
+          "A:02|B:01",
+          654
+        ],
+        [
+          "A:01|A:02",
+          589
+        ],
+        [
+          "A:01|B:08",
+          487
+        ],
+        [
+          "B:01|B:08",
+          355
+        ],
+        [
+          "A:05|B:04",
+          343
+        ],
+        [
+          "A:03|B:08",
+          332
+        ],
+        [
+          "A:07|B:02",
+          317
+        ],
+        [
+          "A:08|B:07",
+          305
+        ],
+        [
+          "A:01|B:01",
+          226
+        ],
+        [
+          "A:04|B:11",
+          213
+        ],
+        [
+          "B:05|B:10",
+          167
+        ],
+        [
+          "A:12|B:05",
+          164
+        ]
+      ],
+      "seconds": 18.56336278500021,
+      "restore_checks": 108
+    },
+    "diverse": {
+      "policy": {
+        "diverse": true,
+        "coalition": true,
+        "homeostasis": true,
+        "ascent": true,
+        "multiscale": true,
+        "cocreate": true,
+        "channel": "direct",
+        "detailed": false
+      },
+      "metrics": {
+        "brier": 0.1316453783009502,
+        "accuracy": 0.8009259259259259,
+        "ece": 0.1569867614813576,
+        "log_loss": 0.40394721295389613
+      },
+      "transfer_brier": 0.15603828242990103,
+      "retention_brier": 0.14656936226059566,
+      "post_shift_brier": 0.14639504728205915,
+      "predictions": 2808,
+      "audit": {
+        "ascending_updates": 49089,
+        "channel_direct": 16848,
+        "checksum_reject": 0,
+        "counterfactuals": 16848,
+        "cross_delivered": 7279,
+        "decisions": 2808,
+        "duplicate_reports": 7776,
+        "multi_agent_decisions": 2799,
+        "packet_attempt": 16848,
+        "packet_delay_ticks": 16848,
+        "packet_delivered": 16848,
+        "plan_candidates": 808704,
+        "probe": 16848,
+        "quarantined_lineages": 3888,
+        "stress_after_milli": 1208079,
+        "stress_before_milli": 1219683,
+        "stress_samples": 2592,
+        "train": 248832,
+        "verify": 2239488,
+        "support_events": 261
+      },
+      "delivery": 1.0,
+      "mean_latency_ticks": 1.0,
+      "mean_stress_after": 0.4660798611111111,
+      "top_coalitions": [
+        [
+          "A:01|B:08",
+          864
+        ],
+        [
+          "A:03|B:08",
+          568
+        ],
+        [
+          "A:11|B:10",
+          389
+        ],
+        [
+          "A:02|B:01",
+          355
+        ],
+        [
+          "A:01|A:02",
+          349
+        ],
+        [
+          "A:08|B:07",
+          348
+        ],
+        [
+          "A:05|B:04",
+          283
+        ],
+        [
+          "B:01|B:08",
+          247
+        ],
+        [
+          "A:04|B:11",
+          215
+        ],
+        [
+          "B:05|B:10",
+          192
+        ],
+        [
+          "A:07|B:02",
+          180
+        ],
+        [
+          "A:01|A:03",
+          176
+        ]
+      ],
+      "seconds": 19.29867915900013,
+      "restore_checks": 108
+    },
+    "no_coalition": {
+      "policy": {
+        "diverse": true,
+        "coalition": false,
+        "homeostasis": true,
+        "ascent": true,
+        "multiscale": true,
+        "cocreate": true,
+        "channel": "direct",
+        "detailed": false
+      },
+      "metrics": {
+        "brier": 0.1315591626569978,
+        "accuracy": 0.8116096866096866,
+        "ece": 0.15789415076572336,
+        "log_loss": 0.39712601045119156
+      },
+      "transfer_brier": 0.15552333059132084,
+      "retention_brier": 0.14617593442733592,
+      "post_shift_brier": 0.15037620026777634,
+      "predictions": 2808,
+      "audit": {
+        "ascending_updates": 49089,
+        "channel_direct": 16848,
+        "checksum_reject": 0,
+        "counterfactuals": 16848,
+        "cross_delivered": 5309,
+        "decisions": 2808,
+        "duplicate_reports": 7776,
+        "multi_agent_decisions": 2788,
+        "packet_attempt": 16848,
+        "packet_delay_ticks": 16848,
+        "packet_delivered": 16848,
+        "plan_candidates": 808704,
+        "probe": 16848,
+        "quarantined_lineages": 3888,
+        "stress_after_milli": 1208079,
+        "stress_before_milli": 1219683,
+        "stress_samples": 2592,
+        "train": 248832,
+        "verify": 2239488,
+        "support_events": 261
+      },
+      "delivery": 1.0,
+      "mean_latency_ticks": 1.0,
+      "mean_stress_after": 0.4660798611111111,
+      "top_coalitions": [],
+      "seconds": 18.40947221699969,
+      "restore_checks": 108
+    },
+    "no_homeostasis": {
+      "policy": {
+        "diverse": true,
+        "coalition": true,
+        "homeostasis": false,
+        "ascent": true,
+        "multiscale": true,
+        "cocreate": true,
+        "channel": "direct",
+        "detailed": false
+      },
+      "metrics": {
+        "brier": 0.1334621238961901,
+        "accuracy": 0.7948717948717948,
+        "ece": 0.16079720784587642,
+        "log_loss": 0.40945722034220094
+      },
+      "transfer_brier": 0.16536848668790893,
+      "retention_brier": 0.14770745676538144,
+      "post_shift_brier": 0.1446008460832124,
+      "predictions": 2808,
+      "audit": {
+        "ascending_updates": 49089,
+        "channel_direct": 16848,
+        "checksum_reject": 0,
+        "counterfactuals": 16848,
+        "cross_delivered": 7220,
+        "decisions": 2808,
+        "duplicate_reports": 7776,
+        "multi_agent_decisions": 2799,
+        "packet_attempt": 16848,
+        "packet_delay_ticks": 16848,
+        "packet_delivered": 16848,
+        "plan_candidates": 808704,
+        "probe": 16848,
+        "quarantined_lineages": 3888,
+        "stress_after_milli": 1224999,
+        "stress_before_milli": 1224999,
+        "stress_samples": 2592,
+        "train": 248832,
+        "verify": 2239488
+      },
+      "delivery": 1.0,
+      "mean_latency_ticks": 1.0,
+      "mean_stress_after": 0.4726076388888889,
+      "top_coalitions": [
+        [
+          "A:01|B:08",
+          854
+        ],
+        [
+          "A:03|B:08",
+          551
+        ],
+        [
+          "A:11|B:10",
+          395
+        ],
+        [
+          "A:01|A:02",
+          360
+        ],
+        [
+          "A:02|B:01",
+          351
+        ],
+        [
+          "A:08|B:07",
+          345
+        ],
+        [
+          "A:05|B:04",
+          263
+        ],
+        [
+          "A:04|B:11",
+          236
+        ],
+        [
+          "A:07|B:02",
+          221
+        ],
+        [
+          "B:01|B:08",
+          220
+        ],
+        [
+          "A:02|A:03",
+          176
+        ],
+        [
+          "B:05|B:10",
+          173
+        ]
+      ],
+      "seconds": 19.17343974400012,
+      "restore_checks": 108
+    },
+    "no_ascent": {
+      "policy": {
+        "diverse": true,
+        "coalition": true,
+        "homeostasis": true,
+        "ascent": false,
+        "multiscale": true,
+        "cocreate": true,
+        "channel": "direct",
+        "detailed": false
+      },
+      "metrics": {
+        "brier": 0.1415784729056171,
+        "accuracy": 0.782051282051282,
+        "ece": 0.1671809832782216,
+        "log_loss": 0.42324361326702675
+      },
+      "transfer_brier": 0.1406906090255307,
+      "retention_brier": 0.15635391661462827,
+      "post_shift_brier": 0.14923239091369467,
+      "predictions": 2808,
+      "audit": {
+        "channel_direct": 16848,
+        "checksum_reject": 0,
+        "counterfactuals": 16848,
+        "cross_delivered": 5903,
+        "decisions": 2808,
+        "duplicate_reports": 7776,
+        "multi_agent_decisions": 2799,
+        "packet_attempt": 16848,
+        "packet_delay_ticks": 16848,
+        "packet_delivered": 16848,
+        "plan_candidates": 808704,
+        "probe": 16848,
+        "quarantined_lineages": 3888,
+        "stress_after_milli": 1208079,
+        "stress_before_milli": 1219683,
+        "stress_samples": 2592,
+        "train": 248832,
+        "verify": 2239488,
+        "support_events": 261
+      },
+      "delivery": 1.0,
+      "mean_latency_ticks": 1.0,
+      "mean_stress_after": 0.4660798611111111,
+      "top_coalitions": [
+        [
+          "A:01|A:02",
+          752
+        ],
+        [
+          "A:02|B:01",
+          534
+        ],
+        [
+          "A:02|A:03",
+          446
+        ],
+        [
+          "A:12|B:05",
+          334
+        ],
+        [
+          "A:01|B:08",
+          316
+        ],
+        [
+          "A:01|A:03",
+          293
+        ],
+        [
+          "A:08|B:07",
+          267
+        ],
+        [
+          "A:01|A:04",
+          249
+        ],
+        [
+          "A:03|B:06",
+          218
+        ],
+        [
+          "A:07|A:08",
+          198
+        ],
+        [
+          "A:10|B:05",
+          181
+        ],
+        [
+          "A:01|A:05",
+          178
+        ]
+      ],
+      "seconds": 16.813979495000012,
+      "restore_checks": 108
+    },
+    "flat_scale": {
+      "policy": {
+        "diverse": true,
+        "coalition": true,
+        "homeostasis": true,
+        "ascent": true,
+        "multiscale": false,
+        "cocreate": true,
+        "channel": "direct",
+        "detailed": false
+      },
+      "metrics": {
+        "brier": 0.1347506874942352,
+        "accuracy": 0.7884615384615384,
+        "ece": 0.15604143272584714,
+        "log_loss": 0.4064312762953477
+      },
+      "transfer_brier": 0.17737088248034835,
+      "retention_brier": 0.15207115956044412,
+      "post_shift_brier": 0.15235084382216546,
+      "predictions": 2808,
+      "audit": {
+        "ascending_updates": 47820,
+        "channel_direct": 16848,
+        "checksum_reject": 0,
+        "counterfactuals": 16848,
+        "cross_delivered": 7194,
+        "decisions": 2808,
+        "duplicate_reports": 7776,
+        "multi_agent_decisions": 2802,
+        "packet_attempt": 16848,
+        "packet_delay_ticks": 16848,
+        "packet_delivered": 16848,
+        "plan_candidates": 808704,
+        "probe": 16848,
+        "quarantined_lineages": 3888,
+        "stress_after_milli": 1208079,
+        "stress_before_milli": 1219683,
+        "stress_samples": 2592,
+        "train": 248832,
+        "verify": 2239488,
+        "support_events": 261
+      },
+      "delivery": 1.0,
+      "mean_latency_ticks": 1.0,
+      "mean_stress_after": 0.4660798611111111,
+      "top_coalitions": [
+        [
+          "A:01|B:08",
+          741
+        ],
+        [
+          "A:11|B:10",
+          445
+        ],
+        [
+          "A:03|B:08",
+          369
+        ],
+        [
+          "A:02|B:01",
+          276
+        ],
+        [
+          "A:08|B:07",
+          270
+        ],
+        [
+          "A:04|B:11",
+          267
+        ],
+        [
+          "A:01|A:02",
+          204
+        ],
+        [
+          "A:05|B:04",
+          199
+        ],
+        [
+          "B:01|B:08",
+          196
+        ],
+        [
+          "A:01|A:05",
+          186
+        ],
+        [
+          "B:02|B:07",
+          163
+        ],
+        [
+          "A:06|B:09",
+          158
+        ]
+      ],
+      "seconds": 17.788470250999808,
+      "restore_checks": 108
+    },
+    "solo": {
+      "policy": {
+        "diverse": true,
+        "coalition": true,
+        "homeostasis": true,
+        "ascent": true,
+        "multiscale": true,
+        "cocreate": false,
+        "channel": "direct",
+        "detailed": false
+      },
+      "metrics": {
+        "brier": 0.14369995218682083,
+        "accuracy": 0.7799145299145299,
+        "ece": 0.17332102848421624,
+        "log_loss": 0.4315620839844371
+      },
+      "transfer_brier": 0.20626667235557536,
+      "retention_brier": 0.16034649028484899,
+      "post_shift_brier": 0.14745922567385225,
+      "predictions": 2808,
+      "audit": {
+        "ascending_updates": 49089,
+        "channel_direct": 16848,
+        "checksum_reject": 0,
+        "counterfactuals": 8424,
+        "decisions": 2808,
+        "duplicate_reports": 7776,
+        "multi_agent_decisions": 0,
+        "packet_attempt": 16848,
+        "packet_delay_ticks": 16848,
+        "packet_delivered": 16848,
+        "plan_candidates": 33696,
+        "probe": 16848,
+        "quarantined_lineages": 3888,
+        "stress_after_milli": 1208079,
+        "stress_before_milli": 1219683,
+        "stress_samples": 2592,
+        "train": 248832,
+        "verify": 2239488,
+        "support_events": 261
+      },
+      "delivery": 1.0,
+      "mean_latency_ticks": 1.0,
+      "mean_stress_after": 0.4660798611111111,
+      "top_coalitions": [],
+      "seconds": 17.77213237300009,
+      "restore_checks": 108
+    },
+    "optical": {
+      "policy": {
+        "diverse": true,
+        "coalition": true,
+        "homeostasis": true,
+        "ascent": true,
+        "multiscale": true,
+        "cocreate": true,
+        "channel": "optical",
+        "detailed": false
+      },
+      "metrics": {
+        "brier": 0.1376822367471023,
+        "accuracy": 0.7873931623931624,
+        "ece": 0.159990263531517,
+        "log_loss": 0.4126704384701822
+      },
+      "transfer_brier": 0.16243756873546394,
+      "retention_brier": 0.1571697210647997,
+      "post_shift_brier": 0.1535281674791938,
+      "predictions": 2808,
+      "audit": {
+        "ascending_updates": 49089,
+        "channel_optical": 16848,
+        "checksum_reject": 213,
+        "counterfactuals": 16848,
+        "cross_delivered": 6279,
+        "decisions": 2808,
+        "duplicate_reports": 7776,
+        "multi_agent_decisions": 2752,
+        "packet_attempt": 16848,
+        "packet_delay_ticks": 33696,
+        "packet_delivered": 14913,
+        "plan_candidates": 808704,
+        "probe": 16848,
+        "quarantined_lineages": 3888,
+        "stress_after_milli": 1208079,
+        "stress_before_milli": 1219683,
+        "stress_samples": 2592,
+        "train": 248832,
+        "verify": 2239488,
+        "support_events": 261
+      },
+      "delivery": 0.8851495726495726,
+      "mean_latency_ticks": 2.0,
+      "mean_stress_after": 0.4660798611111111,
+      "top_coalitions": [
+        [
+          "A:01|B:08",
+          872
+        ],
+        [
+          "A:03|B:08",
+          526
+        ],
+        [
+          "A:11|B:10",
+          290
+        ],
+        [
+          "A:08|B:07",
+          264
+        ],
+        [
+          "A:01|A:03",
+          251
+        ],
+        [
+          "A:02|B:01",
+          250
+        ],
+        [
+          "A:01|A:12",
+          182
+        ],
+        [
+          "A:05|B:04",
+          177
+        ],
+        [
+          "A:07|B:02",
+          162
+        ],
+        [
+          "A:04|B:11",
+          161
+        ],
+        [
+          "B:01|B:08",
+          146
+        ],
+        [
+          "A:06|B:09",
+          120
+        ]
+      ],
+      "seconds": 19.29096742899992,
+      "restore_checks": 108
+    },
+    "electromagnetic": {
+      "policy": {
+        "diverse": true,
+        "coalition": true,
+        "homeostasis": true,
+        "ascent": true,
+        "multiscale": true,
+        "cocreate": true,
+        "channel": "electromagnetic",
+        "detailed": false
+      },
+      "metrics": {
+        "brier": 0.1389724793338213,
+        "accuracy": 0.7831196581196581,
+        "ece": 0.1680526950563565,
+        "log_loss": 0.41866949693596156
+      },
+      "transfer_brier": 0.1526185755162051,
+      "retention_brier": 0.15190492725255061,
+      "post_shift_brier": 0.1632536488908324,
+      "predictions": 2808,
+      "audit": {
+        "ascending_updates": 49089,
+        "channel_electromagnetic": 16848,
+        "checksum_reject": 480,
+        "counterfactuals": 16848,
+        "cross_delivered": 6221,
+        "decisions": 2808,
+        "duplicate_reports": 7776,
+        "multi_agent_decisions": 2762,
+        "packet_attempt": 16848,
+        "packet_delay_ticks": 50544,
+        "packet_delivered": 15168,
+        "plan_candidates": 808704,
+        "probe": 16848,
+        "quarantined_lineages": 3888,
+        "stress_after_milli": 1208079,
+        "stress_before_milli": 1219683,
+        "stress_samples": 2592,
+        "train": 248832,
+        "verify": 2239488,
+        "support_events": 261
+      },
+      "delivery": 0.9002849002849003,
+      "mean_latency_ticks": 3.0,
+      "mean_stress_after": 0.4660798611111111,
+      "top_coalitions": [
+        [
+          "A:01|B:08",
+          819
+        ],
+        [
+          "A:03|B:08",
+          506
+        ],
+        [
+          "A:11|B:10",
+          297
+        ],
+        [
+          "A:02|B:01",
+          289
+        ],
+        [
+          "A:08|B:07",
+          266
+        ],
+        [
+          "A:01|A:03",
+          235
+        ],
+        [
+          "A:05|B:04",
+          221
+        ],
+        [
+          "B:01|B:08",
+          215
+        ],
+        [
+          "A:01|A:02",
+          179
+        ],
+        [
+          "A:04|B:11",
+          165
+        ],
+        [
+          "B:05|B:10",
+          158
+        ],
+        [
+          "A:07|B:02",
+          152
+        ]
+      ],
+      "seconds": 18.954915237000137,
+      "restore_checks": 108
+    },
+    "hybrid": {
+      "policy": {
+        "diverse": true,
+        "coalition": true,
+        "homeostasis": true,
+        "ascent": true,
+        "multiscale": true,
+        "cocreate": true,
+        "channel": "hybrid",
+        "detailed": false
+      },
+      "metrics": {
+        "brier": 0.13821776242382872,
+        "accuracy": 0.7884615384615384,
+        "ece": 0.16128465745176812,
+        "log_loss": 0.41632926603523945
+      },
+      "transfer_brier": 0.1526922743922829,
+      "retention_brier": 0.15308339174692312,
+      "post_shift_brier": 0.15782873814840118,
+      "predictions": 2808,
+      "audit": {
+        "ascending_updates": 49089,
+        "channel_electromagnetic": 8376,
+        "channel_optical": 8472,
+        "checksum_reject": 315,
+        "counterfactuals": 16848,
+        "cross_delivered": 6225,
+        "decisions": 2808,
+        "duplicate_reports": 7776,
+        "multi_agent_decisions": 2775,
+        "packet_attempt": 16848,
+        "packet_delay_ticks": 42072,
+        "packet_delivered": 15066,
+        "plan_candidates": 808704,
+        "probe": 16848,
+        "quarantined_lineages": 3888,
+        "stress_after_milli": 1208079,
+        "stress_before_milli": 1219683,
+        "stress_samples": 2592,
+        "train": 248832,
+        "verify": 2239488,
+        "support_events": 261
+      },
+      "delivery": 0.8942307692307693,
+      "mean_latency_ticks": 2.4971509971509973,
+      "mean_stress_after": 0.4660798611111111,
+      "top_coalitions": [
+        [
+          "A:01|B:08",
+          794
+        ],
+        [
+          "A:03|B:08",
+          486
+        ],
+        [
+          "A:11|B:10",
+          312
+        ],
+        [
+          "A:01|A:03",
+          295
+        ],
+        [
+          "A:02|B:01",
+          285
+        ],
+        [
+          "A:08|B:07",
+          266
+        ],
+        [
+          "A:05|B:04",
+          185
+        ],
+        [
+          "A:01|A:02",
+          177
+        ],
+        [
+          "B:01|B:08",
+          169
+        ],
+        [
+          "A:07|B:02",
+          155
+        ],
+        [
+          "A:04|B:11",
+          153
+        ],
+        [
+          "A:01|A:12",
+          145
+        ]
+      ],
+      "seconds": 18.957822435999788,
+      "restore_checks": 108
+    },
+    "null": {
+      "policy": {
+        "diverse": true,
+        "coalition": true,
+        "homeostasis": true,
+        "ascent": true,
+        "multiscale": true,
+        "cocreate": true,
+        "channel": "null",
+        "detailed": false
+      },
+      "metrics": {
+        "brier": 0.18900240384615385,
+        "accuracy": 0.6794871794871795,
+        "ece": 0.1236645299145299,
+        "log_loss": 0.5544649780179938
+      },
+      "transfer_brier": 0.19401041666666666,
+      "retention_brier": 0.20823317307692307,
+      "post_shift_brier": 0.1953125,
+      "predictions": 2808,
+      "audit": {
+        "ascending_updates": 49089,
+        "channel_null": 16848,
+        "checksum_reject": 0,
+        "counterfactuals": 16848,
+        "decisions": 2808,
+        "duplicate_reports": 7776,
+        "multi_agent_decisions": 0,
+        "packet_attempt": 16848,
+        "packet_delay_ticks": 16848,
+        "packet_delivered": 0,
+        "plan_candidates": 808704,
+        "probe": 16848,
+        "quarantined_lineages": 3888,
+        "stress_after_milli": 1208079,
+        "stress_before_milli": 1219683,
+        "stress_samples": 2592,
+        "train": 248832,
+        "verify": 2239488,
+        "support_events": 261
+      },
+      "delivery": 0.0,
+      "mean_latency_ticks": 1.0,
+      "mean_stress_after": 0.4660798611111111,
+      "top_coalitions": [],
+      "seconds": 18.48426690200006,
+      "restore_checks": 108
+    }
+  },
+  "comparisons": {
+    "uniform->diverse": {
+      "gain": 0.016003067101558188,
+      "relative_reduction": 0.10838628918802226,
+      "cluster_ci95": [
+        0.004319395311175173,
+        0.026662010917263307
+      ],
+      "seed_differences": [
+        0.004319395311175173,
+        0.017027795076236085,
+        0.026662010917263307
+      ]
+    },
+    "no_coalition->diverse": {
+      "gain": -8.621564395239201e-05,
+      "relative_reduction": -0.0006553374330693651,
+      "cluster_ci95": [
+        -0.003497102027709198,
+        0.0045760222413651075
+      ],
+      "seed_differences": [
+        -0.003497102027709198,
+        0.0045760222413651075,
+        -0.0013375671455130855
+      ]
+    },
+    "no_homeostasis->diverse": {
+      "gain": 0.0018167455952399307,
+      "relative_reduction": 0.013612443307533731,
+      "cluster_ci95": [
+        -0.0005829028463189279,
+        0.0033538602301093345
+      ],
+      "seed_differences": [
+        -0.0005829028463189279,
+        0.0033538602301093345,
+        0.0026792794019293853
+      ]
+    },
+    "no_ascent->diverse": {
+      "gain": 0.009933094604666895,
+      "relative_reduction": 0.07015963939156743,
+      "cluster_ci95": [
+        0.0056557351914149345,
+        0.01475670827344841
+      ],
+      "seed_differences": [
+        0.0056557351914149345,
+        0.009386840349137338,
+        0.01475670827344841
+      ]
+    },
+    "flat_scale->diverse": {
+      "gain": 0.0031053091932850183,
+      "relative_reduction": 0.02304484860916103,
+      "cluster_ci95": [
+        0.001983187086345539,
+        0.004370159159789472
+      ],
+      "seed_differences": [
+        0.001983187086345539,
+        0.004370159159789472,
+        0.0029625813337200435
+      ]
+    },
+    "solo->diverse": {
+      "gain": 0.012054573885870631,
+      "relative_reduction": 0.08388711132066885,
+      "cluster_ci95": [
+        -0.003779826731678204,
+        0.02077557201942834
+      ],
+      "seed_differences": [
+        0.02077557201942834,
+        0.019167976369861756,
+        -0.003779826731678204
+      ]
+    },
+    "optical->diverse": {
+      "gain": 0.006036858446152112,
+      "relative_reduction": 0.04384631299417908,
+      "cluster_ci95": [
+        0.0028494925716600894,
+        0.008752542039733413
+      ],
+      "seed_differences": [
+        0.006508540727062834,
+        0.008752542039733413,
+        0.0028494925716600894
+      ]
+    },
+    "electromagnetic->diverse": {
+      "gain": 0.007327101032871125,
+      "relative_reduction": 0.052723395797458085,
+      "cluster_ci95": [
+        0.004590914885227532,
+        0.010247862383737566
+      ],
+      "seed_differences": [
+        0.010247862383737566,
+        0.004590914885227532,
+        0.007142525829648277
+      ]
+    },
+    "hybrid->diverse": {
+      "gain": 0.006572384122878527,
+      "relative_reduction": 0.04755093706932597,
+      "cluster_ci95": [
+        0.0040466684067819725,
+        0.009762314763341079
+      ],
+      "seed_differences": [
+        0.009762314763341079,
+        0.0040466684067819725,
+        0.005908169198512531
+      ]
+    },
+    "null->diverse": {
+      "gain": 0.057357025545203666,
+      "relative_reduction": 0.3034724658417135,
+      "cluster_ci95": [
+        0.052187592773830754,
+        0.06216366941898083
+      ],
+      "seed_differences": [
+        0.06216366941898083,
+        0.052187592773830754,
+        0.057719814442799416
+      ]
+    }
+  },
+  "regimes": {
+    "low/stable": {
+      "uniform": 0.11900838309059794,
+      "diverse": 0.10429584371319384,
+      "no_coalition": 0.10683711891184303,
+      "no_homeostasis": 0.10429584371319384,
+      "no_ascent": 0.10360819306651119,
+      "flat_scale": 0.10196716752022435,
+      "solo": 0.11874729421979842,
+      "optical": 0.10554885857769614,
+      "electromagnetic": 0.1083666263226812,
+      "hybrid": 0.1091892183903707,
+      "null": 0.18900240384615385
+    },
+    "low/shift": {
+      "uniform": 0.13270709380644044,
+      "diverse": 0.1056822263230265,
+      "no_coalition": 0.10867623415962752,
+      "no_homeostasis": 0.1124222030635432,
+      "no_ascent": 0.13569838540186896,
+      "flat_scale": 0.1146513580584288,
+      "solo": 0.12344726673562,
+      "optical": 0.12294710107225953,
+      "electromagnetic": 0.12416876968836917,
+      "hybrid": 0.1230488011890384,
+      "null": 0.18900240384615385
+    },
+    "high/stable": {
+      "uniform": 0.16713472801549947,
+      "diverse": 0.1589017040439225,
+      "no_coalition": 0.16060454806540528,
+      "no_homeostasis": 0.1589017040439225,
+      "no_ascent": 0.15939169909244263,
+      "flat_scale": 0.15663564086339335,
+      "solo": 0.16200343766625874,
+      "optical": 0.16255773566140494,
+      "electromagnetic": 0.16094415885313298,
+      "hybrid": 0.16245424213756104,
+      "null": 0.18900240384615385
+    },
+    "high/shift": {
+      "uniform": 0.17550710781998877,
+      "diverse": 0.1611572113401116,
+      "no_coalition": 0.15828420393363085,
+      "no_homeostasis": 0.1603021574255079,
+      "no_ascent": 0.16551909131179932,
+      "flat_scale": 0.16404859507544167,
+      "solo": 0.1660736828056571,
+      "optical": 0.16701622649703482,
+      "electromagnetic": 0.1669685197168947,
+      "hybrid": 0.16574230418247313,
+      "null": 0.18900240384615385
+    },
+    "ramp/stable": {
+      "uniform": 0.13875235922672088,
+      "diverse": 0.12813895142741386,
+      "no_coalition": 0.12427365411993335,
+      "no_homeostasis": 0.12813895142741386,
+      "no_ascent": 0.13446734498553073,
+      "flat_scale": 0.1311010311102469,
+      "solo": 0.14197038434370393,
+      "optical": 0.12754068207971536,
+      "electromagnetic": 0.13153237554898675,
+      "hybrid": 0.13137014062434993,
+      "null": 0.18900240384615385
+    },
+    "ramp/shift": {
+      "uniform": 0.15278100045580278,
+      "diverse": 0.1316963329580328,
+      "no_coalition": 0.13067921675154678,
+      "no_homeostasis": 0.13671188370355936,
+      "no_ascent": 0.15078612357554966,
+      "flat_scale": 0.14010033233767616,
+      "solo": 0.14995764734988667,
+      "optical": 0.140482816594503,
+      "electromagnetic": 0.14185442587286307,
+      "hybrid": 0.13750186801917907,
+      "null": 0.18900240384615385
+    }
+  },
+  "sample_trajectories": {
+    "uniform": {
+      "version": "0.13.0",
+      "cycle": 5,
+      "audit": {
+        "ascending_updates": 2686,
+        "channel_direct": 936,
+        "checksum_reject": 0,
+        "counterfactuals": 936,
+        "cross_delivered": 280,
+        "decisions": 156,
+        "duplicate_reports": 864,
+        "multi_agent_decisions": 154,
+        "packet_attempt": 936,
+        "packet_delay_ticks": 936,
+        "packet_delivered": 936,
+        "plan_candidates": 44928,
+        "probe": 936,
+        "quarantined_lineages": 432,
+        "stress_after_milli": 70904,
+        "stress_before_milli": 72314,
+        "stress_samples": 144,
+        "support_events": 29,
+        "train": 13824,
+        "verify": 124416
+      },
+      "stress_before": 0.5021805555555555,
+      "stress_after": 0.4923888888888889,
+      "active_coalitions": 23,
+      "top_coalitions": [
+        [
+          "A:01|A:03",
+          44
+        ],
+        [
+          "A:01|A:02",
+          30
+        ],
+        [
+          "A:03|A:05",
+          27
+        ],
+        [
+          "A:04|A:05",
+          27
+        ],
+        [
+          "A:02|A:03",
+          25
+        ],
+        [
+          "A:01|B:08",
+          21
+        ],
+        [
+          "A:08|B:07",
+          20
+        ],
+        [
+          "B:01|B:08",
+          19
+        ],
+        [
+          "B:05|B:06",
+          16
+        ],
+        [
+          "B:03|B:10",
+          13
+        ],
+        [
+          "A:01|B:11",
+          11
+        ],
+        [
+          "A:05|B:04",
+          11
+        ]
+      ],
+      "trajectories": [
+        {
+          "id": "A:01",
+          "profile": [
+            0,
+            0
+          ],
+          "experience": 576,
+          "domains": {
+            "materia": 48,
+            "estrutura": 48,
+            "energia": 48,
+            "vida": 48,
+            "regeneracao": 48,
+            "ambiente": 48,
+            "percepcao": 48,
+            "memoria": 48,
+            "comunicacao": 48,
+            "cooperacao": 48,
+            "criacao": 48,
+            "verificacao": 48
+          },
+          "entropy": 3.58351893845611,
+          "stress": 0.9389861109375
+        },
+        {
+          "id": "A:02",
+          "profile": [
+            1,
+            1
+          ],
+          "experience": 576,
+          "domains": {
+            "materia": 48,
+            "estrutura": 48,
+            "energia": 48,
+            "vida": 48,
+            "regeneracao": 48,
+            "ambiente": 48,
+            "percepcao": 48,
+            "memoria": 48,
+            "comunicacao": 48,
+            "cooperacao": 48,
+            "criacao": 48,
+            "verificacao": 48
+          },
+          "entropy": 3.58351893845611,
+          "stress": 0.836431817390625
+        },
+        {
+          "id": "A:03",
+          "profile": [
+            2,
+            2
+          ],
+          "experience": 576,
+          "domains": {
+            "materia": 48,
+            "estrutura": 48,
+            "energia": 48,
+            "vida": 48,
+            "regeneracao": 48,
+            "ambiente": 48,
+            "percepcao": 48,
+            "memoria": 48,
+            "comunicacao": 48,
+            "cooperacao": 48,
+            "criacao": 48,
+            "verificacao": 48
+          },
+          "entropy": 3.58351893845611,
+          "stress": 0.776717576484375
+        },
+        {
+          "id": "A:04",
+          "profile": [
+            3,
+            0
+          ],
+          "experience": 576,
+          "domains": {
+            "materia": 48,
+            "estrutura": 48,
+            "energia": 48,
+            "vida": 48,
+            "regeneracao": 48,
+            "ambiente": 48,
+            "percepcao": 48,
+            "memoria": 48,
+            "comunicacao": 48,
+            "cooperacao": 48,
+            "criacao": 48,
+            "verificacao": 48
+          },
+          "entropy": 3.58351893845611,
+          "stress": 0.756340496203125
+        },
+        {
+          "id": "A:05",
+          "profile": [
+            4,
+            1
+          ],
+          "experience": 576,
+          "domains": {
+            "materia": 48,
+            "estrutura": 48,
+            "energia": 48,
+            "vida": 48,
+            "regeneracao": 48,
+            "ambiente": 48,
+            "percepcao": 48,
+            "memoria": 48,
+            "comunicacao": 48,
+            "cooperacao": 48,
+            "criacao": 48,
+            "verificacao": 48
+          },
+          "entropy": 3.58351893845611,
+          "stress": 0.760506308824375
+        },
+        {
+          "id": "A:06",
+          "profile": [
+            5,
+            2
+          ],
+          "experience": 576,
+          "domains": {
+            "materia": 48,
+            "estrutura": 48,
+            "energia": 48,
+            "vida": 48,
+            "regeneracao": 48,
+            "ambiente": 48,
+            "percepcao": 48,
+            "memoria": 48,
+            "comunicacao": 48,
+            "cooperacao": 48,
+            "criacao": 48,
+            "verificacao": 48
+          },
+          "entropy": 3.58351893845611,
+          "stress": 0.9389972718359375
+        },
+        {
+          "id": "A:07",
+          "profile": [
+            6,
+            0
+          ],
+          "experience": 576,
+          "domains": {
+            "materia": 48,
+            "estrutura": 48,
+            "energia": 48,
+            "vida": 48,
+            "regeneracao": 48,
+            "ambiente": 48,
+            "percepcao": 48,
+            "memoria": 48,
+            "comunicacao": 48,
+            "cooperacao": 48,
+            "criacao": 48,
+            "verificacao": 48
+          },
+          "entropy": 3.58351893845611,
+          "stress": 0.8381736203906249
+        },
+        {
+          "id": "A:08",
+          "profile": [
+            7,
+            1
+          ],
+          "experience": 576,
+          "domains": {
+            "materia": 48,
+            "estrutura": 48,
+            "energia": 48,
+            "vida": 48,
+            "regeneracao": 48,
+            "ambiente": 48,
+            "percepcao": 48,
+            "memoria": 48,
+            "comunicacao": 48,
+            "cooperacao": 48,
+            "criacao": 48,
+            "verificacao": 48
+          },
+          "entropy": 3.58351893845611,
+          "stress": 0.777483077453125
+        },
+        {
+          "id": "A:09",
+          "profile": [
+            8,
+            2
+          ],
+          "experience": 576,
+          "domains": {
+            "materia": 48,
+            "estrutura": 48,
+            "energia": 48,
+            "vida": 48,
+            "regeneracao": 48,
+            "ambiente": 48,
+            "percepcao": 48,
+            "memoria": 48,
+            "comunicacao": 48,
+            "cooperacao": 48,
+            "criacao": 48,
+            "verificacao": 48
+          },
+          "entropy": 3.58351893845611,
+          "stress": 0.780349999375
+        },
+        {
+          "id": "A:10",
+          "profile": [
+            9,
+            0
+          ],
+          "experience": 576,
+          "domains": {
+            "materia": 48,
+            "estrutura": 48,
+            "energia": 48,
+            "vida": 48,
+            "regeneracao": 48,
+            "ambiente": 48,
+            "percepcao": 48,
+            "memoria": 48,
+            "comunicacao": 48,
+            "cooperacao": 48,
+            "criacao": 48,
+            "verificacao": 48
+          },
+          "entropy": 3.58351893845611,
+          "stress": 0.77395412125
+        },
+        {
+          "id": "A:11",
+          "profile": [
+            10,
+            1
+          ],
+          "experience": 576,
+          "domains": {
+            "materia": 48,
+            "estrutura": 48,
+            "energia": 48,
+            "vida": 48,
+            "regeneracao": 48,
+            "ambiente": 48,
+            "percepcao": 48,
+            "memoria": 48,
+            "comunicacao": 48,
+            "cooperacao": 48,
+            "criacao": 48,
+            "verificacao": 48
+          },
+          "entropy": 3.58351893845611,
+          "stress": 0.9390195936328125
+        },
+        {
+          "id": "A:12",
+          "profile": [
+            11,
+            2
+          ],
+          "experience": 576,
+          "domains": {
+            "materia": 48,
+            "estrutura": 48,
+            "energia": 48,
+            "vida": 48,
+            "regeneracao": 48,
+            "ambiente": 48,
+            "percepcao": 48,
+            "memoria": 48,
+            "comunicacao": 48,
+            "cooperacao": 48,
+            "criacao": 48,
+            "verificacao": 48
+          },
+          "entropy": 3.58351893845611,
+          "stress": 0.8363447623828124
+        },
+        {
+          "id": "B:01",
+          "profile": [
+            1,
+            2
+          ],
+          "experience": 576,
+          "domains": {
+            "materia": 48,
+            "estrutura": 48,
+            "energia": 48,
+            "vida": 48,
+            "regeneracao": 48,
+            "ambiente": 48,
+            "percepcao": 48,
+            "memoria": 48,
+            "comunicacao": 48,
+            "cooperacao": 48,
+            "criacao": 48,
+            "verificacao": 48
+          },
+          "entropy": 3.58351893845611,
+          "stress": 0.776717576484375
+        },
+        {
+          "id": "B:02",
+          "profile": [
+            6,
+            1
+          ],
+          "experience": 576,
+          "domains": {
+            "materia": 48,
+            "estrutura": 48,
+            "energia": 48,
+            "vida": 48,
+            "regeneracao": 48,
+            "ambiente": 48,
+            "percepcao": 48,
+            "memoria": 48,
+            "comunicacao": 48,
+            "cooperacao": 48,
+            "criacao": 48,
+            "verificacao": 48
+          },
+          "entropy": 3.58351893845611,
+          "stress": 0.7804705370781251
+        },
+        {
+          "id": "B:03",
+          "profile": [
+            11,
+            0
+          ],
+          "experience": 576,
+          "domains": {
+            "materia": 48,
+            "estrutura": 48,
+            "energia": 48,
+            "vida": 48,
+            "regeneracao": 48,
+            "ambiente": 48,
+            "percepcao": 48,
+            "memoria": 48,
+            "comunicacao": 48,
+            "cooperacao": 48,
+            "criacao": 48,
+            "verificacao": 48
+          },
+          "entropy": 3.58351893845611,
+          "stress": 0.760621565828125
+        },
+        {
+          "id": "B:04",
+          "profile": [
+            4,
+            2
+          ],
+          "experience": 576,
+          "domains": {
+            "materia": 48,
+            "estrutura": 48,
+            "energia": 48,
+            "vida": 48,
+            "regeneracao": 48,
+            "ambiente": 48,
+            "percepcao": 48,
+            "memoria": 48,
+            "comunicacao": 48,
+            "cooperacao": 48,
+            "criacao": 48,
+            "verificacao": 48
+          },
+          "entropy": 3.58351893845611,
+          "stress": 0.937209478125
+        },
+        {
+          "id": "B:05",
+          "profile": [
+            9,
+            1
+          ],
+          "experience": 576,
+          "domains": {
+            "materia": 48,
+            "estrutura": 48,
+            "energia": 48,
+            "vida": 48,
+            "regeneracao": 48,
+            "ambiente": 48,
+            "percepcao": 48,
+            "memoria": 48,
+            "comunicacao": 48,
+            "cooperacao": 48,
+            "criacao": 48,
+            "verificacao": 48
+          },
+          "entropy": 3.58351893845611,
+          "stress": 0.8381749596984375
+        },
+        {
+          "id": "B:06",
+          "profile": [
+            2,
+            0
+          ],
+          "experience": 576,
+          "domains": {
+            "materia": 48,
+            "estrutura": 48,
+            "energia": 48,
+            "vida": 48,
+            "regeneracao": 48,
+            "ambiente": 48,
+            "percepcao": 48,
+            "memoria": 48,
+            "comunicacao": 48,
+            "cooperacao": 48,
+            "criacao": 48,
+            "verificacao": 48
+          },
+          "entropy": 3.58351893845611,
+          "stress": 0.776966305078125
+        },
+        {
+          "id": "B:07",
+          "profile": [
+            7,
+            2
+          ],
+          "experience": 576,
+          "domains": {
+            "materia": 48,
+            "estrutura": 48,
+            "energia": 48,
+            "vida": 48,
+            "regeneracao": 48,
+            "ambiente": 48,
+            "percepcao": 48,
+            "memoria": 48,
+            "comunicacao": 48,
+            "cooperacao": 48,
+            "criacao": 48,
+            "verificacao": 48
+          },
+          "entropy": 3.58351893845611,
+          "stress": 0.780349999375
+        },
+        {
+          "id": "B:08",
+          "profile": [
+            0,
+            1
+          ],
+          "experience": 576,
+          "domains": {
+            "materia": 48,
+            "estrutura": 48,
+            "energia": 48,
+            "vida": 48,
+            "regeneracao": 48,
+            "ambiente": 48,
+            "percepcao": 48,
+            "memoria": 48,
+            "comunicacao": 48,
+            "cooperacao": 48,
+            "criacao": 48,
+            "verificacao": 48
+          },
+          "entropy": 3.58351893845611,
+          "stress": 0.76051709981875
+        },
+        {
+          "id": "B:09",
+          "profile": [
+            5,
+            0
+          ],
+          "experience": 576,
+          "domains": {
+            "materia": 48,
+            "estrutura": 48,
+            "energia": 48,
+            "vida": 48,
+            "regeneracao": 48,
+            "ambiente": 48,
+            "percepcao": 48,
+            "memoria": 48,
+            "comunicacao": 48,
+            "cooperacao": 48,
+            "criacao": 48,
+            "verificacao": 48
+          },
+          "entropy": 3.58351893845611,
+          "stress": 0.9389861109375
+        },
+        {
+          "id": "B:10",
+          "profile": [
+            10,
+            2
+          ],
+          "experience": 576,
+          "domains": {
+            "materia": 48,
+            "estrutura": 48,
+            "energia": 48,
+            "vida": 48,
+            "regeneracao": 48,
+            "ambiente": 48,
+            "percepcao": 48,
+            "memoria": 48,
+            "comunicacao": 48,
+            "cooperacao": 48,
+            "criacao": 48,
+            "verificacao": 48
+          },
+          "entropy": 3.58351893845611,
+          "stress": 0.8363508849328125
+        },
+        {
+          "id": "B:11",
+          "profile": [
+            3,
+            1
+          ],
+          "experience": 576,
+          "domains": {
+            "materia": 48,
+            "estrutura": 48,
+            "energia": 48,
+            "vida": 48,
+            "regeneracao": 48,
+            "ambiente": 48,
+            "percepcao": 48,
+            "memoria": 48,
+            "comunicacao": 48,
+            "cooperacao": 48,
+            "criacao": 48,
+            "verificacao": 48
+          },
+          "entropy": 3.58351893845611,
+          "stress": 0.777469684375
+        },
+        {
+          "id": "B:12",
+          "profile": [
+            8,
+            0
+          ],
+          "experience": 576,
+          "domains": {
+            "materia": 48,
+            "estrutura": 48,
+            "energia": 48,
+            "vida": 48,
+            "regeneracao": 48,
+            "ambiente": 48,
+            "percepcao": 48,
+            "memoria": 48,
+            "comunicacao": 48,
+            "cooperacao": 48,
+            "criacao": 48,
+            "verificacao": 48
+          },
+          "entropy": 3.58351893845611,
+          "stress": 0.780390178609375
+        }
+      ],
+      "state_hash": "1c2d36bb3c8c185c30b299a43a86e9ef8f8748d9cb3c2a6605f29bde1242ca97"
+    },
+    "diverse": {
+      "version": "0.13.0",
+      "cycle": 5,
+      "audit": {
+        "ascending_updates": 2629,
+        "channel_direct": 936,
+        "checksum_reject": 0,
+        "counterfactuals": 936,
+        "cross_delivered": 409,
+        "decisions": 156,
+        "duplicate_reports": 864,
+        "multi_agent_decisions": 154,
+        "packet_attempt": 936,
+        "packet_delay_ticks": 936,
+        "packet_delivered": 936,
+        "plan_candidates": 44928,
+        "probe": 936,
+        "quarantined_lineages": 432,
+        "stress_after_milli": 70904,
+        "stress_before_milli": 72314,
+        "stress_samples": 144,
+        "support_events": 29,
+        "train": 13824,
+        "verify": 124416
+      },
+      "stress_before": 0.5021805555555555,
+      "stress_after": 0.4923888888888889,
+      "active_coalitions": 20,
+      "top_coalitions": [
+        [
+          "A:01|B:08",
+          74
+        ],
+        [
+          "A:02|B:01",
+          38
+        ],
+        [
+          "A:01|A:02",
+          33
+        ],
+        [
+          "A:11|B:10",
+          28
+        ],
+        [
+          "A:04|B:04",
+          21
+        ],
+        [
+          "A:08|B:07",
+          17
+        ],
+        [
+          "B:05|B:10",
+          13
+        ],
+        [
+          "A:07|B:02",
+          12
+        ],
+        [
+          "A:03|B:06",
+          11
+        ],
+        [
+          "A:02|A:12",
+          10
+        ],
+        [
+          "A:04|B:11",
+          10
+        ],
+        [
+          "A:03|B:08",
+          8
+        ]
+      ],
+      "trajectories": [
+        {
+          "id": "A:01",
+          "profile": [
+            0,
+            0
+          ],
+          "experience": 576,
+          "domains": {
+            "estrutura": 62,
+            "materia": 304,
+            "energia": 54,
+            "comunicacao": 24,
+            "cooperacao": 24,
+            "criacao": 24,
+            "verificacao": 24,
+            "vida": 12,
+            "regeneracao": 12,
+            "ambiente": 12,
+            "percepcao": 12,
+            "memoria": 12
+          },
+          "entropy": 2.6987545680831655,
+          "stress": 0.9389861109375
+        },
+        {
+          "id": "A:02",
+          "profile": [
+            1,
+            1
+          ],
+          "experience": 576,
+          "domains": {
+            "estrutura": 316,
+            "energia": 52,
+            "materia": 52,
+            "comunicacao": 24,
+            "cooperacao": 24,
+            "criacao": 24,
+            "verificacao": 24,
+            "vida": 12,
+            "regeneracao": 12,
+            "ambiente": 12,
+            "percepcao": 12,
+            "memoria": 12
+          },
+          "entropy": 2.6395795628165586,
+          "stress": 0.836431817390625
+        },
+        {
+          "id": "A:03",
+          "profile": [
+            2,
+            2
+          ],
+          "experience": 576,
+          "domains": {
+            "materia": 60,
+            "energia": 300,
+            "estrutura": 60,
+            "comunicacao": 24,
+            "cooperacao": 24,
+            "criacao": 24,
+            "verificacao": 24,
+            "vida": 12,
+            "regeneracao": 12,
+            "ambiente": 12,
+            "percepcao": 12,
+            "memoria": 12
+          },
+          "entropy": 2.6938229333044164,
+          "stress": 0.776717576484375
+        },
+        {
+          "id": "A:04",
+          "profile": [
+            3,
+            0
+          ],
+          "experience": 576,
+          "domains": {
+            "ambiente": 63,
+            "vida": 313,
+            "regeneracao": 44,
+            "comunicacao": 24,
+            "cooperacao": 24,
+            "criacao": 24,
+            "verificacao": 24,
+            "materia": 12,
+            "estrutura": 12,
+            "energia": 12,
+            "percepcao": 12,
+            "memoria": 12
+          },
+          "entropy": 2.6623451872271846,
+          "stress": 0.756340496203125
+        },
+        {
+          "id": "A:05",
+          "profile": [
+            4,
+            1
+          ],
+          "experience": 576,
+          "domains": {
+            "ambiente": 56,
+            "regeneracao": 315,
+            "vida": 49,
+            "comunicacao": 24,
+            "cooperacao": 24,
+            "criacao": 24,
+            "verificacao": 24,
+            "materia": 12,
+            "estrutura": 12,
+            "energia": 12,
+            "percepcao": 12,
+            "memoria": 12
+          },
+          "entropy": 2.644564716255319,
+          "stress": 0.760506308824375
+        },
+        {
+          "id": "A:06",
+          "profile": [
+            5,
+            2
+          ],
+          "experience": 576,
+          "domains": {
+            "ambiente": 307,
+            "vida": 48,
+            "regeneracao": 65,
+            "comunicacao": 24,
+            "cooperacao": 24,
+            "criacao": 24,
+            "verificacao": 24,
+            "materia": 12,
+            "estrutura": 12,
+            "energia": 12,
+            "percepcao": 12,
+            "memoria": 12
+          },
+          "entropy": 2.642344860964076,
+          "stress": 0.9389972718359375
+        },
+        {
+          "id": "A:07",
+          "profile": [
+            6,
+            0
+          ],
+          "experience": 576,
+          "domains": {
+            "percepcao": 315,
+            "comunicacao": 66,
+            "memoria": 51,
+            "cooperacao": 24,
+            "criacao": 24,
+            "verificacao": 24,
+            "materia": 12,
+            "estrutura": 12,
+            "energia": 12,
+            "vida": 12,
+            "regeneracao": 12,
+            "ambiente": 12
+          },
+          "entropy": 2.6225975017647363,
+          "stress": 0.8381736203906249
+        },
+        {
+          "id": "A:08",
+          "profile": [
+            7,
+            1
+          ],
+          "experience": 576,
+          "domains": {
+            "comunicacao": 82,
+            "memoria": 302,
+            "percepcao": 48,
+            "cooperacao": 24,
+            "criacao": 24,
+            "verificacao": 24,
+            "materia": 12,
+            "estrutura": 12,
+            "energia": 12,
+            "vida": 12,
+            "regeneracao": 12,
+            "ambiente": 12
+          },
+          "entropy": 2.640343092786196,
+          "stress": 0.777483077453125
+        },
+        {
+          "id": "A:09",
+          "profile": [
+            8,
+            2
+          ],
+          "experience": 576,
+          "domains": {
+            "comunicacao": 332,
+            "percepcao": 60,
+            "memoria": 40,
+            "cooperacao": 24,
+            "criacao": 24,
+            "verificacao": 24,
+            "materia": 12,
+            "estrutura": 12,
+            "energia": 12,
+            "vida": 12,
+            "regeneracao": 12,
+            "ambiente": 12
+          },
+          "entropy": 2.555158385168926,
+          "stress": 0.780349999375
+        },
+        {
+          "id": "A:10",
+          "profile": [
+            9,
+            0
+          ],
+          "experience": 576,
+          "domains": {
+            "cooperacao": 317,
+            "criacao": 72,
+            "verificacao": 67,
+            "comunicacao": 24,
+            "materia": 12,
+            "estrutura": 12,
+            "energia": 12,
+            "vida": 12,
+            "regeneracao": 12,
+            "ambiente": 12,
+            "percepcao": 12,
+            "memoria": 12
+          },
+          "entropy": 2.5660838399795045,
+          "stress": 0.77395412125
+        },
+        {
+          "id": "A:11",
+          "profile": [
+            10,
+            1
+          ],
+          "experience": 576,
+          "domains": {
+            "verificacao": 71,
+            "criacao": 315,
+            "cooperacao": 70,
+            "comunicacao": 24,
+            "materia": 12,
+            "estrutura": 12,
+            "energia": 12,
+            "vida": 12,
+            "regeneracao": 12,
+            "ambiente": 12,
+            "percepcao": 12,
+            "memoria": 12
+          },
+          "entropy": 2.5746234705210296,
+          "stress": 0.9390195936328125
+        },
+        {
+          "id": "A:12",
+          "profile": [
+            11,
+            2
+          ],
+          "experience": 576,
+          "domains": {
+            "verificacao": 329,
+            "criacao": 62,
+            "cooperacao": 65,
+            "comunicacao": 24,
+            "materia": 12,
+            "estrutura": 12,
+            "energia": 12,
+            "vida": 12,
+            "regeneracao": 12,
+            "ambiente": 12,
+            "percepcao": 12,
+            "memoria": 12
+          },
+          "entropy": 2.538148935251566,
+          "stress": 0.8363447623828124
+        },
+        {
+          "id": "B:01",
+          "profile": [
+            1,
+            2
+          ],
+          "experience": 576,
+          "domains": {
+            "materia": 60,
+            "estrutura": 312,
+            "energia": 48,
+            "comunicacao": 24,
+            "cooperacao": 24,
+            "criacao": 24,
+            "verificacao": 24,
+            "vida": 12,
+            "regeneracao": 12,
+            "ambiente": 12,
+            "percepcao": 12,
+            "memoria": 12
+          },
+          "entropy": 2.683081597130981,
+          "stress": 0.776717576484375
+        },
+        {
+          "id": "B:02",
+          "profile": [
+            6,
+            1
+          ],
+          "experience": 576,
+          "domains": {
+            "memoria": 54,
+            "percepcao": 312,
+            "comunicacao": 66,
+            "cooperacao": 24,
+            "criacao": 24,
+            "verificacao": 24,
+            "materia": 12,
+            "estrutura": 12,
+            "energia": 12,
+            "vida": 12,
+            "regeneracao": 12,
+            "ambiente": 12
+          },
+          "entropy": 2.641283094247959,
+          "stress": 0.7804705370781251
+        },
+        {
+          "id": "B:03",
+          "profile": [
+            11,
+            0
+          ],
+          "experience": 576,
+          "domains": {
+            "cooperacao": 72,
+            "verificacao": 316,
+            "criacao": 68,
+            "comunicacao": 24,
+            "materia": 12,
+            "estrutura": 12,
+            "energia": 12,
+            "vida": 12,
+            "regeneracao": 12,
+            "ambiente": 12,
+            "percepcao": 12,
+            "memoria": 12
+          },
+          "entropy": 2.584870629900465,
+          "stress": 0.760621565828125
+        },
+        {
+          "id": "B:04",
+          "profile": [
+            4,
+            2
+          ],
+          "experience": 576,
+          "domains": {
+            "regeneracao": 316,
+            "ambiente": 53,
+            "vida": 51,
+            "comunicacao": 24,
+            "cooperacao": 24,
+            "criacao": 24,
+            "verificacao": 24,
+            "materia": 12,
+            "estrutura": 12,
+            "energia": 12,
+            "percepcao": 12,
+            "memoria": 12
+          },
+          "entropy": 2.678528935396086,
+          "stress": 0.937209478125
+        },
+        {
+          "id": "B:05",
+          "profile": [
+            9,
+            1
+          ],
+          "experience": 576,
+          "domains": {
+            "criacao": 71,
+            "cooperacao": 317,
+            "verificacao": 68,
+            "comunicacao": 24,
+            "materia": 12,
+            "estrutura": 12,
+            "energia": 12,
+            "vida": 12,
+            "regeneracao": 12,
+            "ambiente": 12,
+            "percepcao": 12,
+            "memoria": 12
+          },
+          "entropy": 2.576921227883622,
+          "stress": 0.8381749596984375
+        },
+        {
+          "id": "B:06",
+          "profile": [
+            2,
+            0
+          ],
+          "experience": 576,
+          "domains": {
+            "estrutura": 57,
+            "energia": 309,
+            "materia": 54,
+            "comunicacao": 24,
+            "cooperacao": 24,
+            "criacao": 24,
+            "verificacao": 24,
+            "vida": 12,
+            "regeneracao": 12,
+            "ambiente": 12,
+            "percepcao": 12,
+            "memoria": 12
+          },
+          "entropy": 2.686388282388988,
+          "stress": 0.776966305078125
+        },
+        {
+          "id": "B:07",
+          "profile": [
+            7,
+            2
+          ],
+          "experience": 576,
+          "domains": {
+            "percepcao": 52,
+            "memoria": 314,
+            "comunicacao": 66,
+            "cooperacao": 24,
+            "criacao": 24,
+            "verificacao": 24,
+            "materia": 12,
+            "estrutura": 12,
+            "energia": 12,
+            "vida": 12,
+            "regeneracao": 12,
+            "ambiente": 12
+          },
+          "entropy": 2.6391046012906196,
+          "stress": 0.780349999375
+        },
+        {
+          "id": "B:08",
+          "profile": [
+            0,
+            1
+          ],
+          "experience": 576,
+          "domains": {
+            "materia": 323,
+            "energia": 50,
+            "estrutura": 47,
+            "comunicacao": 24,
+            "cooperacao": 24,
+            "criacao": 24,
+            "verificacao": 24,
+            "vida": 12,
+            "regeneracao": 12,
+            "ambiente": 12,
+            "percepcao": 12,
+            "memoria": 12
+          },
+          "entropy": 2.6312325725497483,
+          "stress": 0.76051709981875
+        },
+        {
+          "id": "B:09",
+          "profile": [
+            5,
+            0
+          ],
+          "experience": 576,
+          "domains": {
+            "vida": 57,
+            "ambiente": 304,
+            "regeneracao": 59,
+            "comunicacao": 24,
+            "cooperacao": 24,
+            "criacao": 24,
+            "verificacao": 24,
+            "materia": 12,
+            "estrutura": 12,
+            "energia": 12,
+            "percepcao": 12,
+            "memoria": 12
+          },
+          "entropy": 2.67635490743565,
+          "stress": 0.9389861109375
+        },
+        {
+          "id": "B:10",
+          "profile": [
+            10,
+            2
+          ],
+          "experience": 576,
+          "domains": {
+            "verificacao": 70,
+            "criacao": 328,
+            "cooperacao": 58,
+            "comunicacao": 24,
+            "materia": 12,
+            "estrutura": 12,
+            "energia": 12,
+            "vida": 12,
+            "regeneracao": 12,
+            "ambiente": 12,
+            "percepcao": 12,
+            "memoria": 12
+          },
+          "entropy": 2.5598366958152123,
+          "stress": 0.8363508849328125
+        },
+        {
+          "id": "B:11",
+          "profile": [
+            3,
+            1
+          ],
+          "experience": 576,
+          "domains": {
+            "vida": 316,
+            "regeneracao": 56,
+            "ambiente": 48,
+            "comunicacao": 24,
+            "cooperacao": 24,
+            "criacao": 24,
+            "verificacao": 24,
+            "materia": 12,
+            "estrutura": 12,
+            "energia": 12,
+            "percepcao": 12,
+            "memoria": 12
+          },
+          "entropy": 2.651689464893565,
+          "stress": 0.777469684375
+        },
+        {
+          "id": "B:12",
+          "profile": [
+            8,
+            0
+          ],
+          "experience": 576,
+          "domains": {
+            "percepcao": 56,
+            "comunicacao": 333,
+            "memoria": 43,
+            "cooperacao": 24,
+            "criacao": 24,
+            "verificacao": 24,
+            "materia": 12,
+            "estrutura": 12,
+            "energia": 12,
+            "vida": 12,
+            "regeneracao": 12,
+            "ambiente": 12
+          },
+          "entropy": 2.5791031551599146,
+          "stress": 0.780390178609375
+        }
+      ],
+      "state_hash": "921624608ca975b3500b92f5b379aa97d436ca84b50bf9f9532169ff46150e47"
+    }
+  },
+  "synthetic": true,
+  "pilot_note": "Executed before adaptive-curriculum flag and focus-history serialization were added; default fixed-focus policy and numerical scoring unchanged."
+}

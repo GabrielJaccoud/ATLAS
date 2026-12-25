@@ -62,7 +62,7 @@ def run(seed=12250701,repeats=4):
                             raise RuntimeError("Test mutated calibration data")
                         records[g].append({"seed":rep,"regime":regime,"scenario":scenario,
                                            "cycle":cycle,"metrics":summarize(predictions),
-                                           "transfer":summarize([x for x,c in zip(predictions,cases) if c.goal=="implies"])})
+                                           "transfer":summarize([x for x,c in zip(predictions,cases,strict=True) if c.goal=="implies"])})
                         # Serialize/restore each cycle, without adding new evidence.
                         raw=json.loads(canonical(n.snapshot()))
                         restored=Network.restore(raw)

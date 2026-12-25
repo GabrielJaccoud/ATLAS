@@ -1,0 +1,4237 @@
+{
+  "version": "0.13.0",
+  "seed": 9391213,
+  "clusters": 4,
+  "sessions": 24,
+  "steps": 6,
+  "cases_per_step": 26,
+  "groups": {
+    "uniform": {
+      "policy": {
+        "diverse": false,
+        "coalition": true,
+        "homeostasis": true,
+        "ascent": true,
+        "multiscale": true,
+        "cocreate": true,
+        "channel": "direct",
+        "detailed": false,
+        "adaptive_curriculum": false
+      },
+      "metrics": {
+        "brier": 0.14586911811587003,
+        "accuracy": 0.7716346153846154,
+        "ece": 0.1699717052685031,
+        "log_loss": 0.4415249100868799
+      },
+      "transfer_brier": 0.13984874750176848,
+      "retention_brier": 0.14778197645148494,
+      "post_shift_brier": 0.155507532961774,
+      "predictions": 3744,
+      "audit": {
+        "ascending_updates": 66687,
+        "channel_direct": 22464,
+        "checksum_reject": 0,
+        "counterfactuals": 22464,
+        "cross_delivered": 8451,
+        "decisions": 3744,
+        "duplicate_reports": 10368,
+        "multi_agent_decisions": 3727,
+        "packet_attempt": 22464,
+        "packet_delay_ticks": 22464,
+        "packet_delivered": 22464,
+        "plan_candidates": 1078272,
+        "probe": 22464,
+        "quarantined_lineages": 5184,
+        "stress_after_milli": 1610772,
+        "stress_before_milli": 1626244,
+        "stress_samples": 3456,
+        "train": 331776,
+        "verify": 2985984,
+        "support_events": 348
+      },
+      "delivery": 1.0,
+      "mean_latency_ticks": 1.0,
+      "mean_stress_after": 0.4660798611111111,
+      "top_coalitions": [
+        [
+          "A:01|B:08",
+          852
+        ],
+        [
+          "A:01|A:02",
+          691
+        ],
+        [
+          "A:01|A:03",
+          472
+        ],
+        [
+          "A:02|B:01",
+          453
+        ],
+        [
+          "A:03|B:08",
+          438
+        ],
+        [
+          "A:11|B:10",
+          375
+        ],
+        [
+          "B:01|B:08",
+          373
+        ],
+        [
+          "A:02|A:03",
+          366
+        ],
+        [
+          "A:03|B:06",
+          357
+        ],
+        [
+          "A:08|A:09",
+          315
+        ],
+        [
+          "A:05|A:06",
+          301
+        ],
+        [
+          "A:05|B:04",
+          294
+        ]
+      ],
+      "seconds": 24.300281695999615,
+      "restore_checks": 144
+    },
+    "adaptive": {
+      "policy": {
+        "diverse": true,
+        "coalition": true,
+        "homeostasis": true,
+        "ascent": true,
+        "multiscale": true,
+        "cocreate": true,
+        "channel": "direct",
+        "detailed": false,
+        "adaptive_curriculum": true
+      },
+      "metrics": {
+        "brier": 0.14500943196030272,
+        "accuracy": 0.7721688034188035,
+        "ece": 0.16933440330504343,
+        "log_loss": 0.4401514477296133
+      },
+      "transfer_brier": 0.13861274025573714,
+      "retention_brier": 0.1521887106510026,
+      "post_shift_brier": 0.16721562950614494,
+      "predictions": 3744,
+      "audit": {
+        "ascending_updates": 66024,
+        "channel_direct": 22464,
+        "checksum_reject": 0,
+        "counterfactuals": 22464,
+        "cross_delivered": 8705,
+        "curriculum_changes": 825,
+        "decisions": 3744,
+        "duplicate_reports": 10368,
+        "multi_agent_decisions": 3723,
+        "packet_attempt": 22464,
+        "packet_delay_ticks": 22464,
+        "packet_delivered": 22464,
+        "plan_candidates": 1078272,
+        "probe": 22464,
+        "quarantined_lineages": 5184,
+        "stress_after_milli": 1610772,
+        "stress_before_milli": 1626244,
+        "stress_samples": 3456,
+        "train": 331776,
+        "verify": 2985984,
+        "support_events": 348
+      },
+      "delivery": 1.0,
+      "mean_latency_ticks": 1.0,
+      "mean_stress_after": 0.4660798611111111,
+      "top_coalitions": [
+        [
+          "A:01|B:08",
+          844
+        ],
+        [
+          "A:02|B:01",
+          669
+        ],
+        [
+          "A:01|A:02",
+          629
+        ],
+        [
+          "A:11|B:10",
+          535
+        ],
+        [
+          "A:01|A:03",
+          428
+        ],
+        [
+          "A:02|A:03",
+          420
+        ],
+        [
+          "B:01|B:08",
+          419
+        ],
+        [
+          "A:03|B:08",
+          332
+        ],
+        [
+          "A:04|B:11",
+          328
+        ],
+        [
+          "A:10|B:05",
+          289
+        ],
+        [
+          "A:05|B:04",
+          272
+        ],
+        [
+          "A:03|B:06",
+          211
+        ]
+      ],
+      "seconds": 25.14687886899992,
+      "restore_checks": 144
+    },
+    "diverse": {
+      "policy": {
+        "diverse": true,
+        "coalition": true,
+        "homeostasis": true,
+        "ascent": true,
+        "multiscale": true,
+        "cocreate": true,
+        "channel": "direct",
+        "detailed": false,
+        "adaptive_curriculum": false
+      },
+      "metrics": {
+        "brier": 0.14663636557820392,
+        "accuracy": 0.7694978632478633,
+        "ece": 0.17046345727484888,
+        "log_loss": 0.4450846283041413
+      },
+      "transfer_brier": 0.1378629183876233,
+      "retention_brier": 0.15374684912525632,
+      "post_shift_brier": 0.16766455171999,
+      "predictions": 3744,
+      "audit": {
+        "ascending_updates": 65769,
+        "channel_direct": 22464,
+        "checksum_reject": 0,
+        "counterfactuals": 22464,
+        "cross_delivered": 8784,
+        "decisions": 3744,
+        "duplicate_reports": 10368,
+        "multi_agent_decisions": 3726,
+        "packet_attempt": 22464,
+        "packet_delay_ticks": 22464,
+        "packet_delivered": 22464,
+        "plan_candidates": 1078272,
+        "probe": 22464,
+        "quarantined_lineages": 5184,
+        "stress_after_milli": 1610772,
+        "stress_before_milli": 1626244,
+        "stress_samples": 3456,
+        "train": 331776,
+        "verify": 2985984,
+        "support_events": 348
+      },
+      "delivery": 1.0,
+      "mean_latency_ticks": 1.0,
+      "mean_stress_after": 0.4660798611111111,
+      "top_coalitions": [
+        [
+          "A:01|B:08",
+          903
+        ],
+        [
+          "A:01|A:02",
+          604
+        ],
+        [
+          "A:02|A:03",
+          590
+        ],
+        [
+          "A:02|B:01",
+          531
+        ],
+        [
+          "A:11|B:10",
+          526
+        ],
+        [
+          "A:03|B:08",
+          440
+        ],
+        [
+          "A:01|A:03",
+          395
+        ],
+        [
+          "B:01|B:08",
+          385
+        ],
+        [
+          "A:04|B:11",
+          333
+        ],
+        [
+          "A:05|B:04",
+          279
+        ],
+        [
+          "A:10|B:05",
+          279
+        ],
+        [
+          "A:08|A:09",
+          205
+        ]
+      ],
+      "seconds": 25.02108834000012,
+      "restore_checks": 144
+    }
+  },
+  "comparisons": {
+    "uniform->diverse": {
+      "gain": -0.0007672474623338921,
+      "relative_reduction": -0.005259834790558169,
+      "cluster_ci95": [
+        -0.013464707250319473,
+        0.013611571244009031
+      ],
+      "seed_differences": [
+        -0.018709071137849198,
+        0.0205372940498961,
+        0.0022683844122697028,
+        -0.007165597173652172
+      ]
+    },
+    "adaptive->diverse": {
+      "gain": -0.0016269336179011995,
+      "relative_reduction": -0.011219502041402266,
+      "cluster_ci95": [
+        -0.003304756150420432,
+        5.088891461803302e-05
+      ],
+      "seed_differences": [
+        -0.0004396960390842808,
+        -0.002704138802947176,
+        0.0005414738683203468,
+        -0.0039053734978936883
+      ]
+    },
+    "uniform->adaptive": {
+      "gain": 0.0008596861555673074,
+      "relative_reduction": 0.005893544615004955,
+      "cluster_ci95": [
+        -0.013270303688086349,
+        0.016616018720692835
+      ],
+      "seed_differences": [
+        -0.018269375098764917,
+        0.023241432852843275,
+        0.001726910543949356,
+        -0.0032602236757584835
+      ]
+    }
+  },
+  "regimes": {
+    "low/stable": {
+      "uniform": 0.10986839604324596,
+      "adaptive": 0.11700336914451645,
+      "diverse": 0.12484158860941007
+    },
+    "low/shift": {
+      "uniform": 0.1308436309281277,
+      "adaptive": 0.13620073898413562,
+      "diverse": 0.13760552546202975
+    },
+    "high/stable": {
+      "uniform": 0.1665806678286097,
+      "adaptive": 0.15808729115041179,
+      "diverse": 0.15762447830525375
+    },
+    "high/shift": {
+      "uniform": 0.16923453236120178,
+      "adaptive": 0.16201336989729545,
+      "diverse": 0.1609394481999915
+    },
+    "ramp/stable": {
+      "uniform": 0.14396921833217693,
+      "adaptive": 0.14477657710031933,
+      "diverse": 0.1469551521164254
+    },
+    "ramp/shift": {
+      "uniform": 0.1547182632018581,
+      "adaptive": 0.15197524548513772,
+      "diverse": 0.15185200077611305
+    }
+  },
+  "sample_trajectories": {
+    "uniform": {
+      "version": "0.13.0",
+      "cycle": 5,
+      "audit": {
+        "ascending_updates": 2783,
+        "channel_direct": 936,
+        "checksum_reject": 0,
+        "counterfactuals": 936,
+        "cross_delivered": 427,
+        "decisions": 156,
+        "duplicate_reports": 864,
+        "multi_agent_decisions": 155,
+        "packet_attempt": 936,
+        "packet_delay_ticks": 936,
+        "packet_delivered": 936,
+        "plan_candidates": 44928,
+        "probe": 936,
+        "quarantined_lineages": 432,
+        "stress_after_milli": 70904,
+        "stress_before_milli": 72314,
+        "stress_samples": 144,
+        "support_events": 29,
+        "train": 13824,
+        "verify": 124416
+      },
+      "stress_before": 0.5021805555555555,
+      "stress_after": 0.4923888888888889,
+      "active_coalitions": 18,
+      "top_coalitions": [
+        [
+          "A:01|B:08",
+          98
+        ],
+        [
+          "A:03|B:08",
+          75
+        ],
+        [
+          "A:08|A:09",
+          34
+        ],
+        [
+          "A:11|B:10",
+          23
+        ],
+        [
+          "A:05|B:04",
+          22
+        ],
+        [
+          "A:07|A:08",
+          16
+        ],
+        [
+          "A:05|B:11",
+          14
+        ],
+        [
+          "A:03|B:06",
+          12
+        ],
+        [
+          "A:10|B:05",
+          12
+        ],
+        [
+          "B:01|B:08",
+          12
+        ],
+        [
+          "A:12|B:05",
+          11
+        ],
+        [
+          "B:06|B:08",
+          10
+        ]
+      ],
+      "trajectories": [
+        {
+          "id": "A:01",
+          "profile": [
+            0,
+            0
+          ],
+          "experience": 576,
+          "domains": {
+            "materia": 48,
+            "estrutura": 48,
+            "energia": 48,
+            "vida": 48,
+            "regeneracao": 48,
+            "ambiente": 48,
+            "percepcao": 48,
+            "memoria": 48,
+            "comunicacao": 48,
+            "cooperacao": 48,
+            "criacao": 48,
+            "verificacao": 48
+          },
+          "focus_history": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "entropy": 3.58351893845611,
+          "stress": 0.9389861109375
+        },
+        {
+          "id": "A:02",
+          "profile": [
+            1,
+            1
+          ],
+          "experience": 576,
+          "domains": {
+            "materia": 48,
+            "estrutura": 48,
+            "energia": 48,
+            "vida": 48,
+            "regeneracao": 48,
+            "ambiente": 48,
+            "percepcao": 48,
+            "memoria": 48,
+            "comunicacao": 48,
+            "cooperacao": 48,
+            "criacao": 48,
+            "verificacao": 48
+          },
+          "focus_history": [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "entropy": 3.58351893845611,
+          "stress": 0.836431817390625
+        },
+        {
+          "id": "A:03",
+          "profile": [
+            2,
+            2
+          ],
+          "experience": 576,
+          "domains": {
+            "materia": 48,
+            "estrutura": 48,
+            "energia": 48,
+            "vida": 48,
+            "regeneracao": 48,
+            "ambiente": 48,
+            "percepcao": 48,
+            "memoria": 48,
+            "comunicacao": 48,
+            "cooperacao": 48,
+            "criacao": 48,
+            "verificacao": 48
+          },
+          "focus_history": [
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "entropy": 3.58351893845611,
+          "stress": 0.776717576484375
+        },
+        {
+          "id": "A:04",
+          "profile": [
+            3,
+            0
+          ],
+          "experience": 576,
+          "domains": {
+            "materia": 48,
+            "estrutura": 48,
+            "energia": 48,
+            "vida": 48,
+            "regeneracao": 48,
+            "ambiente": 48,
+            "percepcao": 48,
+            "memoria": 48,
+            "comunicacao": 48,
+            "cooperacao": 48,
+            "criacao": 48,
+            "verificacao": 48
+          },
+          "focus_history": [
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              0
+            ]
+          ],
+          "entropy": 3.58351893845611,
+          "stress": 0.756340496203125
+        },
+        {
+          "id": "A:05",
+          "profile": [
+            4,
+            1
+          ],
+          "experience": 576,
+          "domains": {
+            "materia": 48,
+            "estrutura": 48,
+            "energia": 48,
+            "vida": 48,
+            "regeneracao": 48,
+            "ambiente": 48,
+            "percepcao": 48,
+            "memoria": 48,
+            "comunicacao": 48,
+            "cooperacao": 48,
+            "criacao": 48,
+            "verificacao": 48
+          },
+          "focus_history": [
+            [
+              4,
+              1
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              4,
+              1
+            ]
+          ],
+          "entropy": 3.58351893845611,
+          "stress": 0.760506308824375
+        },
+        {
+          "id": "A:06",
+          "profile": [
+            5,
+            2
+          ],
+          "experience": 576,
+          "domains": {
+            "materia": 48,
+            "estrutura": 48,
+            "energia": 48,
+            "vida": 48,
+            "regeneracao": 48,
+            "ambiente": 48,
+            "percepcao": 48,
+            "memoria": 48,
+            "comunicacao": 48,
+            "cooperacao": 48,
+            "criacao": 48,
+            "verificacao": 48
+          },
+          "focus_history": [
+            [
+              5,
+              2
+            ],
+            [
+              5,
+              2
+            ],
+            [
+              5,
+              2
+            ],
+            [
+              5,
+              2
+            ],
+            [
+              5,
+              2
+            ],
+            [
+              5,
+              2
+            ]
+          ],
+          "entropy": 3.58351893845611,
+          "stress": 0.9389972718359375
+        },
+        {
+          "id": "A:07",
+          "profile": [
+            6,
+            0
+          ],
+          "experience": 576,
+          "domains": {
+            "materia": 48,
+            "estrutura": 48,
+            "energia": 48,
+            "vida": 48,
+            "regeneracao": 48,
+            "ambiente": 48,
+            "percepcao": 48,
+            "memoria": 48,
+            "comunicacao": 48,
+            "cooperacao": 48,
+            "criacao": 48,
+            "verificacao": 48
+          },
+          "focus_history": [
+            [
+              6,
+              0
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              6,
+              0
+            ]
+          ],
+          "entropy": 3.58351893845611,
+          "stress": 0.8381736203906249
+        },
+        {
+          "id": "A:08",
+          "profile": [
+            7,
+            1
+          ],
+          "experience": 576,
+          "domains": {
+            "materia": 48,
+            "estrutura": 48,
+            "energia": 48,
+            "vida": 48,
+            "regeneracao": 48,
+            "ambiente": 48,
+            "percepcao": 48,
+            "memoria": 48,
+            "comunicacao": 48,
+            "cooperacao": 48,
+            "criacao": 48,
+            "verificacao": 48
+          },
+          "focus_history": [
+            [
+              7,
+              1
+            ],
+            [
+              7,
+              1
+            ],
+            [
+              7,
+              1
+            ],
+            [
+              7,
+              1
+            ],
+            [
+              7,
+              1
+            ],
+            [
+              7,
+              1
+            ]
+          ],
+          "entropy": 3.58351893845611,
+          "stress": 0.777483077453125
+        },
+        {
+          "id": "A:09",
+          "profile": [
+            8,
+            2
+          ],
+          "experience": 576,
+          "domains": {
+            "materia": 48,
+            "estrutura": 48,
+            "energia": 48,
+            "vida": 48,
+            "regeneracao": 48,
+            "ambiente": 48,
+            "percepcao": 48,
+            "memoria": 48,
+            "comunicacao": 48,
+            "cooperacao": 48,
+            "criacao": 48,
+            "verificacao": 48
+          },
+          "focus_history": [
+            [
+              8,
+              2
+            ],
+            [
+              8,
+              2
+            ],
+            [
+              8,
+              2
+            ],
+            [
+              8,
+              2
+            ],
+            [
+              8,
+              2
+            ],
+            [
+              8,
+              2
+            ]
+          ],
+          "entropy": 3.58351893845611,
+          "stress": 0.780349999375
+        },
+        {
+          "id": "A:10",
+          "profile": [
+            9,
+            0
+          ],
+          "experience": 576,
+          "domains": {
+            "materia": 48,
+            "estrutura": 48,
+            "energia": 48,
+            "vida": 48,
+            "regeneracao": 48,
+            "ambiente": 48,
+            "percepcao": 48,
+            "memoria": 48,
+            "comunicacao": 48,
+            "cooperacao": 48,
+            "criacao": 48,
+            "verificacao": 48
+          },
+          "focus_history": [
+            [
+              9,
+              0
+            ],
+            [
+              9,
+              0
+            ],
+            [
+              9,
+              0
+            ],
+            [
+              9,
+              0
+            ],
+            [
+              9,
+              0
+            ],
+            [
+              9,
+              0
+            ]
+          ],
+          "entropy": 3.58351893845611,
+          "stress": 0.77395412125
+        },
+        {
+          "id": "A:11",
+          "profile": [
+            10,
+            1
+          ],
+          "experience": 576,
+          "domains": {
+            "materia": 48,
+            "estrutura": 48,
+            "energia": 48,
+            "vida": 48,
+            "regeneracao": 48,
+            "ambiente": 48,
+            "percepcao": 48,
+            "memoria": 48,
+            "comunicacao": 48,
+            "cooperacao": 48,
+            "criacao": 48,
+            "verificacao": 48
+          },
+          "focus_history": [
+            [
+              10,
+              1
+            ],
+            [
+              10,
+              1
+            ],
+            [
+              10,
+              1
+            ],
+            [
+              10,
+              1
+            ],
+            [
+              10,
+              1
+            ],
+            [
+              10,
+              1
+            ]
+          ],
+          "entropy": 3.58351893845611,
+          "stress": 0.9390195936328125
+        },
+        {
+          "id": "A:12",
+          "profile": [
+            11,
+            2
+          ],
+          "experience": 576,
+          "domains": {
+            "materia": 48,
+            "estrutura": 48,
+            "energia": 48,
+            "vida": 48,
+            "regeneracao": 48,
+            "ambiente": 48,
+            "percepcao": 48,
+            "memoria": 48,
+            "comunicacao": 48,
+            "cooperacao": 48,
+            "criacao": 48,
+            "verificacao": 48
+          },
+          "focus_history": [
+            [
+              11,
+              2
+            ],
+            [
+              11,
+              2
+            ],
+            [
+              11,
+              2
+            ],
+            [
+              11,
+              2
+            ],
+            [
+              11,
+              2
+            ],
+            [
+              11,
+              2
+            ]
+          ],
+          "entropy": 3.58351893845611,
+          "stress": 0.8363447623828124
+        },
+        {
+          "id": "B:01",
+          "profile": [
+            1,
+            2
+          ],
+          "experience": 576,
+          "domains": {
+            "materia": 48,
+            "estrutura": 48,
+            "energia": 48,
+            "vida": 48,
+            "regeneracao": 48,
+            "ambiente": 48,
+            "percepcao": 48,
+            "memoria": 48,
+            "comunicacao": 48,
+            "cooperacao": 48,
+            "criacao": 48,
+            "verificacao": 48
+          },
+          "focus_history": [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "entropy": 3.58351893845611,
+          "stress": 0.776717576484375
+        },
+        {
+          "id": "B:02",
+          "profile": [
+            6,
+            1
+          ],
+          "experience": 576,
+          "domains": {
+            "materia": 48,
+            "estrutura": 48,
+            "energia": 48,
+            "vida": 48,
+            "regeneracao": 48,
+            "ambiente": 48,
+            "percepcao": 48,
+            "memoria": 48,
+            "comunicacao": 48,
+            "cooperacao": 48,
+            "criacao": 48,
+            "verificacao": 48
+          },
+          "focus_history": [
+            [
+              6,
+              1
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              6,
+              1
+            ]
+          ],
+          "entropy": 3.58351893845611,
+          "stress": 0.7804705370781251
+        },
+        {
+          "id": "B:03",
+          "profile": [
+            11,
+            0
+          ],
+          "experience": 576,
+          "domains": {
+            "materia": 48,
+            "estrutura": 48,
+            "energia": 48,
+            "vida": 48,
+            "regeneracao": 48,
+            "ambiente": 48,
+            "percepcao": 48,
+            "memoria": 48,
+            "comunicacao": 48,
+            "cooperacao": 48,
+            "criacao": 48,
+            "verificacao": 48
+          },
+          "focus_history": [
+            [
+              11,
+              0
+            ],
+            [
+              11,
+              0
+            ],
+            [
+              11,
+              0
+            ],
+            [
+              11,
+              0
+            ],
+            [
+              11,
+              0
+            ],
+            [
+              11,
+              0
+            ]
+          ],
+          "entropy": 3.58351893845611,
+          "stress": 0.760621565828125
+        },
+        {
+          "id": "B:04",
+          "profile": [
+            4,
+            2
+          ],
+          "experience": 576,
+          "domains": {
+            "materia": 48,
+            "estrutura": 48,
+            "energia": 48,
+            "vida": 48,
+            "regeneracao": 48,
+            "ambiente": 48,
+            "percepcao": 48,
+            "memoria": 48,
+            "comunicacao": 48,
+            "cooperacao": 48,
+            "criacao": 48,
+            "verificacao": 48
+          },
+          "focus_history": [
+            [
+              4,
+              2
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          "entropy": 3.58351893845611,
+          "stress": 0.937209478125
+        },
+        {
+          "id": "B:05",
+          "profile": [
+            9,
+            1
+          ],
+          "experience": 576,
+          "domains": {
+            "materia": 48,
+            "estrutura": 48,
+            "energia": 48,
+            "vida": 48,
+            "regeneracao": 48,
+            "ambiente": 48,
+            "percepcao": 48,
+            "memoria": 48,
+            "comunicacao": 48,
+            "cooperacao": 48,
+            "criacao": 48,
+            "verificacao": 48
+          },
+          "focus_history": [
+            [
+              9,
+              1
+            ],
+            [
+              9,
+              1
+            ],
+            [
+              9,
+              1
+            ],
+            [
+              9,
+              1
+            ],
+            [
+              9,
+              1
+            ],
+            [
+              9,
+              1
+            ]
+          ],
+          "entropy": 3.58351893845611,
+          "stress": 0.8381749596984375
+        },
+        {
+          "id": "B:06",
+          "profile": [
+            2,
+            0
+          ],
+          "experience": 576,
+          "domains": {
+            "materia": 48,
+            "estrutura": 48,
+            "energia": 48,
+            "vida": 48,
+            "regeneracao": 48,
+            "ambiente": 48,
+            "percepcao": 48,
+            "memoria": 48,
+            "comunicacao": 48,
+            "cooperacao": 48,
+            "criacao": 48,
+            "verificacao": 48
+          },
+          "focus_history": [
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          "entropy": 3.58351893845611,
+          "stress": 0.776966305078125
+        },
+        {
+          "id": "B:07",
+          "profile": [
+            7,
+            2
+          ],
+          "experience": 576,
+          "domains": {
+            "materia": 48,
+            "estrutura": 48,
+            "energia": 48,
+            "vida": 48,
+            "regeneracao": 48,
+            "ambiente": 48,
+            "percepcao": 48,
+            "memoria": 48,
+            "comunicacao": 48,
+            "cooperacao": 48,
+            "criacao": 48,
+            "verificacao": 48
+          },
+          "focus_history": [
+            [
+              7,
+              2
+            ],
+            [
+              7,
+              2
+            ],
+            [
+              7,
+              2
+            ],
+            [
+              7,
+              2
+            ],
+            [
+              7,
+              2
+            ],
+            [
+              7,
+              2
+            ]
+          ],
+          "entropy": 3.58351893845611,
+          "stress": 0.780349999375
+        },
+        {
+          "id": "B:08",
+          "profile": [
+            0,
+            1
+          ],
+          "experience": 576,
+          "domains": {
+            "materia": 48,
+            "estrutura": 48,
+            "energia": 48,
+            "vida": 48,
+            "regeneracao": 48,
+            "ambiente": 48,
+            "percepcao": 48,
+            "memoria": 48,
+            "comunicacao": 48,
+            "cooperacao": 48,
+            "criacao": 48,
+            "verificacao": 48
+          },
+          "focus_history": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "entropy": 3.58351893845611,
+          "stress": 0.76051709981875
+        },
+        {
+          "id": "B:09",
+          "profile": [
+            5,
+            0
+          ],
+          "experience": 576,
+          "domains": {
+            "materia": 48,
+            "estrutura": 48,
+            "energia": 48,
+            "vida": 48,
+            "regeneracao": 48,
+            "ambiente": 48,
+            "percepcao": 48,
+            "memoria": 48,
+            "comunicacao": 48,
+            "cooperacao": 48,
+            "criacao": 48,
+            "verificacao": 48
+          },
+          "focus_history": [
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              0
+            ]
+          ],
+          "entropy": 3.58351893845611,
+          "stress": 0.9389861109375
+        },
+        {
+          "id": "B:10",
+          "profile": [
+            10,
+            2
+          ],
+          "experience": 576,
+          "domains": {
+            "materia": 48,
+            "estrutura": 48,
+            "energia": 48,
+            "vida": 48,
+            "regeneracao": 48,
+            "ambiente": 48,
+            "percepcao": 48,
+            "memoria": 48,
+            "comunicacao": 48,
+            "cooperacao": 48,
+            "criacao": 48,
+            "verificacao": 48
+          },
+          "focus_history": [
+            [
+              10,
+              2
+            ],
+            [
+              10,
+              2
+            ],
+            [
+              10,
+              2
+            ],
+            [
+              10,
+              2
+            ],
+            [
+              10,
+              2
+            ],
+            [
+              10,
+              2
+            ]
+          ],
+          "entropy": 3.58351893845611,
+          "stress": 0.8363508849328125
+        },
+        {
+          "id": "B:11",
+          "profile": [
+            3,
+            1
+          ],
+          "experience": 576,
+          "domains": {
+            "materia": 48,
+            "estrutura": 48,
+            "energia": 48,
+            "vida": 48,
+            "regeneracao": 48,
+            "ambiente": 48,
+            "percepcao": 48,
+            "memoria": 48,
+            "comunicacao": 48,
+            "cooperacao": 48,
+            "criacao": 48,
+            "verificacao": 48
+          },
+          "focus_history": [
+            [
+              3,
+              1
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          "entropy": 3.58351893845611,
+          "stress": 0.777469684375
+        },
+        {
+          "id": "B:12",
+          "profile": [
+            8,
+            0
+          ],
+          "experience": 576,
+          "domains": {
+            "materia": 48,
+            "estrutura": 48,
+            "energia": 48,
+            "vida": 48,
+            "regeneracao": 48,
+            "ambiente": 48,
+            "percepcao": 48,
+            "memoria": 48,
+            "comunicacao": 48,
+            "cooperacao": 48,
+            "criacao": 48,
+            "verificacao": 48
+          },
+          "focus_history": [
+            [
+              8,
+              0
+            ],
+            [
+              8,
+              0
+            ],
+            [
+              8,
+              0
+            ],
+            [
+              8,
+              0
+            ],
+            [
+              8,
+              0
+            ],
+            [
+              8,
+              0
+            ]
+          ],
+          "entropy": 3.58351893845611,
+          "stress": 0.780390178609375
+        }
+      ],
+      "state_hash": "c9be1ef171bfa3d9c15628f06e6890b993ad1113e283f29dfc83747308daeaca"
+    },
+    "adaptive": {
+      "version": "0.13.0",
+      "cycle": 5,
+      "audit": {
+        "ascending_updates": 2668,
+        "channel_direct": 936,
+        "checksum_reject": 0,
+        "counterfactuals": 936,
+        "cross_delivered": 301,
+        "curriculum_changes": 40,
+        "decisions": 156,
+        "duplicate_reports": 864,
+        "multi_agent_decisions": 153,
+        "packet_attempt": 936,
+        "packet_delay_ticks": 936,
+        "packet_delivered": 936,
+        "plan_candidates": 44928,
+        "probe": 936,
+        "quarantined_lineages": 432,
+        "stress_after_milli": 70904,
+        "stress_before_milli": 72314,
+        "stress_samples": 144,
+        "support_events": 29,
+        "train": 13824,
+        "verify": 124416
+      },
+      "stress_before": 0.5021805555555555,
+      "stress_after": 0.4923888888888889,
+      "active_coalitions": 16,
+      "top_coalitions": [
+        [
+          "A:01|A:02",
+          56
+        ],
+        [
+          "A:02|B:01",
+          52
+        ],
+        [
+          "B:04|B:09",
+          26
+        ],
+        [
+          "A:01|B:08",
+          24
+        ],
+        [
+          "A:02|B:10",
+          22
+        ],
+        [
+          "A:08|A:09",
+          20
+        ],
+        [
+          "A:07|B:02",
+          19
+        ],
+        [
+          "A:11|A:12",
+          18
+        ],
+        [
+          "A:01|B:01",
+          16
+        ],
+        [
+          "A:05|A:06",
+          16
+        ],
+        [
+          "A:10|B:05",
+          14
+        ],
+        [
+          "A:03|B:06",
+          12
+        ]
+      ],
+      "trajectories": [
+        {
+          "id": "A:01",
+          "profile": [
+            0,
+            0
+          ],
+          "experience": 576,
+          "domains": {
+            "materia": 313,
+            "energia": 60,
+            "estrutura": 47,
+            "comunicacao": 24,
+            "cooperacao": 24,
+            "criacao": 24,
+            "verificacao": 24,
+            "vida": 12,
+            "regeneracao": 12,
+            "ambiente": 12,
+            "percepcao": 12,
+            "memoria": 12
+          },
+          "focus_history": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "entropy": 2.673487547944479,
+          "stress": 0.9389861109375
+        },
+        {
+          "id": "A:02",
+          "profile": [
+            1,
+            1
+          ],
+          "experience": 576,
+          "domains": {
+            "energia": 64,
+            "estrutura": 298,
+            "materia": 58,
+            "comunicacao": 24,
+            "cooperacao": 24,
+            "criacao": 24,
+            "verificacao": 24,
+            "vida": 12,
+            "regeneracao": 12,
+            "ambiente": 12,
+            "percepcao": 12,
+            "memoria": 12
+          },
+          "focus_history": [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "entropy": 2.8001824584173125,
+          "stress": 0.836431817390625
+        },
+        {
+          "id": "A:03",
+          "profile": [
+            2,
+            2
+          ],
+          "experience": 576,
+          "domains": {
+            "estrutura": 61,
+            "energia": 318,
+            "materia": 41,
+            "comunicacao": 24,
+            "cooperacao": 24,
+            "criacao": 24,
+            "verificacao": 24,
+            "vida": 12,
+            "regeneracao": 12,
+            "ambiente": 12,
+            "percepcao": 12,
+            "memoria": 12
+          },
+          "focus_history": [
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          "entropy": 2.6352657075738257,
+          "stress": 0.776717576484375
+        },
+        {
+          "id": "A:04",
+          "profile": [
+            3,
+            0
+          ],
+          "experience": 576,
+          "domains": {
+            "regeneracao": 52,
+            "vida": 246,
+            "ambiente": 122,
+            "comunicacao": 24,
+            "cooperacao": 24,
+            "criacao": 24,
+            "verificacao": 24,
+            "materia": 12,
+            "estrutura": 12,
+            "energia": 12,
+            "percepcao": 12,
+            "memoria": 12
+          },
+          "focus_history": [
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              0
+            ]
+          ],
+          "entropy": 2.790667951454856,
+          "stress": 0.756340496203125
+        },
+        {
+          "id": "A:05",
+          "profile": [
+            4,
+            1
+          ],
+          "experience": 576,
+          "domains": {
+            "ambiente": 57,
+            "regeneracao": 250,
+            "vida": 113,
+            "comunicacao": 24,
+            "cooperacao": 24,
+            "criacao": 24,
+            "verificacao": 24,
+            "materia": 12,
+            "estrutura": 12,
+            "energia": 12,
+            "percepcao": 12,
+            "memoria": 12
+          },
+          "focus_history": [
+            [
+              4,
+              1
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              3,
+              2
+            ]
+          ],
+          "entropy": 2.8057649735430825,
+          "stress": 0.760506308824375
+        },
+        {
+          "id": "A:06",
+          "profile": [
+            5,
+            2
+          ],
+          "experience": 576,
+          "domains": {
+            "regeneracao": 54,
+            "ambiente": 316,
+            "vida": 50,
+            "comunicacao": 24,
+            "cooperacao": 24,
+            "criacao": 24,
+            "verificacao": 24,
+            "materia": 12,
+            "estrutura": 12,
+            "energia": 12,
+            "percepcao": 12,
+            "memoria": 12
+          },
+          "focus_history": [
+            [
+              5,
+              2
+            ],
+            [
+              5,
+              2
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              5,
+              2
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              0
+            ]
+          ],
+          "entropy": 2.7410680666203135,
+          "stress": 0.9389972718359375
+        },
+        {
+          "id": "A:07",
+          "profile": [
+            6,
+            0
+          ],
+          "experience": 576,
+          "domains": {
+            "percepcao": 241,
+            "comunicacao": 133,
+            "memoria": 58,
+            "cooperacao": 24,
+            "criacao": 24,
+            "verificacao": 24,
+            "materia": 12,
+            "estrutura": 12,
+            "energia": 12,
+            "vida": 12,
+            "regeneracao": 12,
+            "ambiente": 12
+          },
+          "focus_history": [
+            [
+              6,
+              0
+            ],
+            [
+              8,
+              0
+            ],
+            [
+              7,
+              0
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              6,
+              1
+            ]
+          ],
+          "entropy": 2.8412314758891553,
+          "stress": 0.8381736203906249
+        },
+        {
+          "id": "A:08",
+          "profile": [
+            7,
+            1
+          ],
+          "experience": 576,
+          "domains": {
+            "memoria": 317,
+            "percepcao": 55,
+            "comunicacao": 60,
+            "cooperacao": 24,
+            "criacao": 24,
+            "verificacao": 24,
+            "materia": 12,
+            "estrutura": 12,
+            "energia": 12,
+            "vida": 12,
+            "regeneracao": 12,
+            "ambiente": 12
+          },
+          "focus_history": [
+            [
+              7,
+              1
+            ],
+            [
+              7,
+              1
+            ],
+            [
+              7,
+              1
+            ],
+            [
+              7,
+              1
+            ],
+            [
+              7,
+              1
+            ],
+            [
+              7,
+              1
+            ]
+          ],
+          "entropy": 2.6233349208699384,
+          "stress": 0.777483077453125
+        },
+        {
+          "id": "A:09",
+          "profile": [
+            8,
+            2
+          ],
+          "experience": 576,
+          "domains": {
+            "comunicacao": 327,
+            "percepcao": 56,
+            "memoria": 49,
+            "cooperacao": 24,
+            "criacao": 24,
+            "verificacao": 24,
+            "materia": 12,
+            "estrutura": 12,
+            "energia": 12,
+            "vida": 12,
+            "regeneracao": 12,
+            "ambiente": 12
+          },
+          "focus_history": [
+            [
+              8,
+              2
+            ],
+            [
+              8,
+              2
+            ],
+            [
+              8,
+              2
+            ],
+            [
+              8,
+              2
+            ],
+            [
+              8,
+              2
+            ],
+            [
+              8,
+              2
+            ]
+          ],
+          "entropy": 2.6090051288775427,
+          "stress": 0.780349999375
+        },
+        {
+          "id": "A:10",
+          "profile": [
+            9,
+            0
+          ],
+          "experience": 576,
+          "domains": {
+            "verificacao": 62,
+            "cooperacao": 315,
+            "criacao": 79,
+            "comunicacao": 24,
+            "materia": 12,
+            "estrutura": 12,
+            "energia": 12,
+            "vida": 12,
+            "regeneracao": 12,
+            "ambiente": 12,
+            "percepcao": 12,
+            "memoria": 12
+          },
+          "focus_history": [
+            [
+              9,
+              0
+            ],
+            [
+              9,
+              0
+            ],
+            [
+              9,
+              0
+            ],
+            [
+              9,
+              0
+            ],
+            [
+              9,
+              1
+            ],
+            [
+              9,
+              1
+            ]
+          ],
+          "entropy": 2.6503525910321812,
+          "stress": 0.77395412125
+        },
+        {
+          "id": "A:11",
+          "profile": [
+            10,
+            1
+          ],
+          "experience": 576,
+          "domains": {
+            "cooperacao": 62,
+            "criacao": 320,
+            "verificacao": 74,
+            "comunicacao": 24,
+            "materia": 12,
+            "estrutura": 12,
+            "energia": 12,
+            "vida": 12,
+            "regeneracao": 12,
+            "ambiente": 12,
+            "percepcao": 12,
+            "memoria": 12
+          },
+          "focus_history": [
+            [
+              10,
+              1
+            ],
+            [
+              10,
+              1
+            ],
+            [
+              11,
+              1
+            ],
+            [
+              10,
+              1
+            ],
+            [
+              10,
+              2
+            ],
+            [
+              10,
+              2
+            ]
+          ],
+          "entropy": 2.6603413672346377,
+          "stress": 0.9390195936328125
+        },
+        {
+          "id": "A:12",
+          "profile": [
+            11,
+            2
+          ],
+          "experience": 576,
+          "domains": {
+            "verificacao": 319,
+            "criacao": 69,
+            "cooperacao": 68,
+            "comunicacao": 24,
+            "materia": 12,
+            "estrutura": 12,
+            "energia": 12,
+            "vida": 12,
+            "regeneracao": 12,
+            "ambiente": 12,
+            "percepcao": 12,
+            "memoria": 12
+          },
+          "focus_history": [
+            [
+              11,
+              2
+            ],
+            [
+              11,
+              2
+            ],
+            [
+              11,
+              2
+            ],
+            [
+              11,
+              2
+            ],
+            [
+              11,
+              0
+            ],
+            [
+              11,
+              2
+            ]
+          ],
+          "entropy": 2.6527194909779475,
+          "stress": 0.8363447623828124
+        },
+        {
+          "id": "B:01",
+          "profile": [
+            1,
+            2
+          ],
+          "experience": 576,
+          "domains": {
+            "materia": 114,
+            "estrutura": 249,
+            "energia": 57,
+            "comunicacao": 24,
+            "cooperacao": 24,
+            "criacao": 24,
+            "verificacao": 24,
+            "vida": 12,
+            "regeneracao": 12,
+            "ambiente": 12,
+            "percepcao": 12,
+            "memoria": 12
+          },
+          "focus_history": [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "entropy": 2.803683705450957,
+          "stress": 0.776717576484375
+        },
+        {
+          "id": "B:02",
+          "profile": [
+            6,
+            1
+          ],
+          "experience": 576,
+          "domains": {
+            "percepcao": 312,
+            "memoria": 55,
+            "comunicacao": 65,
+            "cooperacao": 24,
+            "criacao": 24,
+            "verificacao": 24,
+            "materia": 12,
+            "estrutura": 12,
+            "energia": 12,
+            "vida": 12,
+            "regeneracao": 12,
+            "ambiente": 12
+          },
+          "focus_history": [
+            [
+              6,
+              1
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              6,
+              2
+            ]
+          ],
+          "entropy": 2.6454520040036753,
+          "stress": 0.7804705370781251
+        },
+        {
+          "id": "B:03",
+          "profile": [
+            11,
+            0
+          ],
+          "experience": 576,
+          "domains": {
+            "verificacao": 317,
+            "criacao": 71,
+            "cooperacao": 68,
+            "comunicacao": 24,
+            "materia": 12,
+            "estrutura": 12,
+            "energia": 12,
+            "vida": 12,
+            "regeneracao": 12,
+            "ambiente": 12,
+            "percepcao": 12,
+            "memoria": 12
+          },
+          "focus_history": [
+            [
+              11,
+              0
+            ],
+            [
+              11,
+              0
+            ],
+            [
+              11,
+              0
+            ],
+            [
+              11,
+              0
+            ],
+            [
+              11,
+              0
+            ],
+            [
+              11,
+              0
+            ]
+          ],
+          "entropy": 2.576499926878261,
+          "stress": 0.760621565828125
+        },
+        {
+          "id": "B:04",
+          "profile": [
+            4,
+            2
+          ],
+          "experience": 576,
+          "domains": {
+            "ambiente": 120,
+            "regeneracao": 241,
+            "vida": 59,
+            "comunicacao": 24,
+            "cooperacao": 24,
+            "criacao": 24,
+            "verificacao": 24,
+            "materia": 12,
+            "estrutura": 12,
+            "energia": 12,
+            "percepcao": 12,
+            "memoria": 12
+          },
+          "focus_history": [
+            [
+              4,
+              2
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              5,
+              2
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          "entropy": 2.806379677007503,
+          "stress": 0.937209478125
+        },
+        {
+          "id": "B:05",
+          "profile": [
+            9,
+            1
+          ],
+          "experience": 576,
+          "domains": {
+            "cooperacao": 253,
+            "criacao": 134,
+            "verificacao": 69,
+            "comunicacao": 24,
+            "materia": 12,
+            "estrutura": 12,
+            "energia": 12,
+            "vida": 12,
+            "regeneracao": 12,
+            "ambiente": 12,
+            "percepcao": 12,
+            "memoria": 12
+          },
+          "focus_history": [
+            [
+              9,
+              1
+            ],
+            [
+              9,
+              1
+            ],
+            [
+              9,
+              1
+            ],
+            [
+              10,
+              1
+            ],
+            [
+              9,
+              2
+            ],
+            [
+              9,
+              2
+            ]
+          ],
+          "entropy": 2.7771011667595165,
+          "stress": 0.8381749596984375
+        },
+        {
+          "id": "B:06",
+          "profile": [
+            2,
+            0
+          ],
+          "experience": 576,
+          "domains": {
+            "estrutura": 54,
+            "energia": 312,
+            "materia": 54,
+            "comunicacao": 24,
+            "cooperacao": 24,
+            "criacao": 24,
+            "verificacao": 24,
+            "vida": 12,
+            "regeneracao": 12,
+            "ambiente": 12,
+            "percepcao": 12,
+            "memoria": 12
+          },
+          "focus_history": [
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "entropy": 2.7315702430841875,
+          "stress": 0.776966305078125
+        },
+        {
+          "id": "B:07",
+          "profile": [
+            7,
+            2
+          ],
+          "experience": 576,
+          "domains": {
+            "memoria": 250,
+            "comunicacao": 57,
+            "percepcao": 125,
+            "cooperacao": 24,
+            "criacao": 24,
+            "verificacao": 24,
+            "materia": 12,
+            "estrutura": 12,
+            "energia": 12,
+            "vida": 12,
+            "regeneracao": 12,
+            "ambiente": 12
+          },
+          "focus_history": [
+            [
+              7,
+              2
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              7,
+              2
+            ],
+            [
+              7,
+              2
+            ],
+            [
+              7,
+              0
+            ],
+            [
+              7,
+              0
+            ]
+          ],
+          "entropy": 2.8336167079640466,
+          "stress": 0.780349999375
+        },
+        {
+          "id": "B:08",
+          "profile": [
+            0,
+            1
+          ],
+          "experience": 576,
+          "domains": {
+            "estrutura": 54,
+            "materia": 306,
+            "energia": 60,
+            "comunicacao": 24,
+            "cooperacao": 24,
+            "criacao": 24,
+            "verificacao": 24,
+            "vida": 12,
+            "regeneracao": 12,
+            "ambiente": 12,
+            "percepcao": 12,
+            "memoria": 12
+          },
+          "focus_history": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "entropy": 2.6842726825158123,
+          "stress": 0.76051709981875
+        },
+        {
+          "id": "B:09",
+          "profile": [
+            5,
+            0
+          ],
+          "experience": 576,
+          "domains": {
+            "vida": 58,
+            "ambiente": 245,
+            "regeneracao": 117,
+            "comunicacao": 24,
+            "cooperacao": 24,
+            "criacao": 24,
+            "verificacao": 24,
+            "materia": 12,
+            "estrutura": 12,
+            "energia": 12,
+            "percepcao": 12,
+            "memoria": 12
+          },
+          "focus_history": [
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              5,
+              1
+            ]
+          ],
+          "entropy": 2.831617869274915,
+          "stress": 0.9389861109375
+        },
+        {
+          "id": "B:10",
+          "profile": [
+            10,
+            2
+          ],
+          "experience": 576,
+          "domains": {
+            "cooperacao": 63,
+            "criacao": 317,
+            "verificacao": 76,
+            "comunicacao": 24,
+            "materia": 12,
+            "estrutura": 12,
+            "energia": 12,
+            "vida": 12,
+            "regeneracao": 12,
+            "ambiente": 12,
+            "percepcao": 12,
+            "memoria": 12
+          },
+          "focus_history": [
+            [
+              10,
+              2
+            ],
+            [
+              10,
+              2
+            ],
+            [
+              10,
+              2
+            ],
+            [
+              10,
+              2
+            ],
+            [
+              10,
+              2
+            ],
+            [
+              9,
+              2
+            ]
+          ],
+          "entropy": 2.58533545339759,
+          "stress": 0.8363508849328125
+        },
+        {
+          "id": "B:11",
+          "profile": [
+            3,
+            1
+          ],
+          "experience": 576,
+          "domains": {
+            "regeneracao": 55,
+            "vida": 311,
+            "ambiente": 54,
+            "comunicacao": 24,
+            "cooperacao": 24,
+            "criacao": 24,
+            "verificacao": 24,
+            "materia": 12,
+            "estrutura": 12,
+            "energia": 12,
+            "percepcao": 12,
+            "memoria": 12
+          },
+          "focus_history": [
+            [
+              3,
+              1
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              3,
+              2
+            ]
+          ],
+          "entropy": 2.799292763671027,
+          "stress": 0.777469684375
+        },
+        {
+          "id": "B:12",
+          "profile": [
+            8,
+            0
+          ],
+          "experience": 576,
+          "domains": {
+            "memoria": 122,
+            "comunicacao": 253,
+            "percepcao": 57,
+            "cooperacao": 24,
+            "criacao": 24,
+            "verificacao": 24,
+            "materia": 12,
+            "estrutura": 12,
+            "energia": 12,
+            "vida": 12,
+            "regeneracao": 12,
+            "ambiente": 12
+          },
+          "focus_history": [
+            [
+              8,
+              0
+            ],
+            [
+              8,
+              0
+            ],
+            [
+              8,
+              0
+            ],
+            [
+              7,
+              0
+            ],
+            [
+              8,
+              0
+            ],
+            [
+              8,
+              0
+            ]
+          ],
+          "entropy": 2.7646471862139985,
+          "stress": 0.780390178609375
+        }
+      ],
+      "state_hash": "1bd4396659994738927755c51ca0a3d63bdfdb6be4b6d288c966a293ba9b022a"
+    },
+    "diverse": {
+      "version": "0.13.0",
+      "cycle": 5,
+      "audit": {
+        "ascending_updates": 2646,
+        "channel_direct": 936,
+        "checksum_reject": 0,
+        "counterfactuals": 936,
+        "cross_delivered": 322,
+        "decisions": 156,
+        "duplicate_reports": 864,
+        "multi_agent_decisions": 153,
+        "packet_attempt": 936,
+        "packet_delay_ticks": 936,
+        "packet_delivered": 936,
+        "plan_candidates": 44928,
+        "probe": 936,
+        "quarantined_lineages": 432,
+        "stress_after_milli": 70904,
+        "stress_before_milli": 72314,
+        "stress_samples": 144,
+        "support_events": 29,
+        "train": 13824,
+        "verify": 124416
+      },
+      "stress_before": 0.5021805555555555,
+      "stress_after": 0.4923888888888889,
+      "active_coalitions": 18,
+      "top_coalitions": [
+        [
+          "A:01|A:02",
+          56
+        ],
+        [
+          "A:02|B:01",
+          51
+        ],
+        [
+          "A:01|B:08",
+          26
+        ],
+        [
+          "A:02|B:10",
+          23
+        ],
+        [
+          "A:08|A:09",
+          20
+        ],
+        [
+          "A:07|B:02",
+          19
+        ],
+        [
+          "A:11|A:12",
+          18
+        ],
+        [
+          "A:01|B:01",
+          16
+        ],
+        [
+          "A:05|A:06",
+          16
+        ],
+        [
+          "B:04|B:09",
+          15
+        ],
+        [
+          "A:10|B:05",
+          14
+        ],
+        [
+          "A:03|B:06",
+          12
+        ]
+      ],
+      "trajectories": [
+        {
+          "id": "A:01",
+          "profile": [
+            0,
+            0
+          ],
+          "experience": 576,
+          "domains": {
+            "materia": 313,
+            "energia": 60,
+            "estrutura": 47,
+            "comunicacao": 24,
+            "cooperacao": 24,
+            "criacao": 24,
+            "verificacao": 24,
+            "vida": 12,
+            "regeneracao": 12,
+            "ambiente": 12,
+            "percepcao": 12,
+            "memoria": 12
+          },
+          "focus_history": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "entropy": 2.673487547944479,
+          "stress": 0.9389861109375
+        },
+        {
+          "id": "A:02",
+          "profile": [
+            1,
+            1
+          ],
+          "experience": 576,
+          "domains": {
+            "energia": 64,
+            "estrutura": 298,
+            "materia": 58,
+            "comunicacao": 24,
+            "cooperacao": 24,
+            "criacao": 24,
+            "verificacao": 24,
+            "vida": 12,
+            "regeneracao": 12,
+            "ambiente": 12,
+            "percepcao": 12,
+            "memoria": 12
+          },
+          "focus_history": [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "entropy": 2.692786102710947,
+          "stress": 0.836431817390625
+        },
+        {
+          "id": "A:03",
+          "profile": [
+            2,
+            2
+          ],
+          "experience": 576,
+          "domains": {
+            "estrutura": 61,
+            "energia": 318,
+            "materia": 41,
+            "comunicacao": 24,
+            "cooperacao": 24,
+            "criacao": 24,
+            "verificacao": 24,
+            "vida": 12,
+            "regeneracao": 12,
+            "ambiente": 12,
+            "percepcao": 12,
+            "memoria": 12
+          },
+          "focus_history": [
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "entropy": 2.6352657075738257,
+          "stress": 0.776717576484375
+        },
+        {
+          "id": "A:04",
+          "profile": [
+            3,
+            0
+          ],
+          "experience": 576,
+          "domains": {
+            "regeneracao": 52,
+            "vida": 310,
+            "ambiente": 58,
+            "comunicacao": 24,
+            "cooperacao": 24,
+            "criacao": 24,
+            "verificacao": 24,
+            "materia": 12,
+            "estrutura": 12,
+            "energia": 12,
+            "percepcao": 12,
+            "memoria": 12
+          },
+          "focus_history": [
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              0
+            ]
+          ],
+          "entropy": 2.663945797387681,
+          "stress": 0.756340496203125
+        },
+        {
+          "id": "A:05",
+          "profile": [
+            4,
+            1
+          ],
+          "experience": 576,
+          "domains": {
+            "ambiente": 57,
+            "regeneracao": 314,
+            "vida": 49,
+            "comunicacao": 24,
+            "cooperacao": 24,
+            "criacao": 24,
+            "verificacao": 24,
+            "materia": 12,
+            "estrutura": 12,
+            "energia": 12,
+            "percepcao": 12,
+            "memoria": 12
+          },
+          "focus_history": [
+            [
+              4,
+              1
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              4,
+              1
+            ]
+          ],
+          "entropy": 2.6632681913932865,
+          "stress": 0.760506308824375
+        },
+        {
+          "id": "A:06",
+          "profile": [
+            5,
+            2
+          ],
+          "experience": 576,
+          "domains": {
+            "regeneracao": 54,
+            "ambiente": 316,
+            "vida": 50,
+            "comunicacao": 24,
+            "cooperacao": 24,
+            "criacao": 24,
+            "verificacao": 24,
+            "materia": 12,
+            "estrutura": 12,
+            "energia": 12,
+            "percepcao": 12,
+            "memoria": 12
+          },
+          "focus_history": [
+            [
+              5,
+              2
+            ],
+            [
+              5,
+              2
+            ],
+            [
+              5,
+              2
+            ],
+            [
+              5,
+              2
+            ],
+            [
+              5,
+              2
+            ],
+            [
+              5,
+              2
+            ]
+          ],
+          "entropy": 2.66830304263246,
+          "stress": 0.9389972718359375
+        },
+        {
+          "id": "A:07",
+          "profile": [
+            6,
+            0
+          ],
+          "experience": 576,
+          "domains": {
+            "percepcao": 305,
+            "comunicacao": 69,
+            "memoria": 58,
+            "cooperacao": 24,
+            "criacao": 24,
+            "verificacao": 24,
+            "materia": 12,
+            "estrutura": 12,
+            "energia": 12,
+            "vida": 12,
+            "regeneracao": 12,
+            "ambiente": 12
+          },
+          "focus_history": [
+            [
+              6,
+              0
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              6,
+              0
+            ]
+          ],
+          "entropy": 2.658806554313876,
+          "stress": 0.8381736203906249
+        },
+        {
+          "id": "A:08",
+          "profile": [
+            7,
+            1
+          ],
+          "experience": 576,
+          "domains": {
+            "memoria": 317,
+            "percepcao": 55,
+            "comunicacao": 60,
+            "cooperacao": 24,
+            "criacao": 24,
+            "verificacao": 24,
+            "materia": 12,
+            "estrutura": 12,
+            "energia": 12,
+            "vida": 12,
+            "regeneracao": 12,
+            "ambiente": 12
+          },
+          "focus_history": [
+            [
+              7,
+              1
+            ],
+            [
+              7,
+              1
+            ],
+            [
+              7,
+              1
+            ],
+            [
+              7,
+              1
+            ],
+            [
+              7,
+              1
+            ],
+            [
+              7,
+              1
+            ]
+          ],
+          "entropy": 2.6233349208699384,
+          "stress": 0.777483077453125
+        },
+        {
+          "id": "A:09",
+          "profile": [
+            8,
+            2
+          ],
+          "experience": 576,
+          "domains": {
+            "comunicacao": 327,
+            "percepcao": 56,
+            "memoria": 49,
+            "cooperacao": 24,
+            "criacao": 24,
+            "verificacao": 24,
+            "materia": 12,
+            "estrutura": 12,
+            "energia": 12,
+            "vida": 12,
+            "regeneracao": 12,
+            "ambiente": 12
+          },
+          "focus_history": [
+            [
+              8,
+              2
+            ],
+            [
+              8,
+              2
+            ],
+            [
+              8,
+              2
+            ],
+            [
+              8,
+              2
+            ],
+            [
+              8,
+              2
+            ],
+            [
+              8,
+              2
+            ]
+          ],
+          "entropy": 2.6090051288775427,
+          "stress": 0.780349999375
+        },
+        {
+          "id": "A:10",
+          "profile": [
+            9,
+            0
+          ],
+          "experience": 576,
+          "domains": {
+            "verificacao": 62,
+            "cooperacao": 315,
+            "criacao": 79,
+            "comunicacao": 24,
+            "materia": 12,
+            "estrutura": 12,
+            "energia": 12,
+            "vida": 12,
+            "regeneracao": 12,
+            "ambiente": 12,
+            "percepcao": 12,
+            "memoria": 12
+          },
+          "focus_history": [
+            [
+              9,
+              0
+            ],
+            [
+              9,
+              0
+            ],
+            [
+              9,
+              0
+            ],
+            [
+              9,
+              0
+            ],
+            [
+              9,
+              0
+            ],
+            [
+              9,
+              0
+            ]
+          ],
+          "entropy": 2.5816196794529653,
+          "stress": 0.77395412125
+        },
+        {
+          "id": "A:11",
+          "profile": [
+            10,
+            1
+          ],
+          "experience": 576,
+          "domains": {
+            "cooperacao": 62,
+            "criacao": 320,
+            "verificacao": 74,
+            "comunicacao": 24,
+            "materia": 12,
+            "estrutura": 12,
+            "energia": 12,
+            "vida": 12,
+            "regeneracao": 12,
+            "ambiente": 12,
+            "percepcao": 12,
+            "memoria": 12
+          },
+          "focus_history": [
+            [
+              10,
+              1
+            ],
+            [
+              10,
+              1
+            ],
+            [
+              10,
+              1
+            ],
+            [
+              10,
+              1
+            ],
+            [
+              10,
+              1
+            ],
+            [
+              10,
+              1
+            ]
+          ],
+          "entropy": 2.596289287387548,
+          "stress": 0.9390195936328125
+        },
+        {
+          "id": "A:12",
+          "profile": [
+            11,
+            2
+          ],
+          "experience": 576,
+          "domains": {
+            "verificacao": 319,
+            "criacao": 69,
+            "cooperacao": 68,
+            "comunicacao": 24,
+            "materia": 12,
+            "estrutura": 12,
+            "energia": 12,
+            "vida": 12,
+            "regeneracao": 12,
+            "ambiente": 12,
+            "percepcao": 12,
+            "memoria": 12
+          },
+          "focus_history": [
+            [
+              11,
+              2
+            ],
+            [
+              11,
+              2
+            ],
+            [
+              11,
+              2
+            ],
+            [
+              11,
+              2
+            ],
+            [
+              11,
+              2
+            ],
+            [
+              11,
+              2
+            ]
+          ],
+          "entropy": 2.5851284890646236,
+          "stress": 0.8363447623828124
+        },
+        {
+          "id": "B:01",
+          "profile": [
+            1,
+            2
+          ],
+          "experience": 576,
+          "domains": {
+            "materia": 50,
+            "estrutura": 313,
+            "energia": 57,
+            "comunicacao": 24,
+            "cooperacao": 24,
+            "criacao": 24,
+            "verificacao": 24,
+            "vida": 12,
+            "regeneracao": 12,
+            "ambiente": 12,
+            "percepcao": 12,
+            "memoria": 12
+          },
+          "focus_history": [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "entropy": 2.6640861908244307,
+          "stress": 0.776717576484375
+        },
+        {
+          "id": "B:02",
+          "profile": [
+            6,
+            1
+          ],
+          "experience": 576,
+          "domains": {
+            "percepcao": 312,
+            "memoria": 55,
+            "comunicacao": 65,
+            "cooperacao": 24,
+            "criacao": 24,
+            "verificacao": 24,
+            "materia": 12,
+            "estrutura": 12,
+            "energia": 12,
+            "vida": 12,
+            "regeneracao": 12,
+            "ambiente": 12
+          },
+          "focus_history": [
+            [
+              6,
+              1
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              6,
+              1
+            ]
+          ],
+          "entropy": 2.6454520040036753,
+          "stress": 0.7804705370781251
+        },
+        {
+          "id": "B:03",
+          "profile": [
+            11,
+            0
+          ],
+          "experience": 576,
+          "domains": {
+            "verificacao": 317,
+            "criacao": 71,
+            "cooperacao": 68,
+            "comunicacao": 24,
+            "materia": 12,
+            "estrutura": 12,
+            "energia": 12,
+            "vida": 12,
+            "regeneracao": 12,
+            "ambiente": 12,
+            "percepcao": 12,
+            "memoria": 12
+          },
+          "focus_history": [
+            [
+              11,
+              0
+            ],
+            [
+              11,
+              0
+            ],
+            [
+              11,
+              0
+            ],
+            [
+              11,
+              0
+            ],
+            [
+              11,
+              0
+            ],
+            [
+              11,
+              0
+            ]
+          ],
+          "entropy": 2.576499926878261,
+          "stress": 0.760621565828125
+        },
+        {
+          "id": "B:04",
+          "profile": [
+            4,
+            2
+          ],
+          "experience": 576,
+          "domains": {
+            "ambiente": 56,
+            "regeneracao": 305,
+            "vida": 59,
+            "comunicacao": 24,
+            "cooperacao": 24,
+            "criacao": 24,
+            "verificacao": 24,
+            "materia": 12,
+            "estrutura": 12,
+            "energia": 12,
+            "percepcao": 12,
+            "memoria": 12
+          },
+          "focus_history": [
+            [
+              4,
+              2
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              4,
+              2
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          "entropy": 2.677567547457133,
+          "stress": 0.937209478125
+        },
+        {
+          "id": "B:05",
+          "profile": [
+            9,
+            1
+          ],
+          "experience": 576,
+          "domains": {
+            "cooperacao": 317,
+            "criacao": 70,
+            "verificacao": 69,
+            "comunicacao": 24,
+            "materia": 12,
+            "estrutura": 12,
+            "energia": 12,
+            "vida": 12,
+            "regeneracao": 12,
+            "ambiente": 12,
+            "percepcao": 12,
+            "memoria": 12
+          },
+          "focus_history": [
+            [
+              9,
+              1
+            ],
+            [
+              9,
+              1
+            ],
+            [
+              9,
+              1
+            ],
+            [
+              9,
+              1
+            ],
+            [
+              9,
+              1
+            ],
+            [
+              9,
+              1
+            ]
+          ],
+          "entropy": 2.591599160793962,
+          "stress": 0.8381749596984375
+        },
+        {
+          "id": "B:06",
+          "profile": [
+            2,
+            0
+          ],
+          "experience": 576,
+          "domains": {
+            "estrutura": 54,
+            "energia": 312,
+            "materia": 54,
+            "comunicacao": 24,
+            "cooperacao": 24,
+            "criacao": 24,
+            "verificacao": 24,
+            "vida": 12,
+            "regeneracao": 12,
+            "ambiente": 12,
+            "percepcao": 12,
+            "memoria": 12
+          },
+          "focus_history": [
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          "entropy": 2.6470730701204523,
+          "stress": 0.776966305078125
+        },
+        {
+          "id": "B:07",
+          "profile": [
+            7,
+            2
+          ],
+          "experience": 576,
+          "domains": {
+            "memoria": 314,
+            "comunicacao": 57,
+            "percepcao": 61,
+            "cooperacao": 24,
+            "criacao": 24,
+            "verificacao": 24,
+            "materia": 12,
+            "estrutura": 12,
+            "energia": 12,
+            "vida": 12,
+            "regeneracao": 12,
+            "ambiente": 12
+          },
+          "focus_history": [
+            [
+              7,
+              2
+            ],
+            [
+              7,
+              2
+            ],
+            [
+              7,
+              2
+            ],
+            [
+              7,
+              2
+            ],
+            [
+              7,
+              2
+            ],
+            [
+              7,
+              2
+            ]
+          ],
+          "entropy": 2.6368221551318882,
+          "stress": 0.780349999375
+        },
+        {
+          "id": "B:08",
+          "profile": [
+            0,
+            1
+          ],
+          "experience": 576,
+          "domains": {
+            "estrutura": 54,
+            "materia": 306,
+            "energia": 60,
+            "comunicacao": 24,
+            "cooperacao": 24,
+            "criacao": 24,
+            "verificacao": 24,
+            "vida": 12,
+            "regeneracao": 12,
+            "ambiente": 12,
+            "percepcao": 12,
+            "memoria": 12
+          },
+          "focus_history": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "entropy": 2.6842726825158123,
+          "stress": 0.76051709981875
+        },
+        {
+          "id": "B:09",
+          "profile": [
+            5,
+            0
+          ],
+          "experience": 576,
+          "domains": {
+            "vida": 58,
+            "ambiente": 309,
+            "regeneracao": 53,
+            "comunicacao": 24,
+            "cooperacao": 24,
+            "criacao": 24,
+            "verificacao": 24,
+            "materia": 12,
+            "estrutura": 12,
+            "energia": 12,
+            "percepcao": 12,
+            "memoria": 12
+          },
+          "focus_history": [
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              0
+            ]
+          ],
+          "entropy": 2.6464095176672604,
+          "stress": 0.9389861109375
+        },
+        {
+          "id": "B:10",
+          "profile": [
+            10,
+            2
+          ],
+          "experience": 576,
+          "domains": {
+            "cooperacao": 63,
+            "criacao": 317,
+            "verificacao": 76,
+            "comunicacao": 24,
+            "materia": 12,
+            "estrutura": 12,
+            "energia": 12,
+            "vida": 12,
+            "regeneracao": 12,
+            "ambiente": 12,
+            "percepcao": 12,
+            "memoria": 12
+          },
+          "focus_history": [
+            [
+              10,
+              2
+            ],
+            [
+              10,
+              2
+            ],
+            [
+              10,
+              2
+            ],
+            [
+              10,
+              2
+            ],
+            [
+              10,
+              2
+            ],
+            [
+              10,
+              2
+            ]
+          ],
+          "entropy": 2.58533545339759,
+          "stress": 0.8363508849328125
+        },
+        {
+          "id": "B:11",
+          "profile": [
+            3,
+            1
+          ],
+          "experience": 576,
+          "domains": {
+            "regeneracao": 55,
+            "vida": 311,
+            "ambiente": 54,
+            "comunicacao": 24,
+            "cooperacao": 24,
+            "criacao": 24,
+            "verificacao": 24,
+            "materia": 12,
+            "estrutura": 12,
+            "energia": 12,
+            "percepcao": 12,
+            "memoria": 12
+          },
+          "focus_history": [
+            [
+              3,
+              1
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          "entropy": 2.6679012354741443,
+          "stress": 0.777469684375
+        },
+        {
+          "id": "B:12",
+          "profile": [
+            8,
+            0
+          ],
+          "experience": 576,
+          "domains": {
+            "memoria": 58,
+            "comunicacao": 317,
+            "percepcao": 57,
+            "cooperacao": 24,
+            "criacao": 24,
+            "verificacao": 24,
+            "materia": 12,
+            "estrutura": 12,
+            "energia": 12,
+            "vida": 12,
+            "regeneracao": 12,
+            "ambiente": 12
+          },
+          "focus_history": [
+            [
+              8,
+              0
+            ],
+            [
+              8,
+              0
+            ],
+            [
+              8,
+              0
+            ],
+            [
+              8,
+              0
+            ],
+            [
+              8,
+              0
+            ],
+            [
+              8,
+              0
+            ]
+          ],
+          "entropy": 2.6336907048033766,
+          "stress": 0.780390178609375
+        }
+      ],
+      "state_hash": "c08620ab32f321702c059db008bd200d30b2b44660ee70e000758126c8b4a3dd"
+    }
+  },
+  "synthetic": true
+}

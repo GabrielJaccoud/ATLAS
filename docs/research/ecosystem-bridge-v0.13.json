@@ -1,0 +1,40 @@
+{
+  "version": "0.13.0",
+  "cycle": 0,
+  "audit": {
+    "train": 3456,
+    "verify": 20736,
+    "quarantined_lineages": 0,
+    "duplicate_reports": 0,
+    "ascending_updates": 560,
+    "stress_before_milli": 4306,
+    "support_events": 5,
+    "stress_after_milli": 4051,
+    "stress_samples": 24,
+    "plan_candidates": 7488,
+    "counterfactuals": 156,
+    "probe": 156,
+    "packet_attempt": 156,
+    "packet_delay_ticks": 156,
+    "checksum_reject": 0,
+    "channel_direct": 156,
+    "packet_delivered": 156,
+    "cross_delivered": 59,
+    "decisions": 26,
+    "multi_agent_decisions": 26
+  },
+  "ecosystem_hash": "ebb635f7dedf1bfad48242e305c0976756c4657318ca08128e14700a9ef80924",
+  "original_parent": {
+    "completed": 1,
+    "rounds": 6,
+    "state_hash": "2c672108807cf8c1919968b7eaba83180a3b30e108116ecf5fbb94b31bd0c53c",
+    "private_counts": {
+      "A": 3,
+      "B": 3
+    },
+    "shared_count": 564,
+    "full": true
+  },
+  "detailed_substates": 15288,
+  "original_neural_weights_changed_by_children": false
+}

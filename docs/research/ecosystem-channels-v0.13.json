@@ -1,0 +1,184 @@
+{
+  "version": "0.13.0",
+  "seed": 131313,
+  "samples_per_condition": 20000,
+  "synthetic": true,
+  "matched_energy": false,
+  "results": [
+    {
+      "channel": "optical",
+      "parameter": 0.0,
+      "samples": 20000,
+      "ber": 0.0125,
+      "mutual_information_bits": 0.9035257404300348,
+      "confusion": [
+        [
+          9907,
+          154
+        ],
+        [
+          96,
+          9843
+        ]
+      ]
+    },
+    {
+      "channel": "optical",
+      "parameter": 1.0,
+      "samples": 20000,
+      "ber": 0.1138,
+      "mutual_information_bits": 0.49169684581380346,
+      "confusion": [
+        [
+          9195,
+          866
+        ],
+        [
+          1410,
+          8529
+        ]
+      ]
+    },
+    {
+      "channel": "optical",
+      "parameter": 2.0,
+      "samples": 20000,
+      "ber": 0.303,
+      "mutual_information_bits": 0.11979518360529812,
+      "confusion": [
+        [
+          6150,
+          3911
+        ],
+        [
+          2149,
+          7790
+        ]
+      ]
+    },
+    {
+      "channel": "optical",
+      "parameter": 4.0,
+      "samples": 20000,
+      "ber": 0.46045,
+      "mutual_information_bits": 0.004516862605582067,
+      "confusion": [
+        [
+          6183,
+          3878
+        ],
+        [
+          5331,
+          4608
+        ]
+      ]
+    },
+    {
+      "channel": "optical",
+      "parameter": 10.0,
+      "samples": 20000,
+      "ber": 0.5065,
+      "mutual_information_bits": 0.00015719955046921644,
+      "confusion": [
+        [
+          6096,
+          3965
+        ],
+        [
+          6165,
+          3774
+        ]
+      ]
+    },
+    {
+      "channel": "electromagnetic",
+      "parameter": 4.0,
+      "samples": 20000,
+      "ber": 0.0027,
+      "mutual_information_bits": 0.9730658577705449,
+      "confusion": [
+        [
+          10037,
+          24
+        ],
+        [
+          30,
+          9909
+        ]
+      ],
+      "ideal_ber": 0.0023388674905236327
+    },
+    {
+      "channel": "electromagnetic",
+      "parameter": 1.0,
+      "samples": 20000,
+      "ber": 0.07765,
+      "mutual_information_bits": 0.606137822077901,
+      "confusion": [
+        [
+          9279,
+          782
+        ],
+        [
+          771,
+          9168
+        ]
+      ],
+      "ideal_ber": 0.07864960352514257
+    },
+    {
+      "channel": "electromagnetic",
+      "parameter": 0.25,
+      "samples": 20000,
+      "ber": 0.23575,
+      "mutual_information_bits": 0.21209357060643486,
+      "confusion": [
+        [
+          7687,
+          2374
+        ],
+        [
+          2341,
+          7598
+        ]
+      ],
+      "ideal_ber": 0.23975006109347674
+    },
+    {
+      "channel": "electromagnetic",
+      "parameter": 0.01,
+      "samples": 20000,
+      "ber": 0.44385,
+      "mutual_information_bits": 0.009123692980982062,
+      "confusion": [
+        [
+          5559,
+          4502
+        ],
+        [
+          4375,
+          5564
+        ]
+      ],
+      "ideal_ber": 0.4437685419908576
+    },
+    {
+      "channel": "electromagnetic",
+      "parameter": 0.0,
+      "samples": 20000,
+      "ber": 0.49475,
+      "mutual_information_bits": 7.999774801345505e-05,
+      "confusion": [
+        [
+          5058,
+          5003
+        ],
+        [
+          4892,
+          5047
+        ]
+      ],
+      "ideal_ber": 0.5
+    }
+  ]
+}
