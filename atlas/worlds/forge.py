@@ -11,7 +11,6 @@ import json
 import math
 from collections import Counter
 from dataclasses import asdict, dataclass
-from pathlib import Path
 from statistics import mean
 
 from atlas.worlds.ecosystem import (

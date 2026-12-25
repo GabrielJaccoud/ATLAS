@@ -1,0 +1,25 @@
+{
+  "synthetic": true,
+  "pairs_per_test": 64,
+  "draws": 499,
+  "effects_in_noise_sd": {
+    "0.0": {
+      "rejections": 1,
+      "tests": 270,
+      "family_rejections": 1,
+      "families": 30
+    },
+    "0.5": {
+      "rejections": 156,
+      "tests": 270,
+      "family_rejections": 30,
+      "families": 30
+    },
+    "1.0": {
+      "rejections": 270,
+      "tests": 270,
+      "family_rejections": 30,
+      "families": 30
+    }
+  }
+}

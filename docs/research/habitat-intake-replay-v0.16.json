@@ -1,0 +1,10 @@
+{
+  "batch_id": "atlas-fronteira-20261225T191842Z",
+  "digest": "e05c68f2bbada753d657832314b894ec02bd051bd3a06331cb0ad23d34c41c9b",
+  "producer": "ATLAS Fronteira do Conhecimento",
+  "findings": 0,
+  "queue": [],
+  "source_commit": "0a00fe1af3f26c27c0d17250b8438cd58852e689",
+  "source_path": "docs/research/intake/atlas-fronteira-20261225T191842Z.json",
+  "replay_test_only": true
+}\n
