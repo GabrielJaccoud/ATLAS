@@ -1,0 +1,7 @@
+# ATLAS — Vigilância Crítica
+
+25/12/2026 05:42:20 UTC
+
+Triagem pública de DARPA, materiais renováveis, neurociência e metrologia quântica. Penn State anunciou em 01/12 financiamento de US$ 6,4 milhões para resinas vegetais, repercutido em 24/12; não é nova demonstração: https://iee.psu.edu/news/64m-agreement-fund-plant-derived-resin-development-3d-printing. Artigo de 21/12 https://www.nature.com/articles/s41534-026-01440-7 relata prova de princípio em diamante e simulação quântica, sem vantagem de escala demonstrada após contabilizar cópias. RIA: avaliar erro de estimativa versus custo total de aquisição e processamento em simulação civil, H0 sem ganho a orçamento igual, controle estimador clássico, métricas erro quadrático e custo, rollback desativar estimador; proposta não testada. Oxford divulgou em 24/12 estudo de complexos proteicos em tecido cerebral humano, DOI 10.1016/j.cell.2026.11.037, sem eficácia clínica demonstrada; fonte primária ainda não examinada. Nenhum alerta confirmado na cobertura parcial; deduplicação global e inventário técnico pendentes. Programa Anímico-Parapsicológico sem promoção. Ingestão pausada; encaminhamento direto não confirmado. CIA, AARO, IARPA, GAO, NNSA e patentes sem cobertura suficiente.
+
+Glossário: DARPA — agência de pesquisa avançada de defesa dos EUA; metrologia — ciência das medições; H0 — hipótese nula; RIA — investigação e assimilação tecnológica. Nenhum achado promovido devido à deduplicação pendente.
