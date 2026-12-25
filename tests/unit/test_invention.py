@@ -92,7 +92,8 @@ class InventiveTests(unittest.TestCase):
 
     def test_guard_falls_back(self):
         rows=[{"obs":[(1.,0.,0.,0.),(0.,1.,1.,1.)],"truth":0}]
-        a=blend([1,0,0,0]); b=compile_tree(["mul",["x",1],["x",2]])
+        a=blend([1,0,0,0])
+        b=compile_tree(["mul",["x",1],["x",2]])
         chosen,r=decide("memory",a,[a,b],rows,rows,rows)
         self.assertEqual(chosen.tree,a.tree)
         self.assertFalse(r["accepted"])

@@ -15,3 +15,9 @@ node_modules/
 *.egg-info/
 dist/
 build/
+
+# Local NEXUS memory and SQLite sidecars; never commit private records.
+nexus-meta.sqlite3
+nexus-meta.sqlite3-wal
+nexus-meta.sqlite3-shm
+nexus-meta.sqlite3-journal

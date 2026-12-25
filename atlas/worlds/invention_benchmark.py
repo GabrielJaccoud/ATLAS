@@ -17,7 +17,9 @@ from atlas.worlds.mnemos_benchmark import paired_ci
 def run(seed,clusters=3):
     if type(seed) is not int or seed<0 or not 2<=clusters<=12:
         raise ValueError("Invalid benchmark configuration")
-    grouped=defaultdict(list); sessions=defaultdict(list); bycond=defaultdict(list)
+    grouped=defaultdict(list)
+    sessions=defaultdict(list)
+    bycond=defaultdict(list)
     for i in range(clusters):
         s=seed+i*100_003
         for cond in CONDITIONS:

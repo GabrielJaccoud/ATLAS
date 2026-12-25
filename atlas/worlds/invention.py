@@ -51,10 +51,13 @@ TEMPLATES=(
 def ood_case(r,task):
     """Independent stress generator; never used to choose or share a recipe."""
     if task=="network":
-        rows=[]; true=[]
+        rows=[]
+        true=[]
         bias=r.gauss(0,.18)
         for _ in range(4):
-            rel=r.uniform(.15,.99); lat=r.uniform(.05,.95); load=r.uniform(.05,.98)
+            rel=r.uniform(.15,.99)
+            lat=r.uniform(.05,.95)
+            load=r.uniform(.05,.98)
             obs=clip(rel+bias+r.gauss(0,.16))
             congest=clip(load+r.gauss(0,.15))
             rows.append((1-clip(lat+r.gauss(0,.15)),obs,1-congest,
@@ -62,7 +65,8 @@ def ood_case(r,task):
             true.append(clip(rel*(1-load)-.18*lat+.18))
         return {"obs":rows,"truth":true}
     if task=="memory":
-        target=r.randrange(8); distract=(target+1+r.randrange(7))%8
+        target=r.randrange(8)
+        distract=(target+1+r.randrange(7))%8
         rows=[]
         for i in range(8):
             good=i==target
@@ -72,15 +76,20 @@ def ood_case(r,task):
                          clip(.35+.33*good+r.gauss(0,.25))))
         return {"obs":rows,"truth":target}
     if task=="homeostasis":
-        arr=[]; obs=[]; base=r.uniform(.3,.8)
+        arr=[]
+        obs=[]
+        base=r.uniform(.3,.8)
         last=base
         for i in range(18):
             actual=clip(base+(.55 if 5<=i<=9 else -.15 if i>13 else 0)+r.gauss(0,.13),.02,1.55)
-            arr.append(actual); obs.append(clip(.6*actual+.4*last+r.gauss(0,.20),0.,1.55))
+            arr.append(actual)
+            obs.append(clip(.6*actual+.4*last+r.gauss(0,.20),0.,1.55))
             last=actual
         return {"obs":obs,"truth":arr,"initial":r.uniform(.1,1.6)}
     if task=="photon":
-        bit=r.randrange(2); strength=r.uniform(1.6,4.2); dark=r.uniform(3.,8.)
+        bit=r.randrange(2)
+        strength=r.uniform(1.6,4.2)
+        dark=r.uniform(3.,8.)
         pairs=[(poisson(r,dark+j*.18+strength*bit*(j%2==0)),poisson(r,dark+j*.18)) for j in range(8)]
         plus=[a for j,(a,b) in enumerate(pairs) if j%2==0]
         minus=[a for j,(a,b) in enumerate(pairs) if j%2]
@@ -99,7 +108,10 @@ def action_score(task,fn,case):
         score=1-(max(case["truth"])-case["truth"][pick]) if task=="network" else float(pick==case["truth"])
         return score,0,0,0,0
     if task=="homeostasis":
-        q=case["initial"]; integral=0.; previous=.55; loss=[]
+        q=case["initial"]
+        integral=0.
+        previous=.55
+        loss=[]
         for forecast,arrival in zip(case["obs"],case["truth"],strict=True):
             error=q-.6
             integral=clip(integral+error*.13,-.45,.45)
@@ -109,7 +121,8 @@ def action_score(task,fn,case):
             previous=service
         return 1-mean(loss),0,0,0,0
     if task=="photon":
-        y=case["truth"]; p=int(fn(case["obs"])>0)
+        y=case["truth"]
+        p=int(fn(case["obs"])>0)
         return float(p==y),int(p==1 and y==0),int(p==1 and y==1),int(y==0),int(y==1)
     if task=="pipeline":
         scores=[action_score(t,fn,case[t])[0] for t in TASKS[:-1]]
@@ -129,7 +142,8 @@ def control_recipes(r):
 
 def history_candidates(history,actor,task,cycle,collective):
     # Only validation receipts from earlier cycles; all negatives remain available.
-    individual=[]; peers=defaultdict(dict)
+    individual=[]
+    peers=defaultdict(dict)
     for e in history:
         if e["cycle"]>=cycle or e["task"]!=task:
             continue

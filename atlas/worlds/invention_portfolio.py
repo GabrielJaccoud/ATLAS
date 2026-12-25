@@ -62,9 +62,12 @@ def calibrate(seed,task):
 def decide(task,incumbent,alternatives,train,valid,stress):
     checked=[(measure(task,p,train)["score"]-.0005*p.nodes,p) for p in alternatives]
     best=max(checked,key=lambda x:x[0])[1]
-    v0=measure(task,incumbent,valid); v1=measure(task,best,valid)
-    s0=measure(task,incumbent,stress); s1=measure(task,best,stress)
-    v=v1["score"]-v0["score"]; s=s1["score"]-s0["score"]
+    v0=measure(task,incumbent,valid)
+    v1=measure(task,best,valid)
+    s0=measure(task,incumbent,stress)
+    s1=measure(task,best,stress)
+    v=v1["score"]-v0["score"]
+    s=s1["score"]-s0["score"]
     ok=best.tree!=incumbent.tree and v>.005 and s>.005
     if task=="photon":
         # Retain incumbent if false positives or missed signals increase
@@ -123,7 +126,9 @@ def summary(rs):
 def run(seed,clusters):
     if type(seed) is not int or seed<0 or not 2<=clusters<=8:
         raise ValueError("Invalid portfolio benchmark")
-    allrows=defaultdict(list); sessions=defaultdict(list); regimes=defaultdict(list)
+    allrows=defaultdict(list)
+    sessions=defaultdict(list)
+    regimes=defaultdict(list)
     for i in range(clusters):
         for cond in CONDITIONS:
             s=seed+i*1_000_003

@@ -57,18 +57,24 @@ def compile_tree(tree):
         parsed=[visit(arg,depth+1) for arg in t[1:]]
         a,b=(v[1] for v in parsed[:2])
         if op=="avg":
-            fn=lambda x:clamp((a(x)+b(x))/2)
+            def fn(x):
+                return clamp((a(x)+b(x))/2)
         elif op=="min":
-            fn=lambda x:min(a(x),b(x))
+            def fn(x):
+                return min(a(x),b(x))
         elif op=="max":
-            fn=lambda x:max(a(x),b(x))
+            def fn(x):
+                return max(a(x),b(x))
         elif op=="mul":
-            fn=lambda x:clamp(a(x)*b(x))
+            def fn(x):
+                return clamp(a(x)*b(x))
         elif op=="diff":
-            fn=lambda x:clamp(a(x)-b(x))
+            def fn(x):
+                return clamp(a(x)-b(x))
         else:
             c=parsed[2][1]
-            fn=lambda x:b(x) if a(x)>=0 else c(x)
+            def fn(x):
+                return b(x) if a(x)>=0 else c(x)
         return (op,*(v[0] for v in parsed)),fn
     canonical,fn=visit(tree,1)
     def bounded(x):

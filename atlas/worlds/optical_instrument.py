@@ -43,15 +43,19 @@ def simulate(seed,regime,split,n_per_class):
     out=[]
     for label in (0,1):
         for j in range(n_per_class):
-            dark=r.uniform(2,6); strength=r.uniform(2.3,4.4) if regime!="weak" else r.uniform(.9,2.1)
-            gain=r.uniform(.75,1.25); pairs=[]
+            dark=r.uniform(2,6)
+            strength=r.uniform(2.3,4.4) if regime!="weak" else r.uniform(.9,2.1)
+            gain=r.uniform(.75,1.25)
+            pairs=[]
             phase_bias=r.gauss(0,2.1 if regime in ("drift","weak") else .5)
             for k in range(PAIRS):
                 base=dark+r.uniform(0,2)+k*.16
                 off=max(.2,base+r.gauss(0,.2))
                 on=max(.2,base+phase_bias+r.gauss(0,.35))
-                s1=poisson(r,on+label*strength); s0=poisson(r,off)
-                r1=poisson(r,on*gain); r0=poisson(r,off*gain)
+                s1=poisson(r,on+label*strength)
+                s0=poisson(r,off)
+                r1=poisson(r,on*gain)
+                r0=poisson(r,off*gain)
                 if regime=="spikes" and r.random()<.085:
                     if r.random()<.5:
                         s1+=r.randrange(8,25)
@@ -76,7 +80,8 @@ def fit_alpha(rows):
            for r in rows if r["truth"]==0]
     if len(pairs)<20:
         raise ValueError("Too few dark/reference controls")
-    a=mean(x for x,y in pairs); b=mean(y for x,y in pairs)
+    a=mean(x for x,y in pairs)
+    b=mean(y for x,y in pairs)
     cov=mean((x-a)*(y-b) for x,y in pairs)
     var=mean((y-b)**2 for x,y in pairs)
     return min(1.5,max(0.,cov/max(.01,var)))
@@ -105,10 +110,12 @@ def calibrate(method,rows,alpha):
 
 def evaluate(method,threshold,rows,alpha):
     tests=[(r["truth"],score(method,r,alpha)>threshold) for r in rows]
-    neg=sum(y==0 for y,p in tests); pos=len(tests)-neg
+    neg=sum(y==0 for y,p in tests)
+    pos=len(tests)-neg
     if not neg or not pos:
         raise ValueError("Both positive and negative controls required")
-    fp=sum(y==0 and p for y,p in tests); tp=sum(y==1 and p for y,p in tests)
+    fp=sum(y==0 and p for y,p in tests)
+    tp=sum(y==1 and p for y,p in tests)
     return {"n":len(tests),"neg":neg,"pos":pos,"fp":fp,"tp":tp,"fpr":fp/neg,"tpr":tp/pos,
             "balanced_accuracy":.5*(1-fp/neg+tp/pos)}
 

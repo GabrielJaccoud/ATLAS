@@ -65,10 +65,12 @@ def qualify(task,nomination,seed,*,clusters=CLUSTERS,n=N_PER):
     conditions={}
     cluster_gains=defaultdict(list)
     for cond in (*CONDITIONS,"ood"):
-        a=[]; b=[]
+        a=[]
+        b=[]
         for i in range(clusters):
             rows=dataset(seed+i*1_000_003,task,cond,"gate_final",n)
-            a.append(measure(task,p,rows)); b.append(measure(task,baseline,rows))
+            a.append(measure(task,p,rows))
+            b.append(measure(task,baseline,rows))
             cluster_gains[i].append(a[-1]["score"]-b[-1]["score"])
         result={"prototype":mean(x["score"] for x in a),"weighted":mean(x["score"] for x in b)}
         result["delta"]=result["prototype"]-result["weighted"]
