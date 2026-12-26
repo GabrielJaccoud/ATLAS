@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261226T094220Z",
+  "producer": "atlas-vigilancia-critica",
+  "generated_at": "2026-12-26T09:42:20Z",
+  "report_path": "docs/research/reports/2026-12-26/atlas-vigilancia-critica-20261226T094220Z.md",
+  "report": "Triagem civil parcial. Nature 23/12/2026, https://doi.org/10.1038/s41586-026-11469-5: estudo em aves e modelo computacional; alteração temporal durante aprendizagem do canto produziu imitação acelerada, com efeito em 62 sílabas de 27 aves; modelo de memória temporal e comparação de erro. Não demonstra mecanismo humano ou consciência não local. Proposta RIA-TEMPORAL-MEMORY: comparar memória com conteúdo e tempo separados contra baseline sequencial em dados sintéticos, H0 sem ganho, métricas erro temporal, recuperação e custo, controle com mesmos dados, rollback ao baseline; não testado, inventário técnico não verificado. Penn State 01/12 https://iee.psu.edu/news/64m-agreement-fund-plant-derived-resin-development-3d-printing confirma financiamento de US$6,4 milhões para prova de conceito de resinas vegetais; notícia de 24/12 não constitui nova demonstração. Buscas AARO/IARPA sem resultado útil retornado; cobertura parcial, sem alerta crítico ou promoção de hipótese psi. Busca DOI no branch padrão vazia; deduplicação global não confirmada, findings vazio por prudência. Encaminhamento ao Technology Lab e Inteligência Estratégica recomendado, não efetuado. ARQUIVO.md confirma ingestão pausada; nenhum backend ou deploy.",
+  "findings": []
+}
