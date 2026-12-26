@@ -1,0 +1,8 @@
+{
+  "batch_id": "atlas-vigilancia-critica-20261226T084223Z",
+  "producer": "atlas-vigilancia-critica",
+  "generated_at": "2026-12-26T08:42:23Z",
+  "report_path": "docs/research/reports/2026-12-26/atlas-vigilancia-critica-20261226T084223Z.md",
+  "report": "Triagem civil parcial em 26/12/2026. Artigo de 21/12 sobre metrologia quântica https://doi.org/10.1038/s41534-026-01440-7: prova de princípio física em diamante e simulações, melhora de estimativa sob ruído, sem vantagem de escala demonstrada ao contabilizar cópias. Lucid Matter anunciou em 07/12 intenção de financiamento para sensores cerebrais não invasivos https://q-cat.io/news/lucid-matter-nsf-x-labs-phase-0-award, não validação humana. Revisão de 06/11 sobre psi https://doi.org/10.3389/fpsyg.2026.1980354 relata efeitos pequenos e replicação inconsistente; sem promoção de hipótese. AARO histórico 2024 e DARPA SCOPE reencontrados. Busca IARPA sem novidade verificável. Proposta civil RIA: comparar estimadores robustos a ruído com baseline clássico em dados sintéticos, H0 sem ganho, medir erro e custo total, rollback ao estimador anterior; não testado. Busca de DOI no branch padrão sem resultado; deduplicação global e inventário não confirmados, portanto findings vazio. Sem alerta crítico; cobertura parcial, sem alteração do Programa Anímico-Parapsicológico. Ingestão externa pausada conforme ARQUIVO.md; nenhum deploy.",
+  "findings": []
+}
