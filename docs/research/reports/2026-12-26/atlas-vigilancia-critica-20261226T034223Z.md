@@ -1,0 +1,7 @@
+# ATLAS — Vigilância Crítica
+
+2026-12-26T03:42:23Z
+
+Triagem pública parcial de computação e sensoriamento quântico. QBI DARPA https://www.darpa.mil/research/programs/quantum-benchmarking-initiative/ lista seis participantes na etapa C em 08/10/2026; seleção não equivale a validação de utilidade econômica. Retrospectiva de 24/12 https://quantuminvesting.io/briefs/2026-12-24-darpa-s-quantum-test-stage-by-stage-who-is-in-what-the-money-terms-say-a não constitui confirmação independente. Aquisição Infleqtion/Rydberg de 22/12 https://infleqtion.com/newsroom/announcements/infleqtion-to-acquire-rydberg-technologies/ já abordada; comunicado primário confirma acordo condicionado, não conclusão. Sem novidade global verificada ou alerta. Demais áreas sem cobertura nesta rodada; nenhuma mudança no Programa Anímico-Parapsicológico. Proposta metodológica: separar aprovação de plano, verificação técnica e validação de benefício líquido; comparar classificação atual com classificação por etapas em casos históricos rotulados, H0 sem redução de promoções prematuras, medir falsos positivos e concordância, custo baixo estimado, rollback ao classificador anterior. Não testado; inventário e deduplicação global pendentes. Encaminhamento recomendado ao Technology Lab e Inteligência Estratégica, não transferido. Ingestão externa pausada conforme ARQUIVO.md.
+
+Glossário: QBI = iniciativa de benchmarking quântico; DARPA = agência de projetos avançados de defesa dos EUA; H0 = hipótese nula; rollback = retorno ao procedimento anterior.
