@@ -1,0 +1,6 @@
+# ATLAS — Vigilância Crítica
+26/12/2026 10:42:20 UTC
+
+Triagem civil parcial. Nature Communications 21/12/2026, https://www.nature.com/subjects/learning-and-memory/ncomms : estudo em camundongos indica que desinibição transitória por interneurônios VIP (peptídeo intestinal vasoativo) favorece formação de mapas espaciais; atividade excessiva ou insuficiente prejudica aprendizagem. Resumo editorial consultado, artigo integral e DOI não verificados. Proposta de avaliar plasticidade adaptativa em memória computacional, sem extrapolar para consciência: comparar taxa fixa e adaptativa em sequências sintéticas com mudanças de contexto; H0 sem ganho, medir retenção, erro e custo; rollback à taxa fixa; custo baixo estimado, sem teste ou inventário confirmado. DARPA SCOPE e resinas vegetais repetem edições anteriores. AARO relatório histórico 2024 recuperado, sem novidade. IARPA sem resultado útil retornado. Cobertura restante insuficiente; sem alerta ou promoção de hipótese psi. Deduplicação global pendente, findings vazio. Encaminhamento recomendado ao Technology Lab e Inteligência Estratégica, não efetuado. ARQUIVO.md consultado, ingestão externa pausada; nenhum deploy.
+
+Glossário: desinibição = redução temporária de inibição neural; plasticidade = mudança funcional de conexões; H0 = hipótese nula; rollback = retorno à versão anterior.
